@@ -1,0 +1,70 @@
+{
+ "retrieval": {
+  "R06": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R07": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R08": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "'Best item to measure a foot' could be the cube (a uniform unit) or the sock. Left out until you decide.",
+   "exclude": true
+  },
+  "R09": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R10": {
+   "answer": [
+    "C",
+    "D"
+   ],
+   "source": "authored",
+   "checked": false,
+   "note": "Two statements are correct (C and D), so it's 'pick all that are right'."
+  },
+  "R11": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R12": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R13": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R14": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R15": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R16": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R17": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  }
+ }
+}

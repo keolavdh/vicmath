@@ -1,0 +1,1382 @@
+{
+ "retrieval": [
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "What number is shown?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "What is six hundred and eighty-one recording in digits?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "Which place value grid shows nine hundred and twenty?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R11",
+   "slide": 11,
+   "prompt": "Which one is not 132?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "How can 765 be represented?",
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "All four options equal 765, so it's shown as 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R13",
+   "slide": 13,
+   "prompt": "What is the missing whole?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R14",
+   "slide": 14,
+   "prompt": "What is the missing whole here?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R15",
+   "slide": 15,
+   "prompt": "What is the missing part?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R16",
+   "slide": 16,
+   "prompt": "What number is made of 3 hundreds and 17 tens?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R17",
+   "slide": 17,
+   "prompt": "100 + 78 is the same as...",
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "All four options equal 178, so it's shown as 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R18",
+   "slide": 18,
+   "prompt": "What is 10 less than 529?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R19",
+   "slide": 19,
+   "prompt": "What is the missing number?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R20",
+   "slide": 20,
+   "prompt": "What number is the arrow pointing to?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R22",
+   "slide": 22,
+   "prompt": "Which number is greater than 401?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S01-place-value",
+   "id": "R23",
+   "slide": 23,
+   "prompt": "26 + 32 is the same as...",
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "All four options equal 58, so it's shown as 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "Complete the fact family to match the ten frames",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "Complete the fact family to match the ten frames",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R09",
+   "slide": 9,
+   "prompt": "What is 20 + 4 + 3 + 6?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "If 3 + 5 = 8, what is 30 + 50?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R11",
+   "slide": 11,
+   "prompt": "If 7 – 2 = 5, what is 70 – 20?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "What is 56 – 5?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R13",
+   "slide": 13,
+   "prompt": "What does the number line show?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R14",
+   "slide": 14,
+   "prompt": "What is 23 + 14?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R15",
+   "slide": 15,
+   "prompt": "What does this number line show?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R16",
+   "slide": 16,
+   "prompt": "Use bonds to complete the addition",
+   "answer": null,
+   "note": "No option fits: the box in 10 + [ ] is 2, and the total 12 is option B. Left out until you decide."
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R17",
+   "slide": 17,
+   "prompt": "Use partitioning to solve 48 + 36",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R21",
+   "slide": 21,
+   "prompt": "What is 64 – 22?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R22",
+   "slide": 22,
+   "prompt": "Ava wants to buy a purse for 47 dollars",
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "All four amounts make $47, so it's shown as 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R23",
+   "slide": 23,
+   "prompt": "Raff buys a fishing net for $35 and a fishing hat for $17. What is the total cost?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S02-additive-thinking",
+   "id": "R24",
+   "slide": 24,
+   "prompt": "Tilly has $60. She spends $33. How much money does she have left?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R06",
+   "slide": 6,
+   "prompt": "Which one is not a double?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R11",
+   "slide": 11,
+   "prompt": null,
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "Tilly is planting flowers. She plants 8 rows of 3 flowers. Which one shows Tilly’s garden?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R13",
+   "slide": 13,
+   "prompt": "Which one shows half of the picture?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R15",
+   "slide": 15,
+   "prompt": "35 cookies are shared equally between 7 children. How many cookies does each child get?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R16",
+   "slide": 16,
+   "prompt": "Max is collecting apples",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S03-multiplicative-thinking",
+   "id": "R17",
+   "slide": 17,
+   "prompt": "Here is a partial array.",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R06",
+   "slide": 6,
+   "prompt": null,
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R07",
+   "slide": 7,
+   "prompt": null,
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R08",
+   "slide": 8,
+   "prompt": null,
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "note": "All four show one quarter, so it's shown as 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R09",
+   "slide": 9,
+   "prompt": null,
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R10",
+   "slide": 10,
+   "prompt": null,
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "Which shape shows the whole?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R14",
+   "slide": 14,
+   "prompt": "What is the whole?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R15",
+   "slide": 15,
+   "prompt": "Complete the bar model to find the whole",
+   "answer": "B",
+   "note": "Option B (16) is missing from the slide's alt text; added from the slide image."
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R16",
+   "slide": 16,
+   "prompt": "How long is the whole fence?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S04-introducing-fractions",
+   "id": "R17",
+   "slide": 17,
+   "prompt": null,
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R05",
+   "slide": 5,
+   "prompt": "How many days are there in June?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R06",
+   "slide": 6,
+   "prompt": "How many days are there between 25th December and 1st January?",
+   "answer": null,
+   "note": "'Between 25 December and 1 January' could be 6 or 7 days. Left out until you decide."
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "Which month could this calendar be from?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "What time does the clock show?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R09",
+   "slide": 9,
+   "prompt": "Which clock shows 11 minutes past 3?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S05-time-and-statistics",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "What time does this clock show?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R06",
+   "slide": 6,
+   "prompt": "What time is shown?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "What time is shown on the clock?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "Which item would be the best to measure the length of a foot?",
+   "answer": null,
+   "note": "'Best item to measure a foot' could be the cube (a uniform unit) or the sock. Left out until you decide."
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R09",
+   "slide": 9,
+   "prompt": "Which stick is the longest?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "Raff hefts the teddy and the balloon",
+   "answer": [
+    "C",
+    "D"
+   ],
+   "note": "Two statements are correct (C and D), so it's 'pick all that are right'."
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R11",
+   "slide": 11,
+   "prompt": "Find the item heavier than the apple",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "Find the item lighter than the peach",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R13",
+   "slide": 13,
+   "prompt": "Which statement is not correct?",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R14",
+   "slide": 14,
+   "prompt": "Which item is the lightest?",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R15",
+   "slide": 15,
+   "prompt": "How much heavier is the pear than the plum?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R16",
+   "slide": 16,
+   "prompt": "4 jugs of water fill one bucket",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S06-measurement",
+   "id": "R17",
+   "slide": 17,
+   "prompt": "Ava tests the capacity of each container using sand",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R05",
+   "slide": 5,
+   "prompt": "Which direction is the arrow pointing?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R06",
+   "slide": 6,
+   "prompt": "Which direction is the arrow pointing?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "A counter moves 2 squares up and 1 square right",
+   "answer": "C",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "Describe the turn",
+   "answer": "D",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R09",
+   "slide": 9,
+   "prompt": "Finn asks Ava to place the ball third on the shelf, in between the teddy and the radio",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S07-directions-turns-and-pathways",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "Which one describes the bird’s route home to the tree?",
+   "answer": null,
+   "note": "The route depends on which way the bird faces at the start, which the slide doesn't say. Left out until you decide."
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R05",
+   "slide": 5,
+   "prompt": "Which sequence is not adding 2 each time?",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R06",
+   "slide": 6,
+   "prompt": "What is the next pattern in the sequence?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R07",
+   "slide": 7,
+   "prompt": "Max is adding shapes to make the next pattern",
+   "answer": null,
+   "note": "Could mean the 2 shapes to add (A) or the whole next pattern (D). Left out until you decide."
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R08",
+   "slide": 8,
+   "prompt": "How many shapes would be used in the next pattern?",
+   "answer": null,
+   "note": "Pattern goes 1, 5, 9, so the next is 13, which isn't an option (14, 15, 10, 4). Looks like a source error. Left out."
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R10",
+   "slide": 10,
+   "prompt": "Write the number being added each time in this sequence",
+   "answer": "B",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R11",
+   "slide": 11,
+   "prompt": "Tilly is counting in 10s. What number does she say next?",
+   "answer": "A",
+   "note": null
+  },
+  {
+   "seq": "M-L02-S08-algebraic-patterns-continued",
+   "id": "R12",
+   "slide": 12,
+   "prompt": "Write the number being subtracted each time in this sequence",
+   "answer": "A",
+   "note": null
+  }
+ ],
+ "child_wording": 111,
+ "worked_examples": [
+  {
+   "lesson": "M-ASMD-addition/LP01",
+   "equation": "22 + 51",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP02",
+   "equation": "24 + 51",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP03",
+   "equation": "22 + 19",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP04",
+   "equation": "47 + 29",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP05",
+   "equation": "821 + 147",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP06",
+   "equation": "374 + 149",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP07",
+   "equation": "298 + 551 + 126",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP08",
+   "equation": "688 + 265",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP09",
+   "equation": "1.52 + 3.15",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP10",
+   "equation": "1.59 + 2.14",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-division/LP01",
+   "equation": "56 ÷ 8",
+   "steps": 3,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP02",
+   "equation": "68 ÷ 2",
+   "steps": 3,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP03",
+   "equation": "96 ÷ 3",
+   "steps": 3,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP04",
+   "equation": "72 ÷ 3",
+   "steps": 3,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP05",
+   "equation": "76 ÷ 3",
+   "steps": 4,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP06",
+   "equation": "76 ÷ 3",
+   "steps": 4,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP07",
+   "equation": "8.46 ÷ 3",
+   "steps": 4,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-division/LP08",
+   "equation": "7 ÷ 4",
+   "steps": 4,
+   "source": "mockup"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP01",
+   "equation": "5 × 3",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP02",
+   "equation": "43 × 2",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP03",
+   "equation": "23 × 2",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP04",
+   "equation": "26 × 4",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP05",
+   "equation": "24 × 12",
+   "steps": 7,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP06",
+   "equation": "35 × 12",
+   "steps": 7,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP07",
+   "equation": "1.54 × 3",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "equation": "2.41 × 13",
+   "steps": 9,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP09",
+   "equation": "3.14 × 132",
+   "steps": 13,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP01",
+   "equation": "58 − 34",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP02",
+   "equation": "37 − 14",
+   "steps": 3,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP03",
+   "equation": "43 − 25",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP04",
+   "equation": "85 − 29",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP05",
+   "equation": "954 − 241",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP06",
+   "equation": "472 − 195",
+   "steps": 6,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP07",
+   "equation": "602 − 248",
+   "steps": 5,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP08",
+   "equation": "856 − 244",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP09",
+   "equation": "5.76 − 2.51",
+   "steps": 4,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP10",
+   "equation": "5.34 − 2.17",
+   "steps": 5,
+   "source": "generated"
+  },
+  {
+   "lesson": "M-L02-S01-place-value/LP01",
+   "equation": "345",
+   "steps": 4,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S01-place-value/LP02",
+   "equation": "527",
+   "steps": 4,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S01-place-value/LP12",
+   "equation": "38 + 25",
+   "steps": 4,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S02-additive-thinking/LP03",
+   "equation": "36 + 7",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S02-additive-thinking/LP04",
+   "equation": "42 − 5",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S02-additive-thinking/LP05",
+   "equation": "34 + 25",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S02-additive-thinking/LP06",
+   "equation": "67 − 24",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S02-additive-thinking/LP09",
+   "equation": "38 + 19",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S03-multiplicative-thinking/LP03",
+   "equation": "3 × 4",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S03-multiplicative-thinking/LP10",
+   "equation": "12 ÷ 3",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S04-introducing-fractions/LP03",
+   "equation": "1/4 of 12",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S04-introducing-fractions/LP08",
+   "equation": "1/8 of 16",
+   "steps": 4,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S05-time-and-statistics/LP04",
+   "equation": "3 o'clock",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S05-time-and-statistics/LP05",
+   "equation": "half past 4",
+   "steps": 2,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S05-time-and-statistics/LP06",
+   "equation": "quarter past 2",
+   "steps": 3,
+   "source": "authored"
+  },
+  {
+   "lesson": "M-L02-S08-algebraic-patterns-continued/LP01",
+   "equation": "14, 17, 20, 23, …",
+   "steps": 3,
+   "source": "authored"
+  }
+ ],
+ "rejected_practice": [
+  {
+   "lesson": "M-ASMD-addition/LP10",
+   "prompt": "30.99 + 21.99",
+   "source_answer": "52",
+   "calculated": "52.98",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP10",
+   "prompt": "1.15 + 2.10 + 11.03",
+   "source_answer": "14.38",
+   "calculated": "14.28",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-addition/LP10",
+   "prompt": "1.34 + 8.34 + 1.24",
+   "source_answer": "11.01",
+   "calculated": "10.92",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-division/LP02",
+   "prompt": "43 ÷ 2",
+   "source_answer": "23",
+   "calculated": "21.5",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-division/LP02",
+   "prompt": "84 ÷ 34",
+   "source_answer": "21",
+   "calculated": "2.4705882352941178",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-division/LP06",
+   "prompt": "642 ÷ 5",
+   "source_answer": "128 3/5",
+   "calculated": "128 2/5",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-division/LP08",
+   "prompt": "76 ÷ 4",
+   "source_answer": "12 r 1",
+   "calculated": "19 r 0",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-division/LP08",
+   "prompt": "87 ÷ 3",
+   "source_answer": "28 r 3",
+   "calculated": "29 r 0",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP06",
+   "prompt": "52 × 12",
+   "source_answer": "636",
+   "calculated": "624",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP06",
+   "prompt": "0 + 0",
+   "source_answer": "10",
+   "calculated": "0",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP06",
+   "prompt": "53 × 11",
+   "source_answer": "165",
+   "calculated": "583",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP07",
+   "prompt": "12.3 × 3",
+   "source_answer": "3.69",
+   "calculated": "36.9",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "prompt": "78.49 × 3",
+   "source_answer": "23547",
+   "calculated": "235.47",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "prompt": "894.87 × 2",
+   "source_answer": "178974",
+   "calculated": "1789.74",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "prompt": "13.1 × 9",
+   "source_answer": "1179",
+   "calculated": "117.9",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "prompt": "23.78 × 23",
+   "source_answer": "54694",
+   "calculated": "546.94",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP08",
+   "prompt": "23.29 × 28",
+   "source_answer": "652.1",
+   "calculated": "652.12",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-multiplication/LP09",
+   "prompt": "4.08 + 140",
+   "source_answer": "571.20",
+   "calculated": "144.08",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP06",
+   "prompt": "823 - 465",
+   "source_answer": "58",
+   "calculated": "358",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP06",
+   "prompt": "4596 - 228",
+   "source_answer": "4308",
+   "calculated": "4368",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP07",
+   "prompt": "480 - 249",
+   "source_answer": "201",
+   "calculated": "231",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP07",
+   "prompt": "605 - 248",
+   "source_answer": "443",
+   "calculated": "357",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP07",
+   "prompt": "908 - 420",
+   "source_answer": "528",
+   "calculated": "488",
+   "where": "slide-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP08",
+   "prompt": "163 - 126",
+   "source_answer": "232",
+   "calculated": "37",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP08",
+   "prompt": "35 - 35",
+   "source_answer": "140",
+   "calculated": "0",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP10",
+   "prompt": "5.82 - 5.44",
+   "source_answer": "0.08",
+   "calculated": "0.38",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP10",
+   "prompt": "20.80 - 11.25",
+   "source_answer": "9.25",
+   "calculated": "9.55",
+   "where": "alt-text"
+  },
+  {
+   "lesson": "M-ASMD-subtraction/LP10",
+   "prompt": "458.42 - 34.51",
+   "source_answer": "420.91",
+   "calculated": "423.91",
+   "where": "alt-text"
+  }
+ ],
+ "issues": {
+  "M-ASMD-addition": [
+   "LP10: answer for '30.99 + 21.99' is '52' but calculates as '52.98' (check 7)",
+   "LP10: answer for '1.15 + 2.10 + 11.03' is '14.38' but calculates as '14.28' (check 7)",
+   "LP10: answer for '1.34 + 8.34 + 1.24' is '11.01' but calculates as '10.92' (check 7)"
+  ],
+  "M-ASMD-division": [
+   "LP02: answer for '43 ÷ 2' is '23' but calculates as '21.5' (check 7)",
+   "LP02: answer for '84 ÷ 34' is '21' but calculates as '2.4705882352941178' (check 7)",
+   "LP06: answer for '642 ÷ 5' is '128 3/5' but calculates as '128 2/5' (check 7)",
+   "LP08: answer for '76 ÷ 4' is '12 r 1' but calculates as '19 r 0' (check 7)",
+   "LP08: answer for '87 ÷ 3' is '28 r 3' but calculates as '29 r 0' (check 7)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)"
+  ],
+  "M-ASMD-multiplication": [
+   "LP06: answer for '52 × 12' is '636' but calculates as '624' (check 7)",
+   "LP06: answer for '0 + 0' is '10' but calculates as '0' (check 7)",
+   "LP06: answer for '53 × 11' is '165' but calculates as '583' (check 7)",
+   "LP07: answer for '12.3 × 3' is '3.69' but calculates as '36.9' (check 7)",
+   "LP08: answer for '78.49 × 3' is '23547' but calculates as '235.47' (check 7)",
+   "LP08: answer for '894.87 × 2' is '178974' but calculates as '1789.74' (check 7)",
+   "LP08: answer for '13.1 × 9' is '1179' but calculates as '117.9' (check 7)",
+   "LP08: answer for '23.78 × 23' is '54694' but calculates as '546.94' (check 7)",
+   "LP08: answer for '23.29 × 28' is '652.1' but calculates as '652.12' (check 7)",
+   "LP09: answer for '4.08 + 140' is '571.20' but calculates as '144.08' (check 7)"
+  ],
+  "M-ASMD-subtraction": [
+   "LP06: answer for '823 - 465' is '58' but calculates as '358' (check 7)",
+   "LP06: answer for '4596 - 228' is '4308' but calculates as '4368' (check 7)",
+   "LP07: answer for '480 - 249' is '201' but calculates as '231' (check 7)",
+   "LP07: answer for '605 - 248' is '443' but calculates as '357' (check 7)",
+   "LP07: answer for '908 - 420' is '528' but calculates as '488' (check 7)",
+   "LP08: answer for '163 - 126' is '232' but calculates as '37' (check 7)",
+   "LP08: answer for '35 - 35' is '140' but calculates as '0' (check 7)",
+   "LP10: answer for '5.82 - 5.44' is '0.08' but calculates as '0.38' (check 7)",
+   "LP10: answer for '20.80 - 11.25' is '9.25' but calculates as '9.55' (check 7)",
+   "LP10: answer for '458.42 - 34.51' is '420.91' but calculates as '423.91' (check 7)",
+   "Check 3: LP02 code VC2M1N04 is not in the overview table",
+   "Check 3: LP02 code VC2M7N06 is not in the overview table",
+   "Check 3: LP02 code VC2M8N04 is not in the overview table",
+   "LP02: level changed from [1, 6] to [2, 3] to match the overview (fixed by hand)"
+  ],
+  "M-L02-S01-place-value": [
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 0 department practice items with answers (needs_answers)",
+   "Check 4: LP08 has 4 stages",
+   "Check 6: LP08 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP09 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP10 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP11 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP12 has 0 department practice items with answers (needs_answers)",
+   "LP03: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "LP06: no worked example yet",
+   "LP07: no worked example yet",
+   "LP08: no worked example yet",
+   "LP09: no worked example yet",
+   "LP10: no worked example yet",
+   "LP11: no worked example yet"
+  ],
+  "M-L02-S02-additive-thinking": [
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 5: LP06 stage 5 refers to slide(s) [2, 4, 5, 6]; its main deck has 1 slides",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP08 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP09 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP10 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP11 has 0 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP07: no worked example yet",
+   "LP08: no worked example yet",
+   "LP10: no worked example yet",
+   "LP11: no worked example yet",
+   "Retrieval R16 (slide 16) left out: No option fits: the box in 10 + [ ] is 2, and the total 12 is option B. Left out until you decide."
+  ],
+  "M-L02-S03-multiplicative-thinking": [
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP09 has 2 department practice items with answers (needs_answers)",
+   "Check 6: LP10 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP11 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP12 has 1 department practice items with answers (needs_answers)",
+   "Check 6: LP13 has 1 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "LP06: no worked example yet",
+   "LP07: no worked example yet",
+   "LP08: no worked example yet",
+   "LP09: no worked example yet",
+   "LP11: no worked example yet",
+   "LP12: no worked example yet",
+   "LP13: no worked example yet"
+  ],
+  "M-L02-S04-introducing-fractions": [
+   "Same file appears 2 times: LP01_Identifying_one-half_as_2_equal_parts/KeyResource3_Flip_make_play_M_LF_S4.pdf, LP08_Use_repeated_halves_to_create_halves_quarters_and_eighths/KeyResource3_Flip_make_play_M_LF_S4.pdf",
+   "Same file appears 4 times: LP02_Partition_shapes_into_halves_quarters_and_eighths/KeyResource2_MOR_M_L2_S4.xlsx, LP04_Partitioning_lengths_to_represent_fractions/KeyResource2_MOR_M_L2_S4.xlsx, LP07_Creating_a_whole_by_repeating_fractions/KeyResource2_MOR_M_L2_S4.xlsx, LP08_Use_repeated_halves_to_create_halves_quarters_and_eighths/KeyResource2_MOR_M_L2_S4.xlsx",
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP08 has 0 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "LP06: no worked example yet",
+   "LP07: no worked example yet",
+   "Retrieval R15: option(s) B missing from the slide's alt text, added from the slide image"
+  ],
+  "M-L02-S05-time-and-statistics": [
+   "Check 3: LP04 code VC2M2M04 is not in the overview table",
+   "Check 3: LP05 code VC2M2M04 is not in the overview table",
+   "Check 3: LP06 code VC2M2M04 is not in the overview table",
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP08 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP09 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP10 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP11 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP12 has 0 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP03: no worked example yet",
+   "LP07: no worked example yet",
+   "LP08: no worked example yet",
+   "LP09: no worked example yet",
+   "LP10: no worked example yet",
+   "LP11: no worked example yet",
+   "LP12: no worked example yet",
+   "Retrieval R06 (slide 6) left out: 'Between 25 December and 1 January' could be 6 or 7 days. Left out until you decide."
+  ],
+  "M-L02-S06-measurement": [
+   "Same file appears 2 times: KeyResource1_Fruit_Market_Adventure_L2_S6.pptx, LP01_Indirect_comparisons/KeyResource1_Fruit_Market_Adventure_L2_S6.pptx",
+   "Same file appears 2 times: L2_Retrieval_Resources_Sequence_6_Measurement_length_mass_and_capacity.pptx, LP01_Indirect_comparisons/L2_Retrieval_Resources_Sequence_6_Measurement_length_mass_and_capacity.pptx",
+   "Same file appears 2 times: L2_S6_Sequence_overview_Measurement.pdf, LP01_Indirect_comparisons/L2_S6_Sequence_overview_Measurement.pdf",
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP07 has 1 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP03: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "LP06: no worked example yet",
+   "LP07: no worked example yet",
+   "Retrieval R08 (slide 8) left out: 'Best item to measure a foot' could be the cube (a uniform unit) or the sock. Left out until you decide."
+  ],
+  "M-L02-S07-directions-turns-and-pathways": [
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "LP01: no worked example yet",
+   "LP02: no worked example yet",
+   "LP03: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "Retrieval R10 (slide 10) left out: The route depends on which way the bird faces at the start, which the slide doesn't say. Left out until you decide."
+  ],
+  "M-L02-S08-algebraic-patterns-continued": [
+   "Check 6: LP01 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP02 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP03 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP04 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP05 has 0 department practice items with answers (needs_answers)",
+   "Check 6: LP06 has 0 department practice items with answers (needs_answers)",
+   "LP02: no worked example yet",
+   "LP03: no worked example yet",
+   "LP04: no worked example yet",
+   "LP05: no worked example yet",
+   "LP06: no worked example yet",
+   "Retrieval R07 (slide 7) left out: Could mean the 2 shapes to add (A) or the whole next pattern (D). Left out until you decide.",
+   "Retrieval R08 (slide 8) left out: Pattern goes 1, 5, 9, so the next is 13, which isn't an option (14, 15, 10, 4). Looks like a source error. Left out."
+  ]
+ }
+}

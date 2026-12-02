@@ -1,0 +1,43 @@
+{
+ "retrieval": {
+  "R05": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R06": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R07": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "Could mean the 2 shapes to add (A) or the whole next pattern (D). Left out until you decide.",
+   "exclude": true
+  },
+  "R08": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "Pattern goes 1, 5, 9, so the next is 13, which isn't an option (14, 15, 10, 4). Looks like a source error. Left out.",
+   "exclude": true
+  },
+  "R10": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R11": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R12": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  }
+ }
+}

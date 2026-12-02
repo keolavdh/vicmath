@@ -1,0 +1,215 @@
+{
+ "1": {
+  "renderer": "bar_model",
+  "equation": "56 ÷ 8",
+  "context": "Amelia has 56 flowers and is making 8 bouquets. How many flowers go in each bouquet?",
+  "whole": "56",
+  "parts": 8,
+  "part_label": "7",
+  "steps": [
+   {
+    "parts": 0,
+    "note": "Find the key information. The whole is 56 flowers – draw it as the top bar."
+   },
+   {
+    "parts": 1,
+    "note": "There are 8 bouquets, so split the bar below into 8 equal parts."
+   },
+   {
+    "parts": 2,
+    "note": "8 × 7 = 56, so each part is 7. Each bouquet has 7 flowers."
+   }
+  ]
+ },
+ "2": {
+  "renderer": "short_division",
+  "equation": "68 ÷ 2",
+  "answer": "34",
+  "context": "Share 6 tens and 8 ones equally between 2 groups.",
+  "divisor": "2",
+  "steps": [
+   {
+    "q": "   ",
+    "d": "6 8",
+    "note": "Write the dividend (68) under the bar and the divisor (2) outside it."
+   },
+   {
+    "q": "3  ",
+    "d": "6 8",
+    "note": "6 tens shared between 2 is 3 tens. Write 3 above the tens."
+   },
+   {
+    "q": "3 4",
+    "d": "6 8",
+    "note": "8 ones shared between 2 is 4 ones. The quotient is 34."
+   }
+  ]
+ },
+ "3": {
+  "renderer": "short_division",
+  "equation": "96 ÷ 3",
+  "answer": "32",
+  "context": "Divide the tens, then the ones, then combine.",
+  "divisor": "3",
+  "steps": [
+   {
+    "q": "   ",
+    "d": "9 6",
+    "note": "Set out 96 ÷ 3 in the division algorithm."
+   },
+   {
+    "q": "3  ",
+    "d": "9 6",
+    "note": "9 tens ÷ 3 = 3 tens."
+   },
+   {
+    "q": "3 2",
+    "d": "9 6",
+    "note": "6 ones ÷ 3 = 2 ones. Combine: 32."
+   }
+  ]
+ },
+ "4": {
+  "renderer": "short_division",
+  "equation": "72 ÷ 3",
+  "answer": "24",
+  "context": "When a ten can’t be shared, rename it as 10 ones.",
+  "divisor": "3",
+  "steps": [
+   {
+    "q": "   ",
+    "d": "7 2",
+    "note": "Set out 72 ÷ 3 in the division algorithm."
+   },
+   {
+    "q": "2  ",
+    "d": "7¹2",
+    "note": "7 tens ÷ 3 = 2 tens with 1 ten left. Rename the ten as 10 ones and write it beside the 2."
+   },
+   {
+    "q": "2 4",
+    "d": "7¹2",
+    "note": "12 ones ÷ 3 = 4 ones. The quotient is 24."
+   }
+  ]
+ },
+ "5": {
+  "renderer": "short_division",
+  "equation": "76 ÷ 3",
+  "answer": "25 r 1",
+  "context": "Some amounts can’t be shared equally – what’s left over is the remainder.",
+  "divisor": "3",
+  "steps": [
+   {
+    "q": "   ",
+    "d": "7 6",
+    "note": "Set out 76 ÷ 3 in the division algorithm."
+   },
+   {
+    "q": "2  ",
+    "d": "7¹6",
+    "note": "7 tens ÷ 3 = 2 tens with 1 ten left. Rename it: 16 ones."
+   },
+   {
+    "q": "2 5",
+    "d": "7¹6",
+    "note": "16 ones ÷ 3 = 5 ones, with 1 one left over."
+   },
+   {
+    "q": "2 5",
+    "r": " r 1",
+    "d": "7¹6",
+    "note": "1 can’t be shared between 3, so write it as the remainder: 25 r 1."
+   }
+  ]
+ },
+ "6": {
+  "renderer": "short_division",
+  "equation": "76 ÷ 3",
+  "answer": "25⅓",
+  "context": "The remainder becomes the numerator; the divisor becomes the denominator.",
+  "divisor": "3",
+  "steps": [
+   {
+    "q": "   ",
+    "d": "7 6",
+    "note": "Set out 76 ÷ 3 in the division algorithm."
+   },
+   {
+    "q": "2  ",
+    "d": "7¹6",
+    "note": "7 tens ÷ 3 = 2 tens, 1 ten left. Rename it: 16 ones."
+   },
+   {
+    "q": "2 5",
+    "r": " r 1",
+    "d": "7¹6",
+    "note": "16 ÷ 3 = 5 remainder 1."
+   },
+   {
+    "q": "2 5",
+    "r": " ⅓",
+    "d": "7¹6",
+    "note": "Write the remainder over the divisor: 1 out of 3 equal parts, so 25⅓."
+   }
+  ]
+ },
+ "7": {
+  "renderer": "short_division",
+  "equation": "8.46 ÷ 3",
+  "answer": "2.82",
+  "context": "Line up the decimal point in the quotient with the one in the dividend.",
+  "divisor": "3",
+  "steps": [
+   {
+    "q": "       ",
+    "d": "8 . 4 6",
+    "note": "Set out 8.46 ÷ 3. Place the decimal point in the quotient straight away."
+   },
+   {
+    "q": "2 .    ",
+    "d": "8 .²4 6",
+    "note": "8 ones ÷ 3 = 2 with 2 left. Rename 2 ones as 20 tenths: 24 tenths."
+   },
+   {
+    "q": "2 . 8  ",
+    "d": "8 .²4 6",
+    "note": "24 tenths ÷ 3 = 8 tenths."
+   },
+   {
+    "q": "2 . 8 2",
+    "d": "8 .²4 6",
+    "note": "6 hundredths ÷ 3 = 2 hundredths. The answer is 2.82."
+   }
+  ]
+ },
+ "8": {
+  "renderer": "short_division",
+  "equation": "7 ÷ 4",
+  "answer": "1.75",
+  "context": "Instead of stopping at a remainder, add zeros after the decimal point and keep dividing.",
+  "divisor": "4",
+  "steps": [
+   {
+    "q": "       ",
+    "d": "7 . 0 0",
+    "note": "Set out 7 ÷ 4. Write 7 as 7.00 so there is room to keep dividing."
+   },
+   {
+    "q": "1 .    ",
+    "d": "7 .³0 0",
+    "note": "7 ÷ 4 = 1 with 3 left. Rename 3 ones as 30 tenths."
+   },
+   {
+    "q": "1 . 7  ",
+    "d": "7 .³0²0",
+    "note": "30 tenths ÷ 4 = 7 tenths with 2 left. Rename as 20 hundredths."
+   },
+   {
+    "q": "1 . 7 5",
+    "d": "7 .³0²0",
+    "note": "20 hundredths ÷ 4 = 5 hundredths. The answer is 1.75."
+   }
+  ]
+ }
+}

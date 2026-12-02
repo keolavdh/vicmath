@@ -1,0 +1,87 @@
+{
+ "retrieval": {
+  "R07": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R08": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R09": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R10": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R11": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R12": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R13": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R14": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R15": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R16": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "No option fits: the box in 10 + [ ] is 2, and the total 12 is option B. Left out until you decide.",
+   "exclude": true
+  },
+  "R17": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R21": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R22": {
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "source": "authored",
+   "checked": false,
+   "note": "All four amounts make $47, so it's shown as 'pick all that are right'."
+  },
+  "R23": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R24": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "retrieval": {
+    "R06": {
+      "answer": "B",
+      "source": "authored",
+      "checked": false
+    },
+    "R07": {
+      "answer": "C",
+      "source": "authored",
+      "checked": false
+    },
+    "R08": {
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "source": "authored",
+      "checked": false,
+      "note": "All four show one quarter, so it's shown as 'pick all that are right'."
+    },
+    "R09": {
+      "answer": "A",
+      "source": "authored",
+      "checked": false
+    },
+    "R10": {
+      "answer": "C",
+      "source": "authored",
+      "checked": false
+    },
+    "R12": {
+      "answer": "B",
+      "source": "authored",
+      "checked": false
+    },
+    "R14": {
+      "answer": "D",
+      "source": "authored",
+      "checked": false
+    },
+    "R15": {
+      "answer": "B",
+      "source": "authored",
+      "checked": false,
+      "options": [
+        {
+          "id": "B",
+          "text": "16"
+        }
+      ],
+      "note": "Option B (16) is missing from the slide's alt text; added from the slide image."
+    },
+    "R16": {
+      "answer": "C",
+      "source": "authored",
+      "checked": false
+    },
+    "R17": {
+      "answer": "D",
+      "source": "authored",
+      "checked": false
+    }
+  }
+}

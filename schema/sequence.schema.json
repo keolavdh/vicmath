@@ -1,0 +1,363 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VicMath sequence",
+  "type": "object",
+  "required": [
+    "id",
+    "source",
+    "mode",
+    "subject",
+    "strand",
+    "title",
+    "pack_level",
+    "level_span",
+    "curriculum",
+    "lessons",
+    "issues"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^M-(L[0-9A-Z]+-S[0-9]+|ASMD)-[a-z0-9-]+$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "zip",
+        "extracted_at",
+        "source_modified",
+        "source_year",
+        "copyright",
+        "licence"
+      ],
+      "properties": {
+        "zip": {
+          "type": "string"
+        },
+        "overview_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "topic_code": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "extracted_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_modified": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "source_year": {
+          "type": "integer"
+        },
+        "copyright": {
+          "type": "string"
+        },
+        "licence": {
+          "type": "string"
+        }
+      }
+    },
+    "mode": {
+      "enum": [
+        "independent",
+        "together"
+      ]
+    },
+    "subject": {
+      "const": "Mathematics"
+    },
+    "strand": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "pack_level": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "level_span": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "curriculum": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "text"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "pattern": "^VC2M"
+          },
+          "level": {},
+          "strand": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/lesson"
+      }
+    },
+    "retrieval": {
+      "type": "array"
+    },
+    "summative": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "activities": {
+      "type": "array"
+    },
+    "references": {
+      "type": "array"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "shown_at_levels": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      },
+      "minItems": 1
+    },
+    "cross_level": {
+      "type": "boolean"
+    },
+    "strands": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "Number",
+          "Algebra",
+          "Measurement",
+          "Space",
+          "Statistics",
+          "Probability"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "lesson": {
+      "type": "object",
+      "required": [
+        "n",
+        "of",
+        "slug",
+        "title",
+        "levels",
+        "codes",
+        "objective",
+        "success_criteria",
+        "stages",
+        "practice",
+        "needs_adult"
+      ],
+      "properties": {
+        "n": {
+          "type": "integer"
+        },
+        "of": {
+          "type": "integer"
+        },
+        "slug": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "levels": {
+          "type": "array"
+        },
+        "codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "objective": {
+          "type": "string"
+        },
+        "objective_child": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "success_criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "n",
+              "kind",
+              "name"
+            ],
+            "properties": {
+              "n": {
+                "type": "integer"
+              },
+              "mins": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "kind": {
+                "enum": [
+                  "warm_up",
+                  "introduce",
+                  "guided",
+                  "independent",
+                  "consolidate",
+                  "exit_ticket"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "body_md": {
+                "type": "string"
+              },
+              "slides": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        },
+        "worked_examples": {
+          "type": "array"
+        },
+        "practice": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/practice"
+          }
+        },
+        "needs_adult": {
+          "type": "boolean"
+        },
+        "needs_answers": {
+          "type": "boolean"
+        },
+        "builds_on": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "leads_to": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "slides_url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "practice": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "prompt",
+        "answer",
+        "source",
+        "checked"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "equation",
+            "worded",
+            "multiple_choice",
+            "find_the_error",
+            "draw",
+            "code"
+          ]
+        },
+        "answer": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "integer",
+                "remainder",
+                "fraction",
+                "decimal",
+                "text",
+                "none",
+                "choice",
+                "program"
+              ]
+            }
+          }
+        },
+        "source": {
+          "enum": [
+            "alt-text",
+            "slide-text",
+            "authored"
+          ]
+        },
+        "checked": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

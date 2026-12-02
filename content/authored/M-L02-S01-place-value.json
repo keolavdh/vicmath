@@ -1,0 +1,97 @@
+{
+ "retrieval": {
+  "R07": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R08": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R10": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R11": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R12": {
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "source": "authored",
+   "checked": false,
+   "note": "All four options equal 765, so it's shown as 'pick all that are right'."
+  },
+  "R13": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R14": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R15": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R16": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R17": {
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "source": "authored",
+   "checked": false,
+   "note": "All four options equal 178, so it's shown as 'pick all that are right'."
+  },
+  "R18": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R19": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R20": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R22": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R23": {
+   "answer": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "source": "authored",
+   "checked": false,
+   "note": "All four options equal 58, so it's shown as 'pick all that are right'."
+  }
+ }
+}

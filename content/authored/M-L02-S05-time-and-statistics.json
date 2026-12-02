@@ -1,0 +1,36 @@
+{
+ "retrieval": {
+  "R05": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R06": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "'Between 25 December and 1 January' could be 6 or 7 days. Left out until you decide.",
+   "exclude": true
+  },
+  "R07": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R08": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R09": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R10": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  }
+ }
+}

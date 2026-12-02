@@ -1,0 +1,39 @@
+{
+ "retrieval": {
+  "R06": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R11": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R12": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R13": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R15": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R16": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R17": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  }
+ }
+}

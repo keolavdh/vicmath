@@ -1,0 +1,753 @@
+{
+ "built": "2026-12-02",
+ "sequences": [
+  {
+   "id": "M-L02-S01-place-value",
+   "title": "Place value",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 12,
+   "codes": [
+    "VC2M2N01",
+    "VC2M2N02",
+    "VC2M2N04"
+   ],
+   "lesson_titles": [
+    "Name and record 3-digit numbers",
+    "Read, make and record 3-digit numbers",
+    "Make 3-digit numbers using physical materials",
+    "Make and rename 3-digit numbers",
+    "Record, partition and rename 3-digit numbers",
+    "Renaming 3-digit numbers to solve addition",
+    "Pattern and structures in the place value system",
+    "Counting using place value patterns and structures",
+    "Locating and ordering numbers on a number line",
+    "Comparing and ordering 3-digit numbers on a number line",
+    "Addition of 2-digit numbers using renaming",
+    "Adding 2-digit numbers with number lines"
+   ],
+   "vocabulary": [
+    "Benchmark",
+    "Bridging",
+    "Column",
+    "Denomination",
+    "Digit",
+    "Equivalent",
+    "Estimate",
+    "Hundreds",
+    "Non-standard grouping",
+    "Number line",
+    "Order",
+    "Partition",
+    "Rearrange",
+    "Reasonable",
+    "Regroup",
+    "Rename",
+    "Represent",
+    "Standard grouping",
+    "Total"
+   ],
+   "source_modified": "2026-06-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 15
+  },
+  {
+   "id": "M-L02-S02-additive-thinking",
+   "title": "Additive thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M2A02",
+    "VC2M2N02",
+    "VC2M2N04",
+    "VC2M2N06"
+   ],
+   "lesson_titles": [
+    "Addition and subtraction facts to 20",
+    "Add multiple addends to make 20",
+    "Add 1- and 2-digit numbers using jump strategy",
+    "Subtract 1-digit numbers using jump strategy",
+    "Adding 2-digit numbers using the jump strategy",
+    "Subtracting 2-digit numbers using the jump strategy",
+    "Adding 2-digit numbers using partitioning",
+    "Subtracting 2-digit numbers using partitioning",
+    "Adding 2-digit numbers using compensation",
+    "Selecting strategies to add two-digit numbers",
+    "Applying addition strategies in financial contexts"
+   ],
+   "vocabulary": [
+    "10s",
+    "10s and 1s",
+    "1s",
+    "Addends",
+    "Balance",
+    "Bridging",
+    "Budget",
+    "Cents",
+    "Combine",
+    "Compensation",
+    "Compensation strategy",
+    "Dollars",
+    "Jump strategy",
+    "Number sentence",
+    "Ones",
+    "Open number line",
+    "Partition",
+    "Rounding",
+    "Split strategy",
+    "Sum",
+    "Tens",
+    "Tens and ones",
+    "[download the VCAA Mathematics Glossary (Word | 3300 KB)](https://victoriancurriculum.vcaa.vic.edu.au/LearningArea/LoadFile?learningArea=mathematics&subject=mathematics-version-2-0&name=Mathematics%20V2%20Glossary.docx&storage=Glossary)",
+    "visit the Department of Education’s [online Numeracy Glossary](https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/maths/Pages/glossary.aspx)"
+   ],
+   "source_modified": "2026-11-11",
+   "extracted_at": "2026-12-03",
+   "quiz": 14
+  },
+  {
+   "id": "M-L02-S03-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 13,
+   "codes": [
+    "VC2M2A03",
+    "VC2M2A04",
+    "VC2M2N05",
+    "VC2M2N06",
+    "VC2M3A03",
+    "VC2M3N05"
+   ],
+   "lesson_titles": [
+    "Recognise and make equal groups",
+    "Add equal groups",
+    "Linking arrays with multiplication",
+    "Strategies for ×2 multiplication facts",
+    "Understanding doubles",
+    "Strategies for ×10 multiplication facts",
+    "Understanding halving",
+    "Strategies for ×5 multiplication facts",
+    "Solving problems involving multiplication",
+    "Representing division as sharing using arrays",
+    "Representing division using grouping",
+    "Solving problems involving division",
+    "Exploring partial arrays"
+   ],
+   "vocabulary": [
+    "Array",
+    "Column",
+    "Commutative",
+    "Divide/division",
+    "Double",
+    "Equal",
+    "Group",
+    "Group size",
+    "Grouping",
+    "Halving/half",
+    "Multiplication",
+    "Partial Array",
+    "Product",
+    "Repeated addition",
+    "Row",
+    "Share/sharing",
+    "Sharing",
+    "Total",
+    "Unequal"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L02-S04-introducing-fractions",
+   "title": "Introducing fractions",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement",
+    "Algebra"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M2M02",
+    "VC2M2N03"
+   ],
+   "lesson_titles": [
+    "Identifying one-half as 2 equal parts",
+    "Partition shapes into halves, quarters and eighths",
+    "Partition groups into halves, quarters and eighths",
+    "Partitioning lengths to represent fractions",
+    "Comparing fractions of a shape",
+    "Comparing fractions of a collection",
+    "Creating a whole by repeating fractions",
+    "Use repeated halves to create halves, quarters and eighths"
+   ],
+   "vocabulary": [
+    "Collections",
+    "Doubling",
+    "Eighths",
+    "Equal groups",
+    "Greater than, and > symbol",
+    "Halves",
+    "Length",
+    "Less than, and < symbol",
+    "Partition",
+    "Quarters",
+    "Whole",
+    "[download the VCAA Mathematics Glossary (Word | 3300 KB)](https://victoriancurriculum.vcaa.vic.edu.au/LearningArea/LoadFile?learningArea=mathematics&subject=mathematics-version-2-0&name=Mathematics%20V2%20Glossary.docx&storage=Glossary)",
+    "eighths",
+    "visit the Department of Education’s [online Numeracy Glossary](https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/maths/Pages/glossary.aspx)"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-L02-S08-algebraic-patterns-continued",
+   "title": "Algebraic patterns continued",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M2A01"
+   ],
+   "lesson_titles": [
+    "Introducing number patterns",
+    "Introducing additive patterns with shapes",
+    "Finding the rule in an additive pattern",
+    "Creating patterns from a rule",
+    "Creating and representing additive patterns",
+    "Identifying missing elements in additive patterns"
+   ],
+   "vocabulary": [
+    "Array",
+    "Decreasing",
+    "Element",
+    "Increasing",
+    "Pictorial representation",
+    "Repeating pattern",
+    "Term",
+    "Unit of repeat"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-L02-S05-time-and-statistics",
+   "title": "Time and statistics",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Statistics"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 12,
+   "codes": [
+    "VC2M2M03",
+    "VC2M2M04",
+    "VC2M2ST01",
+    "VC2M2ST02"
+   ],
+   "lesson_titles": [
+    "Identifying days and dates on a calendar",
+    "Using a calendar to find and interpret information",
+    "Calculating the duration of time between events on a calendar",
+    "Analog clocks: telling the time to the o’clock",
+    "Analog clocks: Telling the time to the half hour",
+    "Analog clocks: Telling the time to the quarter of an hour",
+    "Collect and display data – lists and tables",
+    "Display data – picture graphs (various scales)",
+    "Interpret picture graphs",
+    "Display data – column graphs",
+    "Interpret column graphs",
+    "Compare graphical representations"
+   ],
+   "vocabulary": [
+    "After",
+    "Analog clock",
+    "Answer",
+    "Axis",
+    "Bar",
+    "Before",
+    "Between",
+    "Collect",
+    "Column",
+    "Column graph",
+    "Compare",
+    "Data",
+    "Date",
+    "Day",
+    "Duration",
+    "Half past",
+    "Horizontal",
+    "Hour",
+    "Hour hand",
+    "Interpret",
+    "Key",
+    "Label",
+    "List",
+    "Minute",
+    "Minute hand",
+    "Minutes",
+    "Month",
+    "More/fewer",
+    "Most/least",
+    "O’clock",
+    "Picture graph",
+    "Quarter past",
+    "Quarter to",
+    "Question",
+    "Record",
+    "Row",
+    "Scale",
+    "Symbol",
+    "Table",
+    "Time",
+    "Vertical",
+    "Week",
+    "Weekday",
+    "Weekend"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-L02-S06-measurement",
+   "title": "Measurement",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Statistics",
+    "Number"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M2M01",
+    "VC2M2N04",
+    "VC2M2ST01",
+    "VC2M2ST02"
+   ],
+   "lesson_titles": [
+    "Comparing length using indirect comparison",
+    "Measuring length using informal units",
+    "Comparing mass using hefting and balance scales",
+    "Measuring and comparing the mass of objects using balance scales",
+    "Investigating mass using graphs",
+    "Estimating, measuring and comparing capacity",
+    "Comparing capacity"
+   ],
+   "vocabulary": [
+    "Balance scales",
+    "Capacity",
+    "Column graph",
+    "Conservation",
+    "Data display",
+    "Heavier",
+    "Hefting",
+    "Height",
+    "Horizontal axis",
+    "Indirect comparison",
+    "Informal units",
+    "Length",
+    "Lighter",
+    "Mass",
+    "Picture graph",
+    "Vertical axis",
+    "Weight",
+    "Width"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L02-S07-directions-turns-and-pathways",
+   "title": "Directions, turns and pathways",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Measurement"
+   ],
+   "level_span": [
+    2,
+    2
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M2M05",
+    "VC2M2SP02"
+   ],
+   "lesson_titles": [
+    "Directional language",
+    "Using directional language to describe pathways",
+    "Using directional language - clockwise and anticlockwise",
+    "Giving instructions using location and ordinal language",
+    "Using a map to design, describe and follow pathways"
+   ],
+   "vocabulary": [
+    "Anticlockwise",
+    "Backward",
+    "Beside",
+    "Clockwise",
+    "Forward",
+    "Half turn",
+    "In front of",
+    "Left",
+    "Near",
+    "Next to",
+    "Ordinal language (e.g. first, second to tenths, next, finally)",
+    "Positional language (e.g. next to, beside, under, near, in front of)",
+    "Quarter turn",
+    "Right",
+    "Three-quarter turn",
+    "Turn language (e.g. quarter turn, half turn, three-quarter turn)"
+   ],
+   "source_modified": "2026-06-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-ASMD-addition",
+   "title": "Addition",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    2,
+    6
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cross_level": true,
+   "lessons": 10,
+   "codes": [
+    "VC2M2N04",
+    "VC2M3N04",
+    "VC2M3N08",
+    "VC2M4N01",
+    "VC2M4N06",
+    "VC2M5N09",
+    "VC2M6N04"
+   ],
+   "lesson_titles": [
+    "Adding within 100 without regrouping (base 10 materials)",
+    "Adding within 100 without renaming (vertical algorithm)",
+    "Adding within 100 with regrouping (base 10 materials)",
+    "Adding within 100 with renaming (vertical algorithm)",
+    "Adding within 1000 without renaming (vertical algorithm)",
+    "Adding within 1000 with renaming (vertical algorithm)",
+    "Adding multiple addends (vertical algorithm)",
+    "Bar model addition problem solving",
+    "Adding decimals to hundredths without regrouping",
+    "Adding decimals to hundredths with regrouping"
+   ],
+   "vocabulary": [
+    "Addend",
+    "Addition",
+    "Bar model",
+    "Base 10 blocks",
+    "Decimal",
+    "Equation",
+    "Expanded notation",
+    "Hundredths",
+    "Partition",
+    "Parts",
+    "Place value",
+    "Regroup",
+    "Regrouping",
+    "Rename",
+    "Renaming",
+    "Sum",
+    "Tenths",
+    "Tenths, Hundredths",
+    "Vertical algorithm",
+    "Whole"
+   ],
+   "source_modified": "2026-09-10",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-ASMD-division",
+   "title": "Division",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    2,
+    6
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cross_level": true,
+   "lessons": 8,
+   "codes": [
+    "VC2M2N05",
+    "VC2M2N06",
+    "VC2M3N05",
+    "VC2M4N06",
+    "VC2M5N07",
+    "VC2M6N06"
+   ],
+   "lesson_titles": [
+    "Dividing using bar models",
+    "Dividing without regrouping (algorithm & base 10)",
+    "Dividing without renaming (algorithm)",
+    "Dividing with renaming (algorithm)",
+    "Dividing with remainders",
+    "Dividing with fractional remainders",
+    "Dividing decimals to hundredths with renaming",
+    "Dividing with decimal remainders"
+   ],
+   "vocabulary": [
+    "Algorithm",
+    "Bar model",
+    "Decimal",
+    "Decimal numbers",
+    "Denominator",
+    "Dividend",
+    "Division algorithm",
+    "Divisor",
+    "Fraction",
+    "Grouping",
+    "Hundredths",
+    "Numerator",
+    "Part",
+    "Quotient",
+    "Remainder",
+    "Rename",
+    "Renaming",
+    "Short division",
+    "Whole"
+   ],
+   "source_modified": "2025-07-22",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-ASMD-multiplication",
+   "title": "Multiplication",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    2,
+    6
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cross_level": true,
+   "lessons": 9,
+   "codes": [
+    "VC2M2N05",
+    "VC2M2N06",
+    "VC2M3N05",
+    "VC2M4N06",
+    "VC2M5N06",
+    "VC2M6N06"
+   ],
+   "lesson_titles": [
+    "Multiplication (bar model)",
+    "Multiply 2- and 1-digit numbers without regrouping (base 10)",
+    "Multiply 2- and 1-digit numbers without regrouping (algorithm)",
+    "Multiply 2- and 1-digit numbers with renaming (algorithm)",
+    "Multiply 2-digit numbers without renaming (algorithm)",
+    "Multiply 2-digit numbers with renaming (algorithm)",
+    "Multiply 1-digit numbers & decimals (hundredths, renaming)",
+    "Multiply 2-digit numbers & decimals (hundredths, renaming)",
+    "Multiply 3-digit numbers & decimals (hundredths, renaming)"
+   ],
+   "vocabulary": [
+    "Bar model",
+    "Decimal",
+    "Decimal numbers",
+    "Factor",
+    "Hundredths",
+    "Part",
+    "Partial product",
+    "Partition",
+    "Product",
+    "Renaming",
+    "Tenths",
+    "Vertical algorithm",
+    "Whole"
+   ],
+   "source_modified": "2025-08-04",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-ASMD-subtraction",
+   "title": "Subtraction",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    2,
+    6
+   ],
+   "pack_level": 2,
+   "shown_at_levels": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cross_level": true,
+   "lessons": 10,
+   "codes": [
+    "VC2M1N04",
+    "VC2M2N04",
+    "VC2M3N04",
+    "VC2M3N08",
+    "VC2M4N01",
+    "VC2M4N06",
+    "VC2M5N09",
+    "VC2M6N04",
+    "VC2M7N06",
+    "VC2M8N04"
+   ],
+   "lesson_titles": [
+    "Subtracting within 100 without regrouping (base 10 materials)",
+    "Subtraction of numbers within 100 without renaming (vertical algorithm)",
+    "Subtracting within 100 with regrouping (base 10 materials)",
+    "Subtracting within 100 with regrouping (vertical algorithm)",
+    "Subtracting 3-digit numbers without renaming (vertical algorithm)",
+    "Subtracting within 1000 with renaming (vertical algorithm)",
+    "Subtraction involving zeros with renaming (vertical algorithm)",
+    "Bar model subtraction problem solving",
+    "Subtracting decimals without regrouping",
+    "Subtracting decimals with regrouping"
+   ],
+   "vocabulary": [
+    "Bar model",
+    "Base 10 blocks",
+    "Decimal",
+    "Difference",
+    "Equation",
+    "Hundredths",
+    "Part",
+    "Partition",
+    "Place value",
+    "Place value parts",
+    "Regroup",
+    "Regrouping",
+    "Rename",
+    "Renaming",
+    "Subtract",
+    "Subtraction",
+    "Tenths",
+    "Vertical algorithm",
+    "Whole"
+   ],
+   "source_modified": "2026-09-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  }
+ ]
+}

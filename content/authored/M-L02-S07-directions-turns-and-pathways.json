@@ -1,0 +1,36 @@
+{
+ "retrieval": {
+  "R05": {
+   "answer": "B",
+   "source": "authored",
+   "checked": false
+  },
+  "R06": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R07": {
+   "answer": "C",
+   "source": "authored",
+   "checked": false
+  },
+  "R08": {
+   "answer": "D",
+   "source": "authored",
+   "checked": false
+  },
+  "R09": {
+   "answer": "A",
+   "source": "authored",
+   "checked": false
+  },
+  "R10": {
+   "answer": null,
+   "source": "authored",
+   "checked": false,
+   "note": "The route depends on which way the bird faces at the start, which the slide doesn't say. Left out until you decide.",
+   "exclude": true
+  }
+ }
+}
