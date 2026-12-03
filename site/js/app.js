@@ -3,7 +3,7 @@ import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
-import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz } from './kid.js';
+import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz, kidLevels } from './kid.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -14,6 +14,9 @@ const ST = { catalogue: null, seqs: {}, adult: false, level: '2', pads: {} };
 const app = () => $('#app');
 
 store.load();
+const savedLevel = store.get('level', null);
+if (savedLevel) ST.level = String(savedLevel);
+let levelChosen = !!savedLevel; // the first child screen asks for a level until one is picked
 
 // ---------- data ----------
 async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(`Couldn't load ${url}`); return r.json(); }
@@ -93,7 +96,7 @@ function header() {
 
 // ---------- views ----------
 async function home(level) {
-  ST.level = level;
+  ST.level = level; store.set('level', level); levelChosen = true;
   const cat = await catalogue();
   setTitle(level ? levelName(level) : '');
   const shown = cat.sequences.filter((s) => s.shown_at_levels.map(String).includes(String(level)));
@@ -432,12 +435,13 @@ async function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean);
   document.body.classList.remove('young');
-  const kidPage = !ST.adult && (!parts.length || ['level', 's', 'w'].includes(parts[0]));
+  const kidPage = !ST.adult && (!parts.length || ['level', 'levels', 's', 'w'].includes(parts[0]));
   document.body.classList.toggle('kid', kidPage);
   try {
     if (kidPage) {
-      if (parts[0] === 'level' && parts[1]) ST.level = parts[1];
-      if (parts[0] === 's' && parts[2] === 'quiz') await kidQuiz(parts[1]);
+      if (parts[0] === 'level' && parts[1]) { ST.level = parts[1]; store.set('level', ST.level); levelChosen = true; }
+      if (parts[0] === 'levels' || (!parts.length && !levelChosen)) await kidLevels(levelChosen ? ST.level : null);
+      else       if (parts[0] === 's' && parts[2] === 'quiz') await kidQuiz(parts[1]);
       else if (parts[0] === 's' && parts[2]) await kidLesson(parts[1], parts[2]);
       else if (parts[0] === 's') await kidLessons(parts[1], ST.level);
       else if (parts[0] === 'w') await kidWritten(ST.level);

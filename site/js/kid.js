@@ -42,10 +42,10 @@ function watchFit(box, inner) {
   const prev = cleanup; cleanup = () => { ro.disconnect(); if (prev) prev(); };
 }
 
-function shell({ back, backLabel = 'Back', title, progress, strand }) {
+function shell({ back, backLabel = 'Back', title, progress, strand, extra = '' }) {
   return `<div class="kscreen" ${strand ? `data-strand="${H.esc(strand)}"` : ''}>
     <div class="kbar">${back ? `<a class="kback" href="${back}" aria-label="${H.esc(backLabel)}"><span aria-hidden="true">‹</span></a>` : ''}
-      <h1 class="ktitle" tabindex="-1">${H.esc(title)}</h1>${progress || ''}${sayBtn()}</div>
+      <h1 class="ktitle" tabindex="-1">${H.esc(title)}</h1>${progress || ''}${extra}${sayBtn()}</div>
     <div class="kbody" id="kbody"></div>
     <div class="knav" id="knav"></div></div>`;
 }
@@ -89,7 +89,7 @@ export async function kidHome(level) {
   H.setTitle('');
   const shown = cat.sequences.filter((s) => s.shown_at_levels.map(String).includes(String(level)));
   const own = shown.filter((s) => !s.cross_level), cross = shown.filter((s) => s.cross_level);
-  $('#app').innerHTML = shell({ title: `${['A', 'B', 'C', 'D'].includes(String(level)) ? 'Level ' + level : String(level) === 'F' ? 'Foundation' : 'Level ' + level}: pick a topic` });
+  $('#app').innerHTML = shell({ title: `${levelWord(level)}: pick a topic`, extra: '<a class="kbtn klevel" href="#/levels">Change level</a>' });
   const body = $('#kbody'), nav = $('#knav');
   if (!shown.length) {
     body.innerHTML = '<div class="kmsg"><p>This level is coming soon.</p><a class="kbtn primary" href="#/level/2">Go to Level 2</a></div>';
@@ -99,6 +99,22 @@ export async function kidHome(level) {
   const tiles = own.map((s) => tile(`#/s/${enc(s.id)}`, s.title, { strand: s.strand }));
   if (cross.length) tiles.push(tile('#/w', 'Written methods', { strand: 'Number', tag: '+ − × ÷' }));
   tileScreen(body, nav, tiles);
+}
+
+const levelWord = (l) => (String(l) === 'F' ? 'Foundation' : `Level ${l}`);
+const LEVEL_ORDER = ['A', 'B', 'C', 'D', 'F', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
+
+export async function kidLevels(current) {
+  reset();
+  const cat = await H.catalogue();
+  H.setTitle('Pick a level');
+  const have = new Set(cat.sequences.flatMap((s) => s.shown_at_levels.map(String)));
+  $('#app').innerHTML = shell(current ? { back: `#/level/${current}`, backLabel: 'Back to topics', title: 'Pick a level' } : { title: 'Which level are you working on?' });
+  const tiles = LEVEL_ORDER.filter((l) => have.has(l)).map((l) => tile(`#/level/${l}`, levelWord(l), {
+    tag: ['A', 'B', 'C', 'D'].includes(l) ? 'Foundation' : String(l) === String(current) ? 'Your level' : '',
+    strand: 'Number', muted: false,
+  }));
+  tileScreen($('#kbody'), $('#knav'), tiles);
 }
 
 export async function kidWritten(level) {
