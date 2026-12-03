@@ -4,6 +4,8 @@ import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
 import { canSpeak, speak, stopSpeaking } from './speak.js';
+import { mountFold } from './fold.js';
+import { mountCounters } from './counters.js';
 
 let H = {}; // helpers from app.js: esc, catalogue, sequence, setTitle, typeset, openGate
 export function initKid(helpers) { H = helpers; }
@@ -165,6 +167,22 @@ function wireNav(nav, ctl) {
   nav.querySelector('[data-nav=next]')?.addEventListener('click', ctl.next);
 }
 
+// Helpers for the 'do it together' screens. The department's words are kept; only links, bold marks and lists are flattened.
+function cleanItem(t) {
+  return String(t || '').replace(/\*/g, '').replace(/\((Supporting|Key) resource[^)]*\)/gi, '').replace(/\s+-\s+\d.*$/, '').replace(/[‘’]/g, '').replace(/\s+/g, ' ').trim().replace(/[.,;]$/, '');
+}
+function stageName(n) {
+  const parts = String(n || '').split(/\s[–-]\s/);
+  return (parts.length > 1 ? parts.slice(1).join(' – ') : parts[0]).trim();
+}
+function stageGuide(md) {
+  const t = String(md || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[image:[^\]]*\]/g, '')
+    .replace(/\*\*/g, '').replace(/^\s*[*-]\s+/gm, '').replace(/([.?!:])?\s\*\s+/g, (m, p) => (p ? `${p} ` : '; ')).replace(/\|/g, ' ').replace(/\s+/g, ' ').trim();
+  if (t.length <= 320) return t;
+  const cut = t.slice(0, 320), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
+  return (end > 120 ? cut.slice(0, end + 1) : cut.replace(/\s\S*$/, '') + '…');
+}
+
 export async function kidLesson(id, n) {
   reset();
   const seq = await H.sequence(id);
@@ -178,6 +196,12 @@ export async function kidLesson(id, n) {
     qs = qs.concat(generate(les.generator, les.id, 0, 5 - qs.length).map((p) => ({ p, gen: true })));
   }
   const screens = [{ kind: 'intro' }];
+  const words = (les.vocabulary || []).filter((v) => v && !/[\[\]()]|https?:|glossary/i.test(v) && v.length < 40);
+  if (words.length) screens.push({ kind: 'words', words: words.slice(0, 8) });
+  const kit = ((les.materials && les.materials.student) || []).map((m) => cleanItem(typeof m === 'string' ? m : m.label)).filter(Boolean);
+  if (kit.length) screens.push({ kind: 'kit', kit: kit.slice(0, 6) });
+  (les.tools || []).forEach((tool) => screens.push({ kind: 'tool', tool }));
+  (les.stages || []).forEach((st, k, all) => screens.push({ kind: 'stage', st, k, of: all.length }));
   les.worked_examples.forEach((we) => we.steps.forEach((st, k) => screens.push({ kind: 'step', we, st, k })));
   qs.forEach((q, k) => screens.push({ kind: 'q', ...q, k }));
   screens.push({ kind: 'end' });
@@ -189,11 +213,37 @@ export async function kidLesson(id, n) {
     render: (s, body, nav, ctl) => {
       if (s.kind === 'intro') {
         const obj = les.objective_child || les.objective;
-        body.innerHTML = `<div class="kcenter"><h2 class="kbig">${H.esc(les.title)}</h2>
+        body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter"><h2 class="kbig">${H.esc(les.title)}</h2>
           <p class="klead">${H.esc(obj)}</p>
+          ${(les.success_criteria_child || les.success_criteria || []).length ? `<div class="kgoals"><p class="kguide-h">By the end:</p><ul>${(les.success_criteria_child || les.success_criteria).map((c) => `<li>${H.esc(c)}</li>`).join('')}</ul></div>` : ''}
           ${young ? '<p class="kpill">Do this with a grown-up 👋</p>' : ''}
-          ${les.later_level ? `<p class="kpill warm">This one is for Level ${les.levels[0]} and up. Have a go if you like!</p>` : ''}</div>`;
+          ${les.later_level ? `<p class="kpill warm">This one is for Level ${les.levels[0]} and up. Have a go if you like!</p>` : ''}</div></div>`;
+        watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl, { nextLabel: "Let's start" }); wireNav(nav, ctl);
+      } else if (s.kind === 'words') {
+        body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">Words to know</h2>
+          <ul class="kwords">${s.words.map((w) => `<li>${H.esc(w)}</li>`).join('')}</ul>
+          <p class="kfb">Say each word with your grown-up.</p></div></div>`;
+        watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
+        nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
+      } else if (s.kind === 'kit') {
+        body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">You'll need</h2>
+          <ul class="kkit">${s.kit.map((w) => `<li>${H.esc(w)}</li>`).join('')}</ul>
+          <p class="kfb">${(les.tools || []).length ? 'No materials at home? Use the ones on the next screen.' : 'Ask your grown-up to get these ready.'}</p></div></div>`;
+        watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
+        nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
+      } else if (s.kind === 'tool') {
+        (s.tool.tool === 'fold' ? mountFold : mountCounters)(body, s.tool, H.esc);
+        nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
+      } else if (s.kind === 'stage') {
+        const guide = stageGuide(s.st.body_md);
+        body.innerHTML = `<div class="kfitbox"><div class="kfit kstage">
+          <p class="kstepno">Part ${s.k + 1} of ${s.of}${s.st.mins ? ` · about ${s.st.mins} minutes` : ''}</p>
+          <h2 class="kbig">${H.esc(stageName(s.st.name))}</h2>
+          ${guide ? `<div class="kguide"><p class="kguide-h">For the grown-up (from the lesson plan)</p><p>${H.esc(guide)}</p></div>` : ''}
+          <p class="kfb">Do this part together, then tap Next.</p></div></div>`;
+        watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
+        nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'step') {
         const r = renderStep(s.we, s.st);
         body.innerHTML = `<div class="kstep"><div class="keq">${H.esc(s.we.equation)}</div>

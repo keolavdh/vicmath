@@ -14,6 +14,7 @@ from child_wording import CW  # noqa: E402
 from child_wording_l1 import CW as CW1  # noqa: E402
 from child_wording_l3 import CW as CW3  # noqa: E402
 from child_wording_lf import CW as CWF  # noqa: E402
+from lesson_tools import tools_for  # noqa: E402
 CW = {**CW, **CW1, **CW3, **CWF}
 from lesson_extras import EXTRAS, COL  # noqa: E402
 from lesson_extras_more import E as _E2  # noqa: E402
@@ -79,6 +80,9 @@ for f in sorted(ext.glob("*.json")):
             les["success_criteria_child"] = cw[1]
             les["child_wording_checked"] = False
             review["child_wording"] += 1
+        tl = tools_for(seq, les)
+        if tl:
+            les["tools"] = tl
         ex = EXTRAS.get(sid, {}).get(n, {})
         wes = []
         we = ex.get("we")
