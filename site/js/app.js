@@ -3,6 +3,7 @@ import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
+import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz } from './kid.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -418,8 +419,17 @@ async function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean);
   document.body.classList.remove('young');
+  const kidPage = !ST.adult && (!parts.length || ['level', 's', 'w'].includes(parts[0]));
+  document.body.classList.toggle('kid', kidPage);
   try {
-    if (parts[0] === 'level') await home(parts[1]);
+    if (kidPage) {
+      if (parts[0] === 'level' && parts[1]) ST.level = parts[1];
+      if (parts[0] === 's' && parts[2] === 'quiz') await kidQuiz(parts[1]);
+      else if (parts[0] === 's' && parts[2]) await kidLesson(parts[1], parts[2]);
+      else if (parts[0] === 's') await kidLessons(parts[1], ST.level);
+      else if (parts[0] === 'w') await kidWritten(ST.level);
+      else await kidHome(ST.level);
+    } else if (parts[0] === 'level') await home(parts[1]);
     else if (parts[0] === 's') await sequenceView(parts[1], parts[2]);
     else if (parts[0] === 'search') await searchView(new URLSearchParams(query).get('q') || '');
     else if (parts[0] === 'curriculum') await curriculumView();
@@ -427,12 +437,14 @@ async function route() {
     else if (parts[0] === 'about') await aboutView();
     else await home(ST.level);
   } catch (e) {
+    document.body.classList.remove('kid');
     app().innerHTML = `<section class="card"><h1 style="font-size:24px">Something went wrong</h1><p>${esc(e.message)}</p><p class="note">If you're offline, lessons you've opened before still work.</p><a class="btn" href="#/">Home</a></section>`;
   }
   $('#app').focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
 
+initKid({ esc, catalogue, sequence, setTitle, typeset });
 header();
 $('#search').addEventListener('keydown', (e) => { if (e.key === 'Enter') location.hash = `#/search?q=${encodeURIComponent(e.target.value)}`; });
 window.addEventListener('hashchange', route);
