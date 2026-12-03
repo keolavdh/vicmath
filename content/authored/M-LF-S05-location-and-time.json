@@ -1,0 +1,87 @@
+{
+  "retrieval": {
+    "R05": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "open discussion slide, no single answer"
+    },
+    "R24": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R25": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R26": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D",
+      "note": "wording unclear (cups vs cupcakes); read as one cup per bear"
+    },
+    "R27": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R29": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R30": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R31": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    }
+  }
+}

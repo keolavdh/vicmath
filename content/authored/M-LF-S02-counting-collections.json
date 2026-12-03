@@ -1,0 +1,45 @@
+{
+  "retrieval": {
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A",
+      "note": "I counted 14 sweets in the picture; worth a recount"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R15": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R16": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R17": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    }
+  }
+}

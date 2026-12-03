@@ -1,0 +1,11 @@
+{
+  "retrieval": {
+    "R04": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "Sorting activity, not multiple choice."
+    }
+  }
+}

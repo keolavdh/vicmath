@@ -7,17 +7,25 @@ from pathlib import Path
 from PIL import Image
 
 pack, sid, site = Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3])
-want = sys.argv[4:]
-if not want:
-    want = [r["id"] for r in json.loads((site / "data" / "sequences" / f"{sid}.json").read_text()).get("retrieval", [])]
+args = sys.argv[4:]
+outdir = Path("out")
+if "--out" in args:
+    i = args.index("--out"); outdir = Path(args[i + 1]); del args[i:i + 2]
+want = args
 deck = next(p for p in (pack / "raw").rglob("*.pptx") if "etrieval" in p.name)
-items = {r["id"]: r for r in json.loads(next(Path("out").glob(f"{sid}.json")).read_text())["retrieval"]} if Path("out").exists() else {}
+items = {r["id"]: r for r in json.loads((outdir / f"{sid}.json").read_text())["retrieval"]} if (outdir / f"{sid}.json").exists() else {}
+if not want:
+    want = list(items)
 out = site / "assets" / sid / "retrieval"; out.mkdir(parents=True, exist_ok=True)
 with tempfile.TemporaryDirectory() as tmp:
     shutil.copy(deck, Path(tmp) / "deck.pptx")
-    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", tmp, str(Path(tmp) / "deck.pptx")], check=True, capture_output=True)
+    subprocess.run(["soffice", f"-env:UserInstallation=file://{tmp}/lo", "--headless", "--convert-to", "pdf", "--outdir", tmp, str(Path(tmp) / "deck.pptx")], check=True, capture_output=True)
+    jobs = []
     for rid in want:
-        slide = items[rid]["slide"] if rid in items else int(rid[1:])
+        jobs.append((rid, items[rid]["slide"] if rid in items else int(rid[1:])))
+        if rid in items and items[rid].get("answer_slide"):
+            jobs.append((rid + "-answer", items[rid]["answer_slide"]))
+    for rid, slide in jobs:
         stem = Path(tmp) / f"s{slide:02d}"
         subprocess.run(["pdftoppm", "-r", "110", "-f", str(slide), "-l", str(slide), "-png", "-singlefile", str(Path(tmp) / "deck.pdf"), str(stem)], check=True)
         im = Image.open(f"{stem}.png").convert("RGB")

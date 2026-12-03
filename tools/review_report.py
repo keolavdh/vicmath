@@ -4,15 +4,21 @@ from pathlib import Path
 root = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
 rv = json.loads((root / 'review.json').read_text())
 seqs = {f.stem: json.loads(f.read_text()) for f in sorted((root / 'site/data/sequences').glob('*.json'))}
-title = {k: v['title'] for k, v in seqs.items()}
-L = ['# VicMath Level 2: things to check', '',
+title = {k: (f"Levels {v['level_span'][0]}–{v['level_span'][1]}" if v.get('cross_level') else (v.get('level_label') or f"Level {v['pack_level']}")) + ': ' + v['title'] for k, v in seqs.items()}
+L = ['# VicMath: things to check', '',
      'Everything below was either written for VicMath (not by the department) or flagged by the checks. '
      'Each item is marked `checked: false` in the data until you confirm it. Nothing here has been changed in the department\'s own text.', '']
+ndept = sum(1 for r in rv['retrieval'] if r.get('by') == 'department')
+nmine = sum(1 for r in rv['retrieval'] if r.get('by') != 'department')
 L += ['## 1. Quick quiz answers', '',
-      "The Level 2 retrieval slides have no answer slides, so I worked out each answer from the slide. Tick each one, or note the right letter. "
-      "Items marked *left out* are not in the app.", '']
+      f"{ndept} quiz answers come from the department's own slide notes (most of Levels 3–6, and Level 1 sequence 1). They are not listed here. "
+      f"The {nmine} below are ones I worked out from the slide because the department gave no answer. Tick each one, or note the right letter. "
+      "Items marked *left out* are not in the app. Levels 7–10 use the department's question-and-answer slides, so they have nothing to check. Foundation Levels B, C and D have no quiz decks.", '']
+if rv.get('dept_vs_mine'):
+    L += ['Where I had already worked out an answer and the department\'s notes disagree, the app uses the department\'s:', '']
+    L += [f"- {title.get(d['seq'], d['seq'])} {d['id']}: department {d['department']}, mine {d['mine']}" for d in rv['dept_vs_mine']] + ['']
 for sid in seqs:
-    rows = [r for r in rv['retrieval'] if r['seq'] == sid]
+    rows = [r for r in rv['retrieval'] if r['seq'] == sid and r.get('by') != 'department']
     if not rows: continue
     opts = {r['id']: r for r in seqs[sid].get('retrieval', [])}
     L += [f'### {title[sid]}', '', '| Item | Slide | Question | My answer | Note |', '|---|---|---|---|---|']
@@ -42,7 +48,7 @@ L += ['', '## 3. Worked examples', '',
 for w in rv['worked_examples']:
     L.append(f"| {w['lesson'].replace('M-', '')} | {w['equation']} | {w['steps']} | {w['source']} |")
 L += ['', '## 4. Child-friendly wording', '',
-      f"All {rv['child_wording']} lessons have an \"I'm learning to…\" line and \"I can…\" list rewritten for a seven-year-old. "
+      f"{rv['child_wording']} lessons (Foundation and Levels 1, 2 and 3) have an \"I'm learning to…\" line and \"I can…\" list rewritten for a young child. "
       "Grown-up mode shows the department's original wording, so the two can be compared side by side.", '',
       '## 5. Notes on each pack', '']
 for sid, iss in rv['issues'].items():

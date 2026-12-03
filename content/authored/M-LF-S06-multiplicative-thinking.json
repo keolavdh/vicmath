@@ -1,0 +1,40 @@
+{
+  "retrieval": {
+    "R05": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D",
+      "note": "wording unclear (cups vs cupcakes); read as one cup per bear"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    }
+  }
+}

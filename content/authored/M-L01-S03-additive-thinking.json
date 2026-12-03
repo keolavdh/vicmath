@@ -1,0 +1,46 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R19": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R20": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R21": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R22": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R26": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "Open discussion question (who is correct?), not multiple choice."
+    }
+  }
+}

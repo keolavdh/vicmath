@@ -1,0 +1,54 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R15": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R16": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R17": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    }
+  }
+}

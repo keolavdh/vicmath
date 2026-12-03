@@ -284,6 +284,8 @@ body.kid #app{flex:1 1 auto;min-height:0;max-width:none;width:100%;padding:12px 
 .kmc button[aria-pressed=true]{border-color:var(--s-main);background:var(--s-tint)}
 .kmc button.ok{border-color:var(--ok-bd);background:var(--ok-bg);color:var(--ok)}
 .kmc button.no{border-color:var(--retry-bd);background:var(--retry-bg);color:var(--retry)}
+.kmc button.answer{border-style:dashed;background:var(--surface)}
+.kmc button[aria-disabled=true]{cursor:default}
 .kquiz img{flex:1 1 auto;min-height:0;max-width:100%;object-fit:contain;border-radius:14px;background:#fff;border:1px solid var(--border)}
 .kcrit{display:flex;flex-direction:column;gap:10px;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:16px 20px;width:100%}
 .kcrit-h{margin:0;font-weight:700}
@@ -295,3 +297,5 @@ body.kid #app{flex:1 1 auto;min-height:0;max-width:none;width:100%;padding:12px 
   .kmc button{min-width:72px}
 }
 @media (max-height:520px){ .kbig{font-size:24px} .klead{font-size:18px} .kbtn{min-height:48px} }
+.ksay{margin-left:auto;flex:0 0 auto;width:52px;height:52px;border-radius:50%;border:2px solid var(--border);background:var(--surface);font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.ksay:active{background:var(--s-tint)}

@@ -1,0 +1,32 @@
+{
+  "retrieval": {
+    "R195": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R196": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D",
+      "note": "Year 2 needs one more group of five tally marks. Option A (the number 5) could also be argued."
+    },
+    "R197": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R198": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R200": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "The pictograph on the slide looks complete, so the missing piece isn't clear."
+    }
+  }
+}

@@ -1,6 +1,196 @@
 {
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "sequences": [
+  {
+   "id": "M-L01-S01-place-value",
+   "title": "Place value",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M1N01",
+    "VC2M1N02",
+    "VC2M1N03"
+   ],
+   "lesson_titles": [
+    "Introducing ten as a unit",
+    "Making quantities with bundles of ten (10-120)",
+    "Ten as a unit: Making multiples of ten",
+    "Money representations of tens and ones",
+    "Partitioning 2-digit numbers into tens and ones",
+    "Naming and recording 2-digit numbers",
+    "Addressing the teens and number reversals",
+    "Comparing 2-digit numbers",
+    "Make and group collections using 10s",
+    "Identify numbers that are 10 more and 10 less"
+   ],
+   "vocabulary": [
+    "Bundling",
+    "Comparison",
+    "Digit",
+    "Dollar",
+    "Estimate",
+    "Grouping",
+    "Larger",
+    "Multiple ways",
+    "Multiples of ten",
+    "One",
+    "One less",
+    "One more",
+    "Ones column",
+    "Partition",
+    "Place value",
+    "Reasonable",
+    "Represent",
+    "Smaller",
+    "Teen numbers",
+    "Ten",
+    "Ten and multiples of",
+    "Ten and multiples of ten",
+    "Ten less",
+    "Ten more",
+    "Ten/tens",
+    "Tens and multiples of",
+    "Tens column",
+    "[download the VCAA Mathematics Glossary (Word | 3300 KB)](https://victoriancurriculum.vcaa.vic.edu.au/LearningArea/LoadFile?learningArea=mathematics&subject=mathematics-version-2-0&name=Mathematics%20V2%20Glossary.docx&storage=Glossary)",
+    "visit the Department of Education’s [online Numeracy Glossary](https://www.education.vic.gov.au/school/teachers/teachingresources/discipline/maths/Pages/glossary.aspx)"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 15
+  },
+  {
+   "id": "M-L01-S03-additive-thinking",
+   "title": "Additive thinking",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M1N02",
+    "VC2M1N04",
+    "VC2M1N05"
+   ],
+   "lesson_titles": [
+    "Add and subtract within 20 by counting on and back",
+    "Add and subtract within 20 using the split strategy",
+    "Doubles facts",
+    "Using known addition facts for subtraction",
+    "Using doubles facts for addition",
+    "Bridge through ten for addition",
+    "Bridge through ten for subtraction",
+    "Number facts of 20",
+    "Finding the difference between two amounts",
+    "Adding and subtracting money",
+    "Counting and comparing amounts of money"
+   ],
+   "vocabulary": [
+    "Afford",
+    "Bridge through ten",
+    "Cash",
+    "Change",
+    "Cost",
+    "Count back",
+    "Count on",
+    "Denominations",
+    "Difference",
+    "Double",
+    "Doubles",
+    "Fact family",
+    "Fewer",
+    "Greater",
+    "Less",
+    "Make 10",
+    "Make 20",
+    "Make ten",
+    "More",
+    "Near doubles",
+    "Number bond",
+    "Number line",
+    "Ones",
+    "Pair",
+    "Price",
+    "Related facts",
+    "Remaining",
+    "Split",
+    "Ten",
+    "Ten frames",
+    "Total"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L01-S06-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M1N01",
+    "VC2M1N03",
+    "VC2M1N06"
+   ],
+   "lesson_titles": [
+    "Using skip counting to count collections",
+    "Skip counting collections",
+    "Skip counting to solve ‘for each’ problems",
+    "Skip counting to solve practical situations",
+    "Sharing collections equally between two",
+    "Sharing collections into equal groups",
+    "Sharing collections using equal groupings",
+    "Solve practical problems involving money"
+   ],
+   "vocabulary": [
+    "Coin",
+    "Collection",
+    "Dollar",
+    "Equal",
+    "Equal share",
+    "Fair share",
+    "Partition",
+    "Skip count"
+   ],
+   "source_modified": "2026-02-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 4
+  },
   {
    "id": "M-L02-S01-place-value",
    "title": "Place value",
@@ -13,6 +203,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -75,6 +266,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -142,6 +334,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -209,6 +402,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -249,6 +443,2767 @@
    "quiz": 10
   },
   {
+   "id": "M-L03-S01-place-value-structures",
+   "title": "Place value structures",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M3N02",
+    "VC2M3N04",
+    "VC2M3N06"
+   ],
+   "lesson_titles": [
+    "Naming and recording large numbers",
+    "Counting in place value parts",
+    "Making and representing large numbers",
+    "Ordering large numbers",
+    "Representing large numbers using number lines",
+    "Renaming large numbers",
+    "Addition of 2-digit and 3-digit numbers",
+    "Subtraction of 2-digit and 3-digit numbers"
+   ],
+   "vocabulary": [
+    "Addition",
+    "Ascending",
+    "Benchmark",
+    "Bridging numbers",
+    "Compare",
+    "Descending",
+    "Digit",
+    "Halfway",
+    "Increment",
+    "Magnitude",
+    "Make",
+    "Minuend",
+    "Non-proportional",
+    "Number line",
+    "Place value",
+    "Position",
+    "Proportional",
+    "Quantity",
+    "Renaming",
+    "Represent",
+    "Subtraction",
+    "Subtrahend",
+    "Sum",
+    "Take away",
+    "Triple"
+   ],
+   "source_modified": "2026-04-02",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L03-S02-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M3A03",
+    "VC2M3N01",
+    "VC2M3N05",
+    "VC2M3N08"
+   ],
+   "lesson_titles": [
+    "Strategies for x 4 multiplication facts",
+    "Strategies for x3 multiplication facts",
+    "Strategies for x 11 multiplication facts",
+    "Solving multiplication problems with arrays",
+    "Identify odd and even numbers",
+    "Representing division using sharing to solve problems",
+    "Representing division using grouping to solve problems",
+    "Sharing and grouping",
+    "Linking multiplication and division",
+    "Using multiplication to solve money problems",
+    "Comparison multiplication problems"
+   ],
+   "vocabulary": [
+    "Array",
+    "Bar model",
+    "Column",
+    "Commutative",
+    "Comparison",
+    "Divide",
+    "Divisible",
+    "Division",
+    "Double",
+    "Equal",
+    "Even",
+    "Fact family",
+    "Group",
+    "Grouping",
+    "Groups",
+    "Half",
+    "Inverse",
+    "Multiplication",
+    "Multiply",
+    "Odd",
+    "Price",
+    "Remainder",
+    "Represent",
+    "Row",
+    "Share",
+    "Share equally",
+    "Sharing",
+    "Strategy",
+    "Sum",
+    "Times as many",
+    "Total cost"
+   ],
+   "source_modified": "2026-11-11",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L03-S03-additive-strategies",
+   "title": "Additive strategies",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M3A02",
+    "VC2M3N01",
+    "VC2M3N04"
+   ],
+   "lesson_titles": [
+    "Properties of addition using odd and even numbers",
+    "Addition of 2-digit numbers using jump strategy",
+    "Subtraction of 2-digit numbers using jump strategy",
+    "Addition of 2-digit numbers using split strategy",
+    "Subtraction of 2-digit numbers using count forward",
+    "Addition of 2-digit numbers using the compensation strategy",
+    "Subtraction of 2-digit numbers using the compensation strategy",
+    "Solving addition problems using additive strategies",
+    "Solving subtraction problems using additive strategies",
+    "Using additive strategies when solving financial problems"
+   ],
+   "vocabulary": [
+    "Addend",
+    "Compensation",
+    "Divisible",
+    "Even numbers",
+    "Jump strategy",
+    "Minuend",
+    "Odd numbers",
+    "Split strategy",
+    "Subtrahend"
+   ],
+   "source_modified": "2026-06-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L03-S04-exploring-fractions",
+   "title": "Exploring fractions",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M3N03"
+   ],
+   "lesson_titles": [
+    "Area fractions - size of the parts",
+    "Area fractions - quantity of parts",
+    "Area fractions - the whole",
+    "Linear fractions",
+    "Linear fractions - counting in fractions",
+    "Compare and order unit fractions",
+    "Compare and order non-unit fractions",
+    "Fractions of a collection"
+   ],
+   "vocabulary": [
+    "Backwards",
+    "Compare",
+    "Denominator",
+    "Equal parts",
+    "Fifths",
+    "Forwards",
+    "Fraction",
+    "Greater than/less than",
+    "Half//third/quarter/fifth/tenth",
+    "Half/halves",
+    "Half/halves/third/quarter/fifth/tenth",
+    "Half/third/quarter/fifth/tenth",
+    "Linear model",
+    "Non-unit fraction",
+    "Number line",
+    "Numerator",
+    "Order",
+    "Quantity",
+    "Quarters",
+    "Tenths",
+    "Thirds",
+    "Unit fraction",
+    "Unit/non-unit fraction",
+    "Whole",
+    "whole"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L04-S01-extend-place-value-and-additive-thinking",
+   "title": "Extend place value and additive thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M4N01",
+    "VC2M4N05",
+    "VC2M4N06"
+   ],
+   "lesson_titles": [
+    "Whole numbers using proportional materials",
+    "Whole numbers using non-proportional materials",
+    "Decimal place value (tenths)",
+    "Decimal place value (hundredths)",
+    "Representing decimals using number lines",
+    "Decimal addition using an area model",
+    "Decimal subtraction using an area model",
+    "Decimal addition using a number line",
+    "Decimal subtraction using a number line",
+    "Worded problems with addition and subtraction of decimals"
+   ],
+   "vocabulary": [
+    "Abacus",
+    "Addition",
+    "Area model",
+    "Bar model",
+    "Decimal",
+    "Decimal point",
+    "Difference",
+    "Estimate",
+    "Hundredth",
+    "Integer",
+    "Number line",
+    "Numerals",
+    "Place holder",
+    "Place value",
+    "Subtraction",
+    "Sum",
+    "Ten thousands",
+    "Tenth",
+    "Zero"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L04-S02-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 13,
+   "codes": [
+    "VC2M4A02",
+    "VC2M4N02",
+    "VC2M4N10"
+   ],
+   "lesson_titles": [
+    "Strategies for ×8 multiplication facts",
+    "Number sequences for multiples of 2, 4 and 8 (part 1)",
+    "Number sequences for multiples of 2, 4 and 8 (part 2)",
+    "LP04_Strategies_6_multiplication_facts/Lesson 04_Strategies_for_x6_multiplication_facts_M_L4_S2.docx",
+    "Strategies for ×9 multiplication facts",
+    "Number sequences for multiples of 3, 6 and 9 (part 1)",
+    "Number sequences for multiples of 3, 6 and 9 (part 2)",
+    "Strategies for ×7 multiplication facts",
+    "Strategies for ×12 multiplication facts",
+    "LP10_Multiplication_using_an_area_model/Lesson10_Multiplication_using_an_area_model_M_L4_S2.docx",
+    "Identifying number sequences and solving real-life problems",
+    "Generating sets of numbers using flow charts",
+    "Solving problems using multiplication and flow charts"
+   ],
+   "vocabulary": [
+    "Area model",
+    "Array",
+    "Commutative",
+    "Difference",
+    "Distributive",
+    "Division",
+    "Factor",
+    "Flow chart",
+    "Inverse",
+    "Multiple",
+    "Multiplication",
+    "Partial product",
+    "Partition",
+    "Product",
+    "Sequence",
+    "Skip counting",
+    "Term"
+   ],
+   "source_modified": "2026-04-21",
+   "extracted_at": "2026-12-03",
+   "quiz": 20
+  },
+  {
+   "id": "M-L04-S03-understanding-fractions",
+   "title": "Understanding fractions",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M4N03",
+    "VC2M4N04"
+   ],
+   "lesson_titles": [
+    "Equivalent fractions of shapes",
+    "Equivalent fractions: related denominators",
+    "Equivalent fractions: combinations of related denominators",
+    "Equivalent fractions: number lines",
+    "Converting improper fractions to mixed numerals",
+    "Converting mixed numerals to improper fractions",
+    "Ordering mixed numerals with the same denominator on a number line",
+    "Fractions of a set: unit fractions",
+    "Fractions of a set: unit fractions and multiples",
+    "Fractions of a set: What is the whole?",
+    "Equivalent fractions of a set"
+   ],
+   "vocabulary": [
+    "Common fraction",
+    "Denominator",
+    "Equivalent",
+    "Equivalent fraction",
+    "Improper fraction",
+    "Mixed numerals",
+    "Numerator",
+    "Parallel number line",
+    "Partitioning",
+    "Set model"
+   ],
+   "source_modified": "2026-08-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 16
+  },
+  {
+   "id": "M-L04-S07-using-money",
+   "title": "Using money",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M4N07",
+    "VC2M4N08"
+   ],
+   "lesson_titles": [
+    "Adding money amounts",
+    "Calculating change amounts",
+    "Rounding money amounts to the nearest 5 cents",
+    "Estimating money amounts",
+    "Multiplying money amounts"
+   ],
+   "vocabulary": [
+    "Cents",
+    "Convert",
+    "Decimal",
+    "Decimal notation",
+    "Dollars",
+    "Estimate",
+    "Multiple",
+    "Nearest 5c",
+    "Partition",
+    "Rename",
+    "Round",
+    "Total cost"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 3
+  },
+  {
+   "id": "M-L05-S01-decimal-fractions",
+   "title": "Decimal fractions",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M5N01",
+    "VC2M5N08"
+   ],
+   "lesson_titles": [
+    "Representing fractions as decimals",
+    "Comparing and ordering decimal numbers",
+    "Decimal numbers including thousandths",
+    "Placing decimal numbers on a number line",
+    "Using decimal numbers in measurement",
+    "Rounding with decimal numbers",
+    "Comparing temperatures (to the hundredth)",
+    "Decimal numbers and time"
+   ],
+   "vocabulary": [
+    "Accurate",
+    "Average",
+    "Centimetre",
+    "Decimal number",
+    "Decimetre",
+    "Degrees Celsius",
+    "Estimation",
+    "Hundredths",
+    "Millimetre",
+    "Tenths",
+    "Thousandths"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L05-S03-fractional-thinking",
+   "title": "Fractional thinking",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M5N03",
+    "VC2M5N05"
+   ],
+   "lesson_titles": [
+    "Equivalent fractions",
+    "Improper fractions and mixed numbers",
+    "Ordering fractions using a linear model (Part 1)",
+    "Ordering fractions using a linear model (part 2)",
+    "Comparing fraction walls and number lines",
+    "Adding fractions with the same denominator using number lines",
+    "Subtracting fractions with the same denominator using number lines",
+    "Rewriting fraction number sentences in equivalent forms",
+    "Addition and subtraction of fractions using a bar model",
+    "Addition of fractions using shapes"
+   ],
+   "vocabulary": [
+    "Denominator",
+    "Equivalent",
+    "Improper fractions",
+    "Mixed numbers",
+    "Numerator",
+    "Proper fraction"
+   ],
+   "source_modified": "2026-10-28",
+   "extracted_at": "2026-12-03",
+   "quiz": 14
+  },
+  {
+   "id": "M-L05-S04-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M5A01",
+    "VC2M5A02",
+    "VC2M5N02",
+    "VC2M5N06",
+    "VC2M5N07"
+   ],
+   "lesson_titles": [
+    "Explore factors relating to 10 ×10 facts",
+    "Explore multiples related to 10 ×10 facts",
+    "Identify composite and prime numbers",
+    "Inverse relationship - multiplication and division",
+    "Function machines - finding unknowns in multiplication",
+    "Function machines - finding unknowns in division",
+    "Multiplication and division problem solving strategies",
+    "1 by 2-digit multiplication using an area model",
+    "Solve division problems using an area model",
+    "Applying multiplication and division strategies"
+   ],
+   "vocabulary": [
+    "Area model",
+    "Array",
+    "Composite number",
+    "Dividend",
+    "Divisible",
+    "Divisor",
+    "Factor",
+    "Factor pair",
+    "Function machine",
+    "Input/output",
+    "Inverse",
+    "Multiple",
+    "Partial product",
+    "Prime number",
+    "Product",
+    "Quotient",
+    "Repeated addition",
+    "Tree diagram"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L06-S02-integers",
+   "title": "Integers",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M6N01",
+    "VC2M6N09"
+   ],
+   "lesson_titles": [
+    "Integers on a number line",
+    "Comparing positive and negative integers",
+    "Ordering positive and negative integers",
+    "Combine multiple positive and negative integers",
+    "Integers: profit and loss",
+    "Integers: budgeting"
+   ],
+   "vocabulary": [
+    "Ascending order",
+    "Bridging",
+    "Budget",
+    "Descending order",
+    "Expense",
+    "Greater than",
+    "Income",
+    "Integer",
+    "Less than",
+    "Loss",
+    "Magnitude",
+    "Negative",
+    "Positive",
+    "Profit"
+   ],
+   "source_modified": "2026-07-02",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L06-S04-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M6A02",
+    "VC2M6N02",
+    "VC2M6N06"
+   ],
+   "lesson_titles": [
+    "Prime and composite numbers",
+    "Composite numbers as a product of their primes",
+    "Square numbers",
+    "Triangular numbers",
+    "Worded problems involving prime, composite and square numbers",
+    "Multiplying and dividing by powers of 10",
+    "Multiplying and dividing decimals by powers of 10",
+    "Multiplicative problems involving Cartesian products",
+    "Finding unknowns in numerical equations",
+    "Order of operations"
+   ],
+   "vocabulary": [
+    "Array",
+    "Bracket",
+    "Cartesian product",
+    "Combination",
+    "Composite",
+    "Composite number",
+    "Decimal",
+    "Difference",
+    "Divide",
+    "Equation",
+    "Exponent",
+    "Factor",
+    "Factor tree",
+    "Indices",
+    "Multiply",
+    "Order of operations",
+    "Pattern",
+    "Place value",
+    "Power of 10",
+    "Prime",
+    "Prime factor",
+    "Prime number",
+    "Product",
+    "Row",
+    "Square number",
+    "Squared",
+    "Term",
+    "Total",
+    "Triangular number",
+    "Unknown"
+   ],
+   "source_modified": "2026-10-11",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L06-S07-conceptualising-fractions",
+   "title": "Conceptualising fractions",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M6N03",
+    "VC2M6N05"
+   ],
+   "lesson_titles": [
+    "Equivalent fractions",
+    "Benchmarking fractions",
+    "Converting mixed and improper fractions",
+    "Ordering mixed and improper fractions",
+    "Adding fractions with related denominators",
+    "Subtracting fractions with related denominators",
+    "Lowest common denominator",
+    "Adding fractions with unrelated denominators",
+    "Subtracting fractions with unrelated denominators: taking away",
+    "Subtracting fractions with unrelated denominators: difference"
+   ],
+   "vocabulary": [
+    "Add",
+    "Addition",
+    "Benchmark",
+    "Benchmark fraction",
+    "Benchmark number",
+    "Common fraction",
+    "Decimal",
+    "Denominator",
+    "Difference",
+    "Equivalent",
+    "Factor",
+    "Fractions bar",
+    "Greater than",
+    "Highest common factor",
+    "Improper fraction",
+    "Length model",
+    "Less than",
+    "Like denominator",
+    "Lowest common denominator",
+    "Mixed numeral",
+    "Multiple",
+    "Number line",
+    "Numerator",
+    "Proper fraction",
+    "Simplify",
+    "Subtract",
+    "Subtraction",
+    "Take away",
+    "Unrelated denominators"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L07-S01-number-properties",
+   "title": "Number properties",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M7N01",
+    "VC2M7N02"
+   ],
+   "lesson_titles": [
+    "Identifying properties of perfect squares",
+    "Identifying properties of square roots",
+    "Writing numbers using exponent notation",
+    "Write composite numbers using prime factors",
+    "Determine highest common factors between numbers",
+    "Identify lowest common multiples in sets of numbers"
+   ],
+   "vocabulary": [
+    "Composite",
+    "Expanded notation",
+    "Exponent",
+    "Factor",
+    "Highest common factor",
+    "Index",
+    "Index/Indices",
+    "Lowest common multiple",
+    "Multiple",
+    "Natural number",
+    "Natural numbers",
+    "Perfect square",
+    "Power",
+    "Prime",
+    "Square root"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L07-S02-directed-number",
+   "title": "Directed number",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M7N03",
+    "VC2M7N04",
+    "VC2M7N08"
+   ],
+   "lesson_titles": [
+    "Locating and comparing integers",
+    "Vertical number lines",
+    "Adding and subtracting integers",
+    "Additive strategies with integers (number lines)",
+    "Combine positive and negative integers",
+    "Rounding integers for estimation"
+   ],
+   "vocabulary": [
+    "Ascending",
+    "Descending",
+    "Directed numbers",
+    "Direction",
+    "Estimate",
+    "Integer",
+    "Magnitude",
+    "Negative",
+    "Positive",
+    "Reasonable",
+    "Round",
+    "Vertical"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L07-S04-rational-numbers",
+   "title": "Rational numbers",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 12,
+   "codes": [
+    "VC2M7N03",
+    "VC2M7N05",
+    "VC2M7N06",
+    "VC2M7N07",
+    "VC2M7N09"
+   ],
+   "lesson_titles": [
+    "Defining fractions",
+    "Finding fractions",
+    "Fractions on a number line",
+    "Comparing fractions, decimals and percentages using quotient representations",
+    "Comparing fractions, decimals, and percentages using number lines",
+    "Add and subtract fractions",
+    "Multiplication fractions with integers and proper fractions",
+    "Multiplying fractions with mixed numbers",
+    "Multiplying decimal numbers",
+    "Dividing decimal numbers",
+    "Percentage and financial literacy",
+    "Ratios for recipes"
+   ],
+   "vocabulary": [
+    "Decimal",
+    "Decrease",
+    "Denominator",
+    "Divide",
+    "Dividend",
+    "Divisor",
+    "Equivalent fractions",
+    "Equivalent ratios",
+    "Fraction",
+    "Improper fraction",
+    "Increase",
+    "Lowest common denominator",
+    "Lowest common multiple",
+    "Mixed number",
+    "Multiply",
+    "Numerator",
+    "Part-part ratio",
+    "Part-whole ratio",
+    "Partition",
+    "Partitioning",
+    "Percentage",
+    "Quotient",
+    "Ratio",
+    "Rational number",
+    "Recurring fraction",
+    "Terminating fraction"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L07-S06-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Algebra"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M7A02",
+    "VC2M7N05",
+    "VC2M7N09",
+    "VC2M7N10"
+   ],
+   "lesson_titles": [
+    "Understanding multiplication with fractions",
+    "Dividing fractions",
+    "Multiplying decimals",
+    "Dividing decimals by decimals",
+    "Solving combination problems",
+    "Expressing variables as ratios and proportions",
+    "Using multiplicative reasoning to solve problems (part 1)",
+    "Using multiplicative reasoning to solve problems (part 2)",
+    "Mathematical modelling: financial context (parts 1 and 2)"
+   ],
+   "vocabulary": [
+    "Area/region",
+    "Combination",
+    "Computation",
+    "Constraints",
+    "Decimal",
+    "Decimals",
+    "Denominator",
+    "Digit",
+    "Divisor",
+    "Equal to",
+    "Estimation",
+    "For each",
+    "Formula",
+    "Greater than",
+    "Hundredths",
+    "Improper fraction",
+    "Integer",
+    "Less than",
+    "Multiple",
+    "Multiplication product",
+    "Multiplier",
+    "Numerator",
+    "Order of operations",
+    "Product",
+    "Proportion",
+    "Proportional Reasoning",
+    "Ratio",
+    "Scale",
+    "Tenths",
+    "Times as many",
+    "Tree diagram",
+    "Vertical algorithm",
+    "Whole",
+    "\\_\\_\\_\\_\\_\\_ times greater",
+    "\\_\\_\\_\\_\\_\\_th the size",
+    "x-axis",
+    "y-axis"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-L07-S07-operating-with-numbers",
+   "title": "Operating with numbers",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M7N03",
+    "VC2M7N05",
+    "VC2M7N07",
+    "VC2M7N08",
+    "VC2M7N10"
+   ],
+   "lesson_titles": [
+    "Proportional reasoning using decimals",
+    "Operations with integers",
+    "Multiplication using decimals",
+    "Calculating percentages",
+    "Addition and subtraction of integers",
+    "Strategies for operations with integers",
+    "Multiply and divide fractions and decimals in context",
+    "Apply operations with numbers"
+   ],
+   "vocabulary": [
+    "Addition",
+    "Area",
+    "Ascending",
+    "BIDMAS",
+    "Brackets",
+    "Decimal",
+    "Decrease",
+    "Denominator",
+    "Descending",
+    "Division",
+    "Estimate",
+    "Fraction",
+    "Greater than",
+    "Increase",
+    "Indices",
+    "Less than",
+    "Multiplication",
+    "Multiplicative reasoning",
+    "Negative",
+    "Numerator",
+    "Operation",
+    "Order of operations",
+    "Percentage",
+    "Perimeter",
+    "Place value",
+    "Properties of numbers",
+    "Proportion",
+    "Quantity",
+    "Representation",
+    "Scaling",
+    "Subtraction",
+    "Unit rate"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L07-S08-proportional-reasoning",
+   "title": "Proportional reasoning",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    6,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M7M03",
+    "VC2M7M06",
+    "VC2M7N04",
+    "VC2M7N09"
+   ],
+   "lesson_titles": [
+    "Understanding ratios and rates (part 1)",
+    "Understanding ratios and rates (part 2)",
+    "How are fractions and ratio linked?",
+    "Finding unknown quantities in ratio",
+    "Finding approximate ratio of circle diameter to circumference",
+    "Using ratios to solve map scale problems",
+    "Using ratio to solve ‘best-buy’ problems",
+    "Representing proportion in multiple ways",
+    "Using ratio and rates to solve measurement problems",
+    "Use ratios to solve circle problems"
+   ],
+   "vocabulary": [
+    "Approximate",
+    "Arc",
+    "Average",
+    "Circumference",
+    "Conversion",
+    "Denominator",
+    "Diameter",
+    "Estimate",
+    "Fraction",
+    "Multiple",
+    "Numerator",
+    "Percentage",
+    "Pi",
+    "Proportion",
+    "Proportionate",
+    "Radius",
+    "Rate",
+    "Ratio",
+    "Reasonable",
+    "Representation",
+    "Rounding",
+    "Scale",
+    "Scale Factor",
+    "Scaling",
+    "Sector",
+    "Unitary"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-L08-S01-operating-with-rational-numbers",
+   "title": "Operating with rational numbers",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M8N03",
+    "VC2M8N04",
+    "VC2M8N06"
+   ],
+   "lesson_titles": [
+    "Operations with positive and negative integers",
+    "Add and subtract fractions",
+    "Add and subtract decimals",
+    "Terminating and recurring decimals",
+    "Converting between fractions and recurring and terminating decimals",
+    "Add and subtract decimals and fractions",
+    "Add and subtract negative fractions",
+    "Add and subtract negative decimals",
+    "Multiplication and division of rational numbers",
+    "Multiplication and fractions of decimals",
+    "Multiplication and division of rational numbers in a financial context"
+   ],
+   "vocabulary": [
+    "Associative law",
+    "Bar diagram",
+    "Commutative law",
+    "Cost",
+    "Debt",
+    "Decimals",
+    "Dividend",
+    "Divisor",
+    "Equivalent fractions",
+    "Goods and Services Tax (GST)",
+    "Integers",
+    "Lowest common denominator",
+    "Non-terminating decimals",
+    "Order of operations",
+    "Partitioning",
+    "Price",
+    "Quotient",
+    "Rational number",
+    "Recurring and terminating decimals",
+    "Recurring decimals",
+    "Regrouping",
+    "Terminating decimals"
+   ],
+   "source_modified": "2026-02-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L08-S02-comparing-proportional-quantities",
+   "title": "Comparing proportional quantities",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M8M05",
+    "VC2M8M07",
+    "VC2M8N05",
+    "VC2M8N06"
+   ],
+   "lesson_titles": [
+    "Calculating percentage increases and decreases",
+    "Calculate percentage errors",
+    "Modelling task involving income tax",
+    "Modelling income data",
+    "Identify and use rates to solve problems",
+    "Mathematical modelling involving rates and financial concepts (Part 1)",
+    "Mathematical modelling involving rates and financial concepts (Part 2)"
+   ],
+   "vocabulary": [
+    "Budget",
+    "Currency exchange rate",
+    "Discount",
+    "Full-Time Equivalent (FTE)",
+    "Gross income",
+    "Inflation",
+    "Mark-up",
+    "Net income",
+    "Percentage",
+    "Percentage error",
+    "Rates",
+    "Tax",
+    "Units of measurement"
+   ],
+   "source_modified": "2026-08-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L08-S04-exponentials-and-irrational-numbers",
+   "title": "Exponentials and irrational numbers",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M8M03",
+    "VC2M8N02"
+   ],
+   "lesson_titles": [
+    "Identifying rational and irrational numbers",
+    "Applications of irrational numbers",
+    "Use prime factor trees to represent numbers",
+    "Products and quotients of powers",
+    "Powers of powers and the zero exponent",
+    "Combining index laws",
+    "Applications of index laws"
+   ],
+   "vocabulary": [
+    "Circumference",
+    "Diameter",
+    "Enlargement factor",
+    "Exponent",
+    "Exponents",
+    "Factor",
+    "Factor tree",
+    "Index",
+    "Non-repeating decimal",
+    "Perfect Square",
+    "Pi ( $π$ )",
+    "Pi (π)",
+    "Power",
+    "Prime factorisation",
+    "Product",
+    "Quotients",
+    "Radical",
+    "Rational and irrational",
+    "Recurring decimal",
+    "Square",
+    "Square root",
+    "Terminating decimal"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-LF-S01-knowing-numbers",
+   "title": "Knowing numbers",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [],
+   "lesson_titles": [
+    "Numeral identification",
+    "Name, represent and order numbers to 10",
+    "Comparing quantities to 10: More or less",
+    "Number sequencing (0–10)",
+    "Subitising collections to 10: Which has more?",
+    "Subitising collections to 10 efficiently",
+    "Comparing quantities to 10: More/less/same",
+    "Consolidating number representations to 10",
+    "Estimating collections to 20",
+    "Partitioning quantities to 10",
+    "Ordinal numbers (first to tenth)"
+   ],
+   "vocabulary": [
+    "Adjust",
+    "After",
+    "Before",
+    "Benchmarking",
+    "Commutative property",
+    "Estimate",
+    "Fair",
+    "Last, second last",
+    "Less",
+    "More",
+    "Next",
+    "Number quantity",
+    "Number word",
+    "Numbers written as words",
+    "Numeral",
+    "Numeral names ten to twenty",
+    "Numeral names zero to 10",
+    "Numeral names zero to ten",
+    "Order",
+    "Ordinal numbers first to tenth",
+    "Partition",
+    "Poor",
+    "Reasonable",
+    "Represent",
+    "Same",
+    "Set order",
+    "Subitise",
+    "Value"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 9
+  },
+  {
+   "id": "M-LF-S02-counting-collections",
+   "title": "Counting collections",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [],
+   "lesson_titles": [
+    "Connecting quantities, names and collections (11-20)",
+    "Place value: Teen numbers",
+    "Estimating and counting sets (11-20)",
+    "Counting precision: Using efficient counting strategies (0-20)",
+    "The next number in a sequence (11-20)",
+    "Benchmarking numbers 0-10",
+    "Counting backwards from 20",
+    "Identifying numbers before and after (0-20)"
+   ],
+   "vocabulary": [
+    "Benchmark",
+    "Count back",
+    "Count backwards",
+    "Count on",
+    "Estimate",
+    "Next",
+    "Numeral names (0 to 20)",
+    "Numeral names (zero to twenty)",
+    "Quantity",
+    "Sequence",
+    "Subitise",
+    "Teen",
+    "Ten and some more",
+    "Tens and ones"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-LF-S03-additive-thinking",
+   "title": "Additive thinking",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [],
+   "lesson_titles": [
+    "Addition as ‘putting together’",
+    "Addition as ‘adding to’",
+    "Add by counting on",
+    "Addition within 10",
+    "Subtraction as ‘taking away’",
+    "Subtraction as ‘taking apart’",
+    "Subtract by counting back",
+    "Subtraction within 10",
+    "Making 10",
+    "Subtract from 10",
+    "Adding money"
+   ],
+   "vocabulary": [
+    "Add",
+    "Addition",
+    "Altogether",
+    "Cost",
+    "Count all",
+    "Count back",
+    "Count on",
+    "Dollars",
+    "Equal",
+    "Left",
+    "Make ten",
+    "Minus",
+    "Number bond",
+    "Number track",
+    "Part",
+    "Plus",
+    "Subtract",
+    "Subtraction",
+    "Take apart",
+    "Take away",
+    "Ten frame",
+    "Total",
+    "Whole"
+   ],
+   "source_modified": "2026-04-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-LF-S05-location-and-time",
+   "title": "Location and Time",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement",
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [],
+   "lesson_titles": [
+    "Describing position",
+    "Sequencing actions",
+    "Sequencing times of the day and connected events",
+    "Order and sequence days of the week",
+    "Connecting events to days of the week",
+    "Comparing the duration of events"
+   ],
+   "vocabulary": [
+    "Afternoon",
+    "Around",
+    "Backward",
+    "Behind",
+    "Beside",
+    "Duration",
+    "Event",
+    "First",
+    "Forward",
+    "Fourth",
+    "In between",
+    "In front",
+    "Minute",
+    "Morning",
+    "Night-time",
+    "On",
+    "Over",
+    "Rotate",
+    "Second",
+    "Sequence",
+    "Third",
+    "Under",
+    "Up",
+    "Weekday",
+    "Weekend",
+    "Weekly",
+    "today",
+    "tomorrow",
+    "weekday",
+    "yesterday"
+   ],
+   "source_modified": "2026-07-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-LF-S06-multiplicative-thinking",
+   "title": "Multiplicative thinking",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [],
+   "lesson_titles": [
+    "Sharing quantities into equal groups",
+    "Sharing collections into equal groups",
+    "Using equal groups in practical situations",
+    "Sharing quantities into different equal groups",
+    "Using equal groups to solve ‘for each’ problems",
+    "Using equal groups to solve problems"
+   ],
+   "vocabulary": [
+    "Coins",
+    "Collection",
+    "Dollar",
+    "Equal",
+    "Equal groups",
+    "Fair",
+    "Fair share",
+    "Less",
+    "Money",
+    "More",
+    "Quantity",
+    "Rows",
+    "Same"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-LF-S07-comparing-lengths",
+   "title": "Comparing lengths",
+   "strand": "Number",
+   "strands": [
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [],
+   "lesson_titles": [
+    "Directly comparing the length of two objects",
+    "Ordering objects by height using direct comparison",
+    "Using direct comparison to build longer or shorter trains",
+    "Using direct comparison to order objects by height",
+    "Measuring lengths using a tool for direct comparison",
+    "Using a single informal unit to measure length",
+    "Using an informal unit repeatedly to measure length",
+    "Measuring lengths and widths using informal units"
+   ],
+   "vocabulary": [
+    "Base",
+    "Baseline",
+    "Compare",
+    "Distance",
+    "Estimate",
+    "Height",
+    "Length",
+    "Long",
+    "Longer",
+    "Longest",
+    "Measurement",
+    "Narrowest",
+    "Order",
+    "Ordinal numbers (first, second, last etc.)",
+    "Repeatedly",
+    "Same",
+    "Short",
+    "Shorter",
+    "Shortest",
+    "Tall",
+    "Unit",
+    "Widest",
+    "Width"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-LFA-S01-number-names",
+   "title": "Number names",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Number names around me",
+    "Reacting to number names",
+    "Having fun with number names",
+    "Making actions to number names",
+    "Responding to number names"
+   ],
+   "vocabulary": [
+    "Number",
+    "One",
+    "Three",
+    "Two"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S02-collections-of-objects",
+   "title": "Collections of objects",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Tracking/responding to an object",
+    "Collections of objects",
+    "Preferred objects",
+    "Objects appearing",
+    "Taking away objects"
+   ],
+   "vocabulary": [
+    "Appear",
+    "Back",
+    "Disappear",
+    "Gone",
+    "Group",
+    "Like",
+    "Look",
+    "Move",
+    "Object/objects",
+    "Prefer",
+    "Respond",
+    "Track"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S03-comparing-collections",
+   "title": "Comparing collections",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Number sequences around me",
+    "Modelling rote counting",
+    "Participating in one-to-one",
+    "Labelling collections",
+    "Comparing groups of different sizes"
+   ],
+   "vocabulary": [
+    "Big",
+    "Count",
+    "Five",
+    "Four",
+    "Group",
+    "One",
+    "One-to-one correspondence",
+    "Small",
+    "Three",
+    "Two"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S04-sharing-objects",
+   "title": "Sharing objects",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to sharing objects",
+    "One for you, one for me",
+    "Assisting in distributing objects",
+    "Repetition in sharing",
+    "React to sharing"
+   ],
+   "vocabulary": [
+    "Finished",
+    "Give",
+    "Next",
+    "One",
+    "Share"
+   ],
+   "source_modified": "2026-05-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S05-changing-number-of-objects",
+   "title": "Changing number of objects",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Participating in adding objects",
+    "Removing objects from a collection",
+    "Taking away one object",
+    "Taking away until ‘no more left’",
+    "Adding and subtracting from a collection"
+   ],
+   "vocabulary": [
+    "Add",
+    "Again",
+    "Another",
+    "Away",
+    "Finished",
+    "Gone",
+    "In / Add",
+    "More",
+    "One",
+    "Out / Take away",
+    "Some",
+    "Take away"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S01-numbers-in-the-environment",
+   "title": "Numbers in the environment",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Joining in with number name activities",
+    "Repeating number names",
+    "Copying number names",
+    "Participating in number activities",
+    "Finding numbers"
+   ],
+   "vocabulary": [
+    "Five",
+    "Four",
+    "One",
+    "Three",
+    "Two"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S02-one-and-more",
+   "title": "One and more",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to ‘one’",
+    "Request more",
+    "Identify one from a field of 2",
+    "Add more to one",
+    "Show ‘one’ and ‘more’"
+   ],
+   "vocabulary": [
+    "More",
+    "Object",
+    "One"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S03-making-groups-of-different-sizes",
+   "title": "Making groups of different sizes",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to groups of ‘more’",
+    "Modelled counting to compare groups",
+    "Matching quantities",
+    "Direct comparison",
+    "Compare for ‘more’ or ‘different’"
+   ],
+   "vocabulary": [
+    "Count",
+    "Different",
+    "Group",
+    "Less",
+    "Match",
+    "More",
+    "Same"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S04-more-or-different",
+   "title": "More or different",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to ‘more’ and ‘different’",
+    "Split a collection into 2 groups",
+    "Splitting and comparing groups",
+    "Joining the groups back together",
+    "Partition and combine"
+   ],
+   "vocabulary": [
+    "Different",
+    "Join",
+    "Less",
+    "More",
+    "One group",
+    "Split",
+    "That side",
+    "This side",
+    "Together",
+    "Two groups"
+   ],
+   "source_modified": "2026-05-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S05-adding-or-taking-away",
+   "title": "Adding or taking away",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to add one, take one",
+    "Count to find how many",
+    "Same or different",
+    "Which group has more or less?",
+    "Add and take away"
+   ],
+   "vocabulary": [
+    "Add one",
+    "Count",
+    "Different",
+    "Less",
+    "More",
+    "Same",
+    "Take one"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S06-sharing-equally",
+   "title": "Sharing equally",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Participating in sharing objects",
+    "Share using one-to-one correspondence",
+    "Turn-taking",
+    "Yes/No questions",
+    "Same or different"
+   ],
+   "vocabulary": [
+    "Different",
+    "Finished",
+    "Give",
+    "More",
+    "Next",
+    "One",
+    "Same",
+    "Turn"
+   ],
+   "source_modified": "2026-05-20",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S01-number-names-to-5",
+   "title": "Number names to 5",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Joining in counting forwards",
+    "Joining in counting backwards",
+    "Ordinal position",
+    "Correctly reorder numbers out of sequence",
+    "Counting using scaffolds"
+   ],
+   "vocabulary": [
+    "Backwards",
+    "Counting",
+    "Empty",
+    "Error",
+    "First",
+    "Five frame",
+    "Forwards",
+    "Full",
+    "Last",
+    "Next",
+    "Number line",
+    "Numeral",
+    "Order",
+    "Reorder",
+    "Sequence",
+    "Zero"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S02-subitising-to-3",
+   "title": "Subitising to 3",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Naming 1, 2 or 3 objects",
+    "Counting and checking groups",
+    "Ways to make 1 and 2",
+    "Different ways to make 3",
+    "How many?"
+   ],
+   "vocabulary": [
+    "Altogether",
+    "Check",
+    "Count",
+    "Different",
+    "How many",
+    "One",
+    "Same",
+    "Subitise",
+    "Three",
+    "Two",
+    "Zero"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S03-same-more-or-less",
+   "title": "Same, more or less",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Comparing groups using subitising to 3",
+    "Matching objects to make ‘same’",
+    "Matching objects to make ‘more’ and ‘less’",
+    "Counting to find ‘same’, ‘more’ and ‘less’",
+    "Compare collections for ‘more’ or ‘less’"
+   ],
+   "vocabulary": [
+    "Add",
+    "Compare",
+    "Count",
+    "Less",
+    "Match",
+    "More",
+    "Same",
+    "Subitise",
+    "Take away"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S04-using-numbers-to-5",
+   "title": "Using numbers to 5",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Splitting a group of 5",
+    "Comparing smaller groups of 5",
+    "Joining smaller groups together",
+    "Filling and removing on a 5-frame",
+    "Comparing on a 5-frame"
+   ],
+   "vocabulary": [
+    "5-frame",
+    "Add",
+    "Altogether",
+    "Compare",
+    "Group",
+    "Join",
+    "Less",
+    "More",
+    "Same",
+    "Smaller",
+    "Split",
+    "Take away",
+    "Together",
+    "Total"
+   ],
+   "source_modified": "2026-05-14",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S05-show-5",
+   "title": "Show 5",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "One space for each number",
+    "How many are left?",
+    "How many now?",
+    "Finding the answer",
+    "Solving number problems"
+   ],
+   "vocabulary": [
+    "Add",
+    "Altogether",
+    "Count",
+    "How many",
+    "Left",
+    "Less",
+    "More",
+    "Move",
+    "Now",
+    "Number",
+    "Problem",
+    "Space",
+    "Stop",
+    "Take away",
+    "Total"
+   ],
+   "source_modified": "2026-05-20",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S06-sharing-for-2",
+   "title": "Sharing for 2",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Counting and matching",
+    "Equal or unequal",
+    "Counting to check",
+    "Sharing for 2",
+    "Explain sharing"
+   ],
+   "vocabulary": [
+    "Count",
+    "Equal",
+    "Group",
+    "Match",
+    "Not the same",
+    "One for me",
+    "One for you",
+    "Same",
+    "Share",
+    "Unequal"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S01-numbers-to-10",
+   "title": "Numbers to 10",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Counting to 10",
+    "One more, one less",
+    "First, second, third",
+    "Matching numerals to groups of objects",
+    "Representing numbers zero to 10"
+   ],
+   "vocabulary": [
+    "Backwards",
+    "Count",
+    "First",
+    "Five-wise",
+    "Forwards",
+    "Group",
+    "Last",
+    "Less",
+    "More",
+    "Next",
+    "Number line",
+    "Numeral",
+    "One",
+    "Pair-wise",
+    "Second",
+    "Ten-frame",
+    "Third"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S02-subitising-to-4",
+   "title": "Subitising to 4",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Subitising to 3",
+    "Different representations of 4",
+    "Regular and irregular arrangements of 4",
+    "Subitise organised collection of 4",
+    "Subitise 4 using partitioning"
+   ],
+   "vocabulary": [
+    "Dot plate",
+    "Four",
+    "Make",
+    "Non-standard",
+    "Numeral",
+    "One, two, three",
+    "One, two, three, four",
+    "Part/s",
+    "Square",
+    "Standard",
+    "Subitise",
+    "Ten-frame",
+    "Ten-frame (four-frame, five-frame)",
+    "Together",
+    "Whole"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S03-check-by-counting",
+   "title": "Check by counting",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "One-to-one correspondence to 10",
+    "Counting to find the total of a collection",
+    "Finding out ‘how many’",
+    "Counting to compare collections",
+    "How do you know?"
+   ],
+   "vocabulary": [
+    "Altogether",
+    "Check",
+    "Count",
+    "Different",
+    "How many",
+    "Less",
+    "More",
+    "Number",
+    "One-to-one",
+    "Same",
+    "Total",
+    "Touch"
+   ],
+   "source_modified": "2026-05-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S04-different-groups-and-counting",
+   "title": "Different groups and counting",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Total of all objects in a group",
+    "Counting to compare",
+    "Part-part-whole",
+    "Using a ten-frame",
+    "Using a number line"
+   ],
+   "vocabulary": [
+    "Add",
+    "Add/take away",
+    "Change",
+    "Different",
+    "Forwards/backwards",
+    "Less",
+    "More",
+    "Number line",
+    "Part",
+    "Partition",
+    "Split",
+    "Take away",
+    "Ten-frame",
+    "Total",
+    "Whole"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S05-different-ways-to-make-10",
+   "title": "Different ways to make 10",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Count and check",
+    "How many left?",
+    "Count all",
+    "Count on, count back",
+    "Number lines, 10-frames and charts"
+   ],
+   "vocabulary": [
+    "10-frame",
+    "Add",
+    "Altogether",
+    "Check",
+    "Count",
+    "Count on/back",
+    "How many left/altogether?",
+    "Left",
+    "Remove",
+    "Take away",
+    "Total"
+   ],
+   "source_modified": "2026-05-20",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S06-equal-sharing-using-counting",
+   "title": "Equal sharing using counting",
+   "strand": "Number",
+   "strands": [
+    "Number"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Sharing 10 in everyday life",
+    "Sharing 10",
+    "Subitise to check",
+    "Sharing for more than 2",
+    "Equal sharing with objects"
+   ],
+   "vocabulary": [
+    "Check",
+    "Count",
+    "Equal",
+    "Groups",
+    "One each",
+    "Quick look (subitise)",
+    "Same",
+    "Share",
+    "Unequal"
+   ],
+   "source_modified": "2026-05-20",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L01-S02-creating-and-continuing-number-patterns",
+   "title": "Creating and continuing number patterns",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M1A01",
+    "VC2M1A02"
+   ],
+   "lesson_titles": [
+    "Identifying the repeating unit and continuing patterns",
+    "Making patterns and their missing parts",
+    "Skip counting by 10s",
+    "Skip counting by 5s",
+    "Skip counting by 2s",
+    "Skip counting from a non-zero starting point",
+    "Skip counting with money",
+    "Identifying missing numbers in skip counting sequences"
+   ],
+   "vocabulary": [
+    "Cents",
+    "Continue",
+    "Dollar",
+    "Element",
+    "Multiple",
+    "Non-zero",
+    "Pairs",
+    "Pattern",
+    "Repeating unit",
+    "Sequence",
+    "Skip count",
+    "Skip counting"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
    "id": "M-L02-S08-algebraic-patterns-continued",
    "title": "Algebraic patterns continued",
    "strand": "Algebra",
@@ -261,6 +3216,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -292,6 +3248,1257 @@
    "quiz": 5
   },
   {
+   "id": "M-L05-S05-algebraic-reasoning-and-algorithmic-thinking",
+   "title": "Algebraic reasoning and algorithmic thinking",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M5A01",
+    "VC2M5A02",
+    "VC2M5N02",
+    "VC2M5N10"
+   ],
+   "lesson_titles": [
+    "Understanding multiplication and division as inverse operations",
+    "Inverse operations and fact family triangles",
+    "Using inverse operations to solve missing number problems",
+    "Equivalence, commutative and distributive properties in multiplication",
+    "Associative property of multiplication",
+    "Exploring patterns in factors, multiples and divisibility",
+    "Following algorithms"
+   ],
+   "vocabulary": [
+    "Algorithm",
+    "Array",
+    "Associative",
+    "Brackets",
+    "Branching",
+    "Commutative",
+    "Condition",
+    "Conditional Statement",
+    "Distributive",
+    "Dividend",
+    "Divisibility",
+    "Division",
+    "Divisor",
+    "Equation",
+    "Equivalence",
+    "Fact family",
+    "Factor",
+    "Grouping",
+    "Inverse",
+    "Inverse operations",
+    "Iteration",
+    "Multiple",
+    "Multiplication",
+    "Number sentence",
+    "Operation",
+    "Product",
+    "Quotient",
+    "Unknown",
+    "Variable"
+   ],
+   "source_modified": "2026-07-29",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L06-S01-algebraic-thinking",
+   "title": "Algebraic thinking",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M6A01",
+    "VC2M6A03"
+   ],
+   "lesson_titles": [
+    "Investigating growing geometric patterns",
+    "Generalising growing geometric patterns",
+    "Graphing growing geometric patterns",
+    "Solving additive number pattern problems",
+    "Financial additive number patterns",
+    "Rules for financial additive number patterns",
+    "Designing additive number pattern algorithms",
+    "Designing algorithms: Number pattern tests"
+   ],
+   "vocabulary": [
+    "$x-axis$",
+    "$y-axis$",
+    "Additive",
+    "Algorithm",
+    "Conditional rules (branching)",
+    "Divisible",
+    "Financial",
+    "Generalise",
+    "Graph",
+    "Growing pattern",
+    "Repetition (iteration)",
+    "Rule",
+    "Sequence",
+    "Structure",
+    "Term",
+    "Variable"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 15
+  },
+  {
+   "id": "M-L07-S05-variables-and-rules",
+   "title": "Variables and rules",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M7A01",
+    "VC2M7A02",
+    "VC2M7A03",
+    "VC2M7A05"
+   ],
+   "lesson_titles": [
+    "Introducing variables",
+    "Adding and subtracting like terms",
+    "Substitution into algebraic expressions",
+    "Verifying algebraic equations by substitution",
+    "Solving one-step equations",
+    "Solving multi-step equations",
+    "Formulating algebraic expressions",
+    "Representing growing patterns in a table of values",
+    "Develop algebraic rules from linear patterns"
+   ],
+   "vocabulary": [
+    "Algebra",
+    "Coefficient",
+    "Constant",
+    "Denominator",
+    "Difference",
+    "Equation",
+    "Expression",
+    "Implied multiplication",
+    "Inverse",
+    "Like Term",
+    "Numerator",
+    "Pattern",
+    "Product",
+    "Quotient",
+    "Rule",
+    "Simplify",
+    "Solve",
+    "Substitute",
+    "Sum",
+    "Table",
+    "Table of values",
+    "Term",
+    "Variable",
+    "Verify",
+    "Zeroth term"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 9
+  },
+  {
+   "id": "M-L07-S10-variables-in-context",
+   "title": "Variables in context",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Measurement",
+    "Space",
+    "Number"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M7A01",
+    "VC2M7A02",
+    "VC2M7A06",
+    "VC2M7M03",
+    "VC2M7M06",
+    "VC2M7SP04"
+   ],
+   "lesson_titles": [
+    "Introducing variables in context",
+    "Using the distributive law",
+    "Associative and commutative laws in context",
+    "Properties of circles in context",
+    "Solving equations",
+    "Algebraic expressions and equations",
+    "Flowcharts as an algorithm"
+   ],
+   "vocabulary": [
+    "Algorithm",
+    "Application",
+    "Associative law",
+    "Centre point",
+    "Circumference",
+    "Commutative law",
+    "Constant",
+    "Constants",
+    "Context",
+    "Diameter",
+    "Dimension",
+    "Distributive law",
+    "Equation",
+    "Expand",
+    "Expression",
+    "Expressions",
+    "Formula",
+    "Formula(e)",
+    "Grid method",
+    "Inverse",
+    "Operations",
+    "Perimeter",
+    "Pi",
+    "Profit",
+    "Quantity",
+    "Radius",
+    "Rule",
+    "Simplify",
+    "Substitution",
+    "Variable",
+    "Variables"
+   ],
+   "source_modified": "2026-08-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L08-S03-linear-functions",
+   "title": "Linear functions",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 16,
+   "codes": [
+    "VC2M8A01",
+    "VC2M8A02",
+    "VC2M8A03",
+    "VC2M8A05"
+   ],
+   "lesson_titles": [
+    "Creating algebraic expressions",
+    "Interpreting algebraic expressions",
+    "Collecting like terms in algebraic expressions",
+    "Expand and simplify linear expressions",
+    "Factorising linear expressions",
+    "Balancing linear equations",
+    "Solving linear equations algebraically",
+    "Solving linear equations with fractions",
+    "Solving linear equations with unknowns on both sides",
+    "Solving linear equations with brackets",
+    "Solving linear inequalities",
+    "Plotting linear patterns using tables",
+    "Plotting linear graphs using two points",
+    "Solving linear equations graphically",
+    "Solving linear inequalities graphically",
+    "Applications of linear graphs"
+   ],
+   "vocabulary": [
+    "Algebra",
+    "Algebraic expression",
+    "Area",
+    "Axis",
+    "Balance",
+    "Brackets",
+    "Cartesian plane",
+    "Coefficient",
+    "Constant",
+    "Coordinates",
+    "Difference",
+    "Distributive Law",
+    "Equal",
+    "Equation",
+    "Expand",
+    "Expression",
+    "Factor",
+    "Factorise",
+    "Graph",
+    "Greater than",
+    "Highest Common Factor",
+    "Inequality",
+    "Inequation",
+    "Intercept",
+    "Less than",
+    "Like terms",
+    "Linear",
+    "Nonlinear",
+    "Pattern",
+    "Plot",
+    "Product",
+    "Scale",
+    "Simplify",
+    "Solution",
+    "Substitute",
+    "Substitution",
+    "Sum",
+    "Symbol",
+    "Term",
+    "Value",
+    "Variable"
+   ],
+   "source_modified": "2026-04-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 16
+  },
+  {
+   "id": "M-L08-S10-financial-mathematics",
+   "title": "Financial mathematics",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M8A02",
+    "VC2M8A03",
+    "VC2M8A05"
+   ],
+   "lesson_titles": [
+    "Using a spreadsheet to tabulate values",
+    "Using a spreadsheet to graph linear relationships",
+    "Modelling mathematical scenarios",
+    "Revenue and costs",
+    "Profit and loss"
+   ],
+   "vocabulary": [
+    "Cartesian plane",
+    "Coefficient",
+    "Conjecture",
+    "Fixed cost",
+    "Functions",
+    "Investment",
+    "Linear equation",
+    "Linear function",
+    "Mathematical model",
+    "Profit and loss",
+    "Relations",
+    "Revenue",
+    "Substitution",
+    "Total cost",
+    "Unit cost",
+    "Unit price",
+    "Value",
+    "Variable",
+    "Variable cost"
+   ],
+   "source_modified": "2025-10-15",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-L09-S07-linear-equations",
+   "title": "Linear equations",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M9A03",
+    "VC2M9A04"
+   ],
+   "lesson_titles": [
+    "Solving linear equations",
+    "Plotting linear equations",
+    "Calculating the gradient",
+    "The gradient-intercept form",
+    "Finding x and y intercepts",
+    "Determining linear equations",
+    "Parallel and perpendicular lines",
+    "Distance and midpoint",
+    "Linear worded problems"
+   ],
+   "vocabulary": [
+    "$x$ -intercept",
+    "$y$ -intercept",
+    "Cartesian plane",
+    "Cost",
+    "Distance-time graph",
+    "Gradient",
+    "Gradient-intercept form",
+    "Intersection",
+    "Inverse operations",
+    "Leg",
+    "Line segment",
+    "Midpoint",
+    "Parallel lines",
+    "Perpendicular lines",
+    "Profit",
+    "Revenue",
+    "Standard form"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-L09-S08-quadratic-functions",
+   "title": "Quadratic functions",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 12,
+   "codes": [
+    "VC2M9A02",
+    "VC2M9A05",
+    "VC2M9A07"
+   ],
+   "lesson_titles": [
+    "Introduction to quadratic functions",
+    "Expanding brackets",
+    "Factorising the difference of two squares",
+    "Factorising perfect squares",
+    "Factorising monic quadratic expressions",
+    "Investigating compression, enlargement and reflection",
+    "Investigating translations",
+    "Investigating solutions through graphing",
+    "Solving factorised equations using null factor law",
+    "Solving equations by factorising",
+    "Application of quadratic functions",
+    "Revision of quadratic functions"
+   ],
+   "vocabulary": [
+    "Binomial",
+    "Enlargement",
+    "Expression",
+    "Factor set",
+    "Factorise",
+    "Null factor",
+    "Parabola",
+    "Perfect square",
+    "Quadratic equation",
+    "Quadratic expression",
+    "Reflection",
+    "Transformation",
+    "Translation",
+    "Turning point"
+   ],
+   "source_modified": "2026-04-22",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L10-S01-linear-functions-part-a",
+   "title": "Linear functions – Part A",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M10A05",
+    "VC2M10A07",
+    "VC2M10A10",
+    "VC2M10A12",
+    "VC2M10AA03"
+   ],
+   "lesson_titles": [
+    "Introduction to linear functions",
+    "Rearranging formulas and substituting values",
+    "Solving linear equations",
+    "Gradient of line segments",
+    "Gradients of parallel lines",
+    "Gradients of perpendicular lines",
+    "Linear equations with algebraic fractions",
+    "Simplifying products and quotients of algebraic fractions",
+    "Applications of linear equations"
+   ],
+   "vocabulary": [
+    "(Make the) subject",
+    "Binomial",
+    "Function",
+    "Gradient",
+    "Isolate",
+    "Parallel",
+    "Perpendicular",
+    "Rearranging",
+    "Slope",
+    "Solving",
+    "Substitution"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 9
+  },
+  {
+   "id": "M-L10-S02-linear-functions-part-b",
+   "title": "Linear functions – Part B",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 12,
+   "codes": [
+    "VC2M10A05",
+    "VC2M10A07",
+    "VC2M10A08",
+    "VC2M10A09",
+    "VC2M10AA08",
+    "VC2M10AA09"
+   ],
+   "lesson_titles": [
+    "Substitution and formula rearrangement",
+    "Sketching linear graphs in form ax + by + c = 0",
+    "Translating and reflecting linear graphs",
+    "Graphing linear inequations",
+    "Solving simultaneous equations graphically",
+    "Solving simultaneous equations using substitution",
+    "Solving simultaneous equations using elimination",
+    "Applications of simultaneous equations",
+    "Applications of linear inequations",
+    "Revision of linear functions",
+    "Using function notation for linear relationships",
+    "Solving simultaneous inequations"
+   ],
+   "vocabulary": [
+    "Argument",
+    "Dependent variable",
+    "Dilation",
+    "Elimination",
+    "Explanatory variable",
+    "Function",
+    "Function notation",
+    "General form",
+    "Gradient-intercept form",
+    "Independent variable",
+    "Inequality",
+    "Inequation",
+    "Intersection",
+    "Reflection",
+    "Region",
+    "Response variable",
+    "Simultaneous equations",
+    "Substitution",
+    "Surface area",
+    "Transformation",
+    "Translation",
+    "Variable"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L10-S03-quadratic-fundamentals",
+   "title": "Quadratic fundamentals",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M10A01",
+    "VC2M10A04",
+    "VC2M10A11",
+    "VC2M10A13",
+    "VC2M10AA07"
+   ],
+   "lesson_titles": [
+    "Quadratic growing patterns: connecting table, rule, and graph",
+    "Comparing linear and quadratic functions",
+    "Expressions with a common algebraic factor",
+    "Modelling the area of a rectangle",
+    "Factorise monic quadratic expressions",
+    "Perfect square quadratic expressions",
+    "Difference of squares",
+    "Completing the square",
+    "Quadratics and the null factor law",
+    "The quadratic formula and solving equations",
+    "Parabolic projectile paths"
+   ],
+   "vocabulary": [
+    "Common algebraic factor",
+    "Completing the square",
+    "Constant first difference",
+    "Constant second difference",
+    "Difference of squares",
+    "Monic",
+    "Null factor law",
+    "Perfect square",
+    "Quadratic formula",
+    "Quadratic function",
+    "Trinomial",
+    "Vertex"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L10-S04-quadratic-rules-and-graphs",
+   "title": "Quadratic rules and graphs",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Measurement"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M10A05",
+    "VC2M10A11",
+    "VC2M10A13",
+    "VC2M10AA09",
+    "VC2M10AM02"
+   ],
+   "lesson_titles": [
+    "The basic parabola",
+    "Vertical dilations of the basic parabola",
+    "Translations of the basic parabola y=x^2",
+    "Sketching graphs from the completed square",
+    "Transformed graphs to completed square rule",
+    "Sketching graphs of factorised quadratic rules",
+    "Sketching graphs: trinomial form of quadratic rule",
+    "The discriminant and real solutions of quadratic equations",
+    "Solving quadratic equations in real-life contexts",
+    "The intersection of a line with a parabola",
+    "Approximate speed of a falling object"
+   ],
+   "vocabulary": [
+    "Dilation",
+    "Discriminant",
+    "Parabola",
+    "Translation",
+    "Vertex"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L10-S05-functions-and-relations",
+   "title": "Functions and relations (10A)",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Number",
+    "Measurement"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": "Level 10A",
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 16,
+   "codes": [
+    "VC2M10A02",
+    "VC2M10A11",
+    "VC2M10A14",
+    "VC2M10AA01",
+    "VC2M10AA05",
+    "VC2M10AA06",
+    "VC2M10AA10",
+    "VC2M10AN01",
+    "VC2M10AN02",
+    "VC2M10AN03",
+    "VC2M10M02"
+   ],
+   "lesson_titles": [
+    "Introduction to surds",
+    "Surd operations",
+    "Exponent laws",
+    "Fractional exponents",
+    "Exponential equations",
+    "Logarithmic scales",
+    "Functions and function notation",
+    "Domain and range",
+    "Polynomials",
+    "Introduction to cubic functions",
+    "Polynomial long division",
+    "Remainder and factor theorems",
+    "Sketching factorised cubics",
+    "Sketching reciprocal functions",
+    "Sketching circles",
+    "Sketching exponential functions"
+   ],
+   "vocabulary": [
+    "Asymptote",
+    "Axial intercepts",
+    "Cubic",
+    "Degree",
+    "Dividend",
+    "Divisor",
+    "Domain",
+    "Exponent",
+    "Exponent laws",
+    "Exponent notation",
+    "Exponential decay",
+    "Exponential equations",
+    "Exponential graph",
+    "Exponential growth",
+    "Factor theorem",
+    "Fractional exponents/fractional indices",
+    "Function",
+    "Hyperbola",
+    "Index",
+    "Index form",
+    "Index laws",
+    "Interval notation",
+    "Irrational number",
+    "Leading term",
+    "Like surds",
+    "Log base 10 scale",
+    "Log form",
+    "Multiplicity",
+    "Polynomial",
+    "Quotient",
+    "Range",
+    "Rational indices",
+    "Rational number",
+    "Rectangular hyperbola",
+    "Relation",
+    "Remainder",
+    "Remainder theorem",
+    "SPOI form",
+    "Stationary point of inflection (SPOI)",
+    "Surd",
+    "Translations",
+    "Truncus",
+    "Vertical line test"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 15
+  },
+  {
+   "id": "M-L10-S10-applying-algorithms",
+   "title": "Applying algorithms (10A)",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra",
+    "Space"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": "Level 10A",
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M10A06",
+    "VC2M10AA02",
+    "VC2M10ASP06"
+   ],
+   "lesson_titles": [
+    "Pseudocode and flowcharts",
+    "The Monty Hall problem",
+    "Using algorithms to estimate square roots",
+    "Sorting algorithms in Python",
+    "Travelling salesperson (part 1)",
+    "Travelling Salesperson (part 2)"
+   ],
+   "vocabulary": [
+    "Algorithm",
+    "Argument",
+    "Conditional statement",
+    "Decision",
+    "Else if",
+    "For loop",
+    "Function",
+    "Index",
+    "Input/output",
+    "Iteration",
+    "List",
+    "Loop",
+    "Path",
+    "Process",
+    "Simulation",
+    "User-defined function"
+   ],
+   "source_modified": "2025-11-04",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-LF-S04-creating-and-continuing-patterns",
+   "title": "Creating and continuing patterns",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [],
+   "lesson_titles": [
+    "Introducing repeating patterns",
+    "Creating and continuing repeating patterns",
+    "Creating different repeating patterns",
+    "Missing parts of patterns",
+    "Creating everyday patterns",
+    "Patterns in the real world"
+   ],
+   "vocabulary": [
+    "Element",
+    "Ordinal language (first, next, then)",
+    "Pattern structure",
+    "Pattern structures",
+    "Positional language (before, after)",
+    "Positional language (before, after, next)",
+    "Repeat",
+    "Repeating patterns",
+    "Unit of repeat"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 2
+  },
+  {
+   "id": "M-LFA-S06-objects-that-make-actions",
+   "title": "Objects that make actions",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Sensory responses",
+    "Cause and effect",
+    "Rhythmic patterns",
+    "Repeating textures",
+    "Repeating sounds"
+   ],
+   "vocabulary": [
+    "Again",
+    "Feel",
+    "On/off",
+    "Rough",
+    "Smooth",
+    "Stop",
+    "Touch"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S07-making-patterns",
+   "title": "Making patterns",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Repeated sequences",
+    "Repeated phrases or actions",
+    "Creating patterns",
+    "First element of a pattern",
+    "Anticipate and participate"
+   ],
+   "vocabulary": [
+    "Again",
+    "More",
+    "Next",
+    "Pattern",
+    "Start",
+    "Stop"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S07-repeating-patterns",
+   "title": "Repeating patterns",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Copying ABAB pattern",
+    "Using ABAB in everyday situations",
+    "Copying AAB pattern",
+    "Initiating AAB pattern",
+    "Creating different patterns"
+   ],
+   "vocabulary": [
+    "AAB",
+    "ABAB",
+    "Continue",
+    "First, next, last",
+    "Pattern",
+    "Repeat"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S07-continue-repeating-patterns",
+   "title": "Continue repeating patterns",
+   "strand": "Algebra",
+   "strands": [
+    "Algebra"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Different representations of pattern",
+    "Continue modelled pattern",
+    "Copying and extending patterns",
+    "Creating a pattern",
+    "Responding to questions"
+   ],
+   "vocabulary": [
+    "AAB",
+    "ABAB",
+    "ABAB/AAB",
+    "Continue",
+    "First, next, last",
+    "Next",
+    "Pattern",
+    "Repeat"
+   ],
+   "source_modified": "2026-06-17",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L01-S04-informal-measurement",
+   "title": "Informal measurement",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M1M01",
+    "VC2M1M02",
+    "VC2M1N01",
+    "VC2M1N03"
+   ],
+   "lesson_titles": [
+    "Comparing lengths through direct comparisons",
+    "Measuring length using uniform informal units",
+    "Measuring mass through direct comparisons",
+    "Measure and order mass using balance scales",
+    "Measuring capacity through direct and indirect comparisons",
+    "Measure capacity using uniform informal units"
+   ],
+   "vocabulary": [
+    "Balance scales",
+    "Capacity",
+    "Direct comparison",
+    "Empty",
+    "End point",
+    "Equal in length",
+    "Estimate",
+    "Full",
+    "Gaps",
+    "Heavier",
+    "Heaviest",
+    "Hefting",
+    "Height",
+    "Holds less",
+    "Holds more",
+    "Holds the same",
+    "Indirect comparison",
+    "Length",
+    "Lighter",
+    "Lightest",
+    "Longer",
+    "Mass",
+    "Overflow",
+    "Overlaps",
+    "Partial units",
+    "Shorter",
+    "Starting point",
+    "Uniform informal unit",
+    "Uniform unit",
+    "Uniform units",
+    "Weight",
+    "Width"
+   ],
+   "source_modified": "2025-10-09",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L01-S07-time-and-duration",
+   "title": "Time and duration",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Space",
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M1M01",
+    "VC2M1M03",
+    "VC2M1SP02"
+   ],
+   "lesson_titles": [
+    "Days, weeks, months and years",
+    "Sequencing events using ordinal numbers",
+    "Calendars and dates",
+    "Duration in days, weeks, months and years",
+    "Duration in seconds, minutes and hours",
+    "Reading clocks to the hour and half-hour",
+    "Other methods of telling time"
+   ],
+   "vocabulary": [
+    "About (used for estimation)",
+    "Analogue",
+    "Analogue clock",
+    "Calendar",
+    "Colon",
+    "Date",
+    "Day",
+    "Days",
+    "Days (Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday)",
+    "Digital",
+    "Digital clock",
+    "Duration",
+    "European seasons: summer, autumn, winter, spring",
+    "Event",
+    "First, second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, eleventh, twelfth",
+    "Half-past",
+    "Hand",
+    "Hour",
+    "Longer",
+    "Minute",
+    "Month",
+    "Monthly calendar",
+    "Months",
+    "Months (January, February, March, April, May, June, July, August, September, October, November, December)",
+    "Numeral",
+    "Ordinal number",
+    "Ordinal numbers (1st to 31st)",
+    "O’clock",
+    "Second",
+    "Sequence",
+    "Shadow",
+    "Shorter",
+    "Sundial",
+    "Sunrise, sunset",
+    "Unit",
+    "Week",
+    "Weeks",
+    "Year, leap year",
+    "Yearly calendar",
+    "Years"
+   ],
+   "source_modified": "2026-07-31",
+   "extracted_at": "2026-12-03",
+   "quiz": 3
+  },
+  {
    "id": "M-L02-S05-time-and-statistics",
    "title": "Time and statistics",
    "strand": "Measurement",
@@ -304,6 +4511,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -393,6 +4601,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -438,6 +4647,1465 @@
    "quiz": 11
   },
   {
+   "id": "M-L03-S05-time-and-statistics",
+   "title": "Time and statistics",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M3M03",
+    "VC2M3M04"
+   ],
+   "lesson_titles": [
+    "Recording analogue time as digital time",
+    "Recording digital time on an analogue clock",
+    "Telling time to the nearest minute",
+    "Renaming time",
+    "Understand the hour hand",
+    "Estimating and understanding the duration of a minute",
+    "Duration of time",
+    "Calculating duration of events",
+    "Planning a sequence of events based on estimates of duration"
+   ],
+   "vocabulary": [
+    "Analogue",
+    "Clockface",
+    "Difference",
+    "Digital",
+    "Duration",
+    "Duration of time",
+    "Estimate",
+    "Event",
+    "Events",
+    "Halfway",
+    "Minute intervals",
+    "Passage of time",
+    "Sequence"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L03-S08-measurement",
+   "title": "Measurement",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Number"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M3M01",
+    "VC2M3M02"
+   ],
+   "lesson_titles": [
+    "Measuring length using formal metric units",
+    "Compare length using formal metric units",
+    "Measuring capacity (<1 litre) using millilitres",
+    "Measuring mass using formal metric units",
+    "Compare mass using metric units",
+    "Compare measurable attributes of objects"
+   ],
+   "vocabulary": [
+    "Align",
+    "Analog scale",
+    "Benchmark",
+    "Capacity",
+    "Centimetre (cm)",
+    "Estimate",
+    "Gram (g)",
+    "Kilogram (kg)",
+    "Litre (L)",
+    "Mass",
+    "Millilitre (mL)",
+    "Millimetre (mm)"
+   ],
+   "source_modified": "2026-07-02",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-L04-S04-angles",
+   "title": "Angles",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M4M04"
+   ],
+   "lesson_titles": [
+    "Naming and identifying angles",
+    "Comparing angles to a right angle",
+    "Estimating and classifying angles",
+    "Angle relationships",
+    "Angles and analogue clock times",
+    "Using code to draw polygons"
+   ],
+   "vocabulary": [
+    "Acute",
+    "Acute angle",
+    "Analogue clock",
+    "Angle",
+    "Around a point",
+    "Clockwise",
+    "Congruent",
+    "Estimate",
+    "Greater than",
+    "Hour/minute hand",
+    "Less than",
+    "Obtuse",
+    "Obtuse angle",
+    "Parallelogram",
+    "Pentagon",
+    "Polygon",
+    "Reflex",
+    "Reflex angle",
+    "Revolution",
+    "Right",
+    "Right angle",
+    "Straight",
+    "Straight angle",
+    "Sum",
+    "Turn"
+   ],
+   "source_modified": "2025-10-20",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L04-S06-measurement",
+   "title": "Measurement",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M4M01",
+    "VC2M4M02"
+   ],
+   "lesson_titles": [
+    "Measurement: mass",
+    "Exploring measurement: capacity",
+    "Exploring measurement: length",
+    "Measuring perimeter using informal units",
+    "Measuring perimeter using formal units",
+    "Measurement: area",
+    "Measuring area in formal units"
+   ],
+   "vocabulary": [
+    "Area",
+    "Capacity",
+    "Centimetre",
+    "Centimetres squared",
+    "Digital and analogue scale",
+    "Grams",
+    "Kilograms",
+    "Length",
+    "Litres",
+    "Mass",
+    "Measuring tape",
+    "Metre",
+    "Metric unit",
+    "Millilitres",
+    "Millimetre",
+    "Partial unit",
+    "Perimeter",
+    "Scale",
+    "Scaled instrument",
+    "Tonnes"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L05-S02-measurement",
+   "title": "Measurement",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Number"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M5M01",
+    "VC2M5M02",
+    "VC2M5N01",
+    "VC2M5N08"
+   ],
+   "lesson_titles": [
+    "Measuring combinations of length",
+    "Calculating and comparing length",
+    "Same area, different perimeter",
+    "Same perimeter, different area",
+    "Identifying and measuring with formal units of mass",
+    "Measuring combinations of mass",
+    "Measuring capacity with formal units",
+    "Measuring combinations of capacity",
+    "Applying measurement skills to multiple attributes"
+   ],
+   "vocabulary": [
+    "Accuracy",
+    "Amount",
+    "Area",
+    "Capacity",
+    "Centimetre (cm)",
+    "Compare",
+    "Convert",
+    "Difference",
+    "Different",
+    "Estimate",
+    "Factor pair",
+    "Grams (g)",
+    "Kilograms (kg)",
+    "Kilometre (km)",
+    "Length",
+    "Litres (L)",
+    "Mass",
+    "Measure",
+    "Metre (m)",
+    "Millilitres (mL)",
+    "Millimetre (mm)",
+    "Perimeter",
+    "Same",
+    "Square unit (cm2, m2)",
+    "Units",
+    "Weight",
+    "Width"
+   ],
+   "source_modified": "2026-11-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L05-S07-static-angles",
+   "title": "Static angles",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M5M04"
+   ],
+   "lesson_titles": [
+    "Measuring angles with protractors",
+    "Estimate and measure angles",
+    "Measuring angle pairs using straight angles",
+    "Measuring angle pairs equal to 360 degrees",
+    "The sum of internal angles in a triangle",
+    "The sum of internal angles in a quadrilateral"
+   ],
+   "vocabulary": [
+    "Acute",
+    "Adjacent angles",
+    "Angle",
+    "Angle pairs",
+    "Degrees",
+    "Estimate",
+    "Full turn",
+    "Interior angle",
+    "Obtuse",
+    "Quadrilateral",
+    "Reflex",
+    "Right",
+    "Rule",
+    "Straight angle",
+    "Sum",
+    "Triangle",
+    "Vertex"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L05-S08-time-and-statistics",
+   "title": "Time and statistics",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Statistics",
+    "Number"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M5M03",
+    "VC2M5N08",
+    "VC2M5ST02",
+    "VC2M5ST03"
+   ],
+   "lesson_titles": [
+    "Converting between 12 and 24-hour time",
+    "Using 24-hour timetables",
+    "Interpreting line graphs",
+    "Conduct a statistical investigation (part 1)",
+    "Conduct a statistical investigation (part 2)"
+   ],
+   "vocabulary": [
+    "12-hour time format",
+    "24-hour time format",
+    "Continuous data",
+    "Convert",
+    "Data display",
+    "Guided statistical investigation",
+    "Inference",
+    "Line graph",
+    "Midday",
+    "Sampling",
+    "Variable",
+    "x-axis",
+    "y-axis"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L06-S03-measurement-investigations",
+   "title": "Measurement investigations",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M6M01",
+    "VC2M6M03"
+   ],
+   "lesson_titles": [
+    "Calculating distance using common units of measurement",
+    "Calculating area in common units of measurement",
+    "Comparing capacities",
+    "Calculating the mass of objects using common units of measure",
+    "Time and schedules",
+    "Time and distance"
+   ],
+   "vocabulary": [
+    "Area",
+    "Capacity",
+    "Centimetre",
+    "Conversion",
+    "Distance",
+    "Duration",
+    "Elapsed time",
+    "End time",
+    "Gram (g)",
+    "Kilogram (kg)",
+    "Kilometre",
+    "Length",
+    "Litres (L)",
+    "Mass",
+    "Metre",
+    "Metric",
+    "Millilitres (mL)",
+    "Millimetre",
+    "Pace",
+    "Schedule",
+    "Speed",
+    "Square centimetre (cm2)",
+    "Square metre (m2)",
+    "Start time",
+    "Surface",
+    "Width"
+   ],
+   "source_modified": "2026-07-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L06-S05-properties-of-rectangles",
+   "title": "Properties of rectangles",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Algebra"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M6A03",
+    "VC2M6M01",
+    "VC2M6M02"
+   ],
+   "lesson_titles": [
+    "Perimeter of rectangles",
+    "Area of rectangles",
+    "Make comparisons of lengths and area",
+    "Converting length measurements and perimeter",
+    "Solve same perimeter, different area problems",
+    "Doubling perimeter dimension effects on area"
+   ],
+   "vocabulary": [
+    "Area",
+    "Centimetres (cm)",
+    "Compare",
+    "Convert",
+    "Double",
+    "Greater",
+    "Length",
+    "Metres (m)",
+    "Millimetres (mm)",
+    "Multiply",
+    "Perimeter",
+    "Rectangle",
+    "Scale",
+    "Side",
+    "Smaller",
+    "Square centimetres (cm2)",
+    "Units",
+    "Width"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L06-S06-angle-properties",
+   "title": "Angle properties",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M6M04"
+   ],
+   "lesson_titles": [
+    "Estimate and measure angles",
+    "Angles on a straight line",
+    "Angles around a point",
+    "Vertically opposite angles",
+    "Finding unknown angles"
+   ],
+   "vocabulary": [
+    "Acute",
+    "Adjacent",
+    "Angle",
+    "Degrees",
+    "Estimate",
+    "Full turn",
+    "Intersecting lines",
+    "Obtuse",
+    "Point",
+    "Reflex",
+    "Straight angle",
+    "Straight line",
+    "Sum",
+    "Vertically opposite"
+   ],
+   "source_modified": "2025-11-14",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L07-S09-polygons-and-objects",
+   "title": "Polygons and objects",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Space"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M7M01",
+    "VC2M7M02",
+    "VC2M7M04",
+    "VC2M7M05",
+    "VC2M7SP01",
+    "VC2M7SP02"
+   ],
+   "lesson_titles": [
+    "Area of rectangles and parallelograms",
+    "Find the area of triangles",
+    "Plans and elevations",
+    "Find the volume of cubes and rectangular prisms",
+    "Find the volume of triangular prisms",
+    "Identify and use alternate and corresponding angles",
+    "Identify and use co-interior angles",
+    "Classifying triangles and quadrilaterals",
+    "Angles in polygons"
+   ],
+   "vocabulary": [
+    "Alternate angles",
+    "Base",
+    "Co-interior angles",
+    "Corresponding angles",
+    "Cross-section",
+    "Footprint",
+    "Formula",
+    "Front view",
+    "Interior angle",
+    "Orthogonal",
+    "Parallel",
+    "Parallelogram",
+    "Perpendicular",
+    "Perpendicular height",
+    "Perspective",
+    "Polygon",
+    "Polygons",
+    "Prism",
+    "Prisms",
+    "Quadrilateral",
+    "Quadrilateral (Square, Rectangle, Parallelogram, Rhombus, Kite, Trapezium)",
+    "Rectangle",
+    "Regular quadrilaterals (heptagon, nonagon, decagon)",
+    "Right prisms",
+    "Rule",
+    "Side view",
+    "Sum",
+    "Top view",
+    "Transversal",
+    "Triangle",
+    "Triangle (Equilateral, Isosceles, Scalene, Acute, Right, Obtuse)",
+    "Units of measure (for example, cm, cm2)",
+    "Volume"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 9
+  },
+  {
+   "id": "M-L08-S05-pythagoras-theorem",
+   "title": "Pythagoras’ theorem",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Number"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M8M06",
+    "VC2M8N01",
+    "VC2M8N04"
+   ],
+   "lesson_titles": [
+    "Squares and square roots",
+    "Determine if a triangle is right angled",
+    "Calculate the hypotenuse",
+    "Calculate the shorter side of a right-angled triangle",
+    "Calculate missing sides in right-angled triangles",
+    "Use Pythagoras’ Theorem on coordinate axis",
+    "Solve problems involving perimeter and area using Pythagoras’ theorem",
+    "Use Pythagoras’ theorem in 3D shapes"
+   ],
+   "vocabulary": [
+    "Adjacent",
+    "Area",
+    "Axis",
+    "Base",
+    "Coordinate",
+    "Estimate",
+    "Height",
+    "Hypotenuse",
+    "Length",
+    "Opposite",
+    "Orientation",
+    "Perimeter",
+    "Rearrange",
+    "Right-angle",
+    "Right-angled triangle",
+    "Square",
+    "Square root",
+    "Sum",
+    "Units of measure (cm, square cm)"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L08-S07-measurement-using-polygons-and-circles",
+   "title": "Measurement using polygons and circles",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 10,
+   "codes": [
+    "VC2M8M01",
+    "VC2M8M02",
+    "VC2M8M03"
+   ],
+   "lesson_titles": [
+    "Perimeter of composite 2D shapes",
+    "Circumference of circles in context",
+    "Calculate area of trapeziums",
+    "Calculate the area of composite shapes",
+    "Understand and use the area of circle formula",
+    "Calculate the area of composite shapes which include circles",
+    "Volumes of composite shapes",
+    "Volumes of prisms",
+    "Volume of a cylinder",
+    "Applying area, perimeter and volume in context"
+   ],
+   "vocabulary": [
+    "Area",
+    "Circle",
+    "Circumference",
+    "Composite",
+    "Composite shape",
+    "Composite shapes",
+    "Cross-section",
+    "Cube",
+    "Cubic units",
+    "Cylinder",
+    "Diameter",
+    "Formula",
+    "Irregular",
+    "Length",
+    "Parallelogram",
+    "Perimeter",
+    "Pi (π)",
+    "Pi π",
+    "Polygon",
+    "Prism",
+    "Pythagoras",
+    "Pythagoras’ theorem",
+    "Radius",
+    "Rectangular prism",
+    "Regular",
+    "Regular and irregular figures",
+    "Regular and irregular shapes",
+    "Square",
+    "Square root",
+    "Trapezium",
+    "Trapezoid",
+    "Triangular prism",
+    "Unit conversions",
+    "Units",
+    "Volume",
+    "Volume and capacity"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 10
+  },
+  {
+   "id": "M-L08-S11-modelling-proportion-and-rates",
+   "title": "Modelling – Proportion and rates",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M8A03",
+    "VC2M8M05",
+    "VC2M8M07"
+   ],
+   "lesson_titles": [
+    "Direct proportion problems",
+    "Graphs and tables of direct proportion",
+    "Speed distance and time",
+    "Interpret distance-time graphs",
+    "Draw distance-time graphs",
+    "Rates of change"
+   ],
+   "vocabulary": [
+    "Average",
+    "Capacity and volume",
+    "Compound units",
+    "Constant",
+    "Direct proportion",
+    "Distance",
+    "Formulae",
+    "Gradient",
+    "Linear function",
+    "Multiplicative relationship",
+    "Multiplier",
+    "Origin",
+    "Rate of change",
+    "Scaling",
+    "Speed",
+    "Substitution",
+    "Time",
+    "Unitary method",
+    "Variable"
+   ],
+   "source_modified": "2025-11-12",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L09-S04-number-and-exponents",
+   "title": "Number and exponents",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Algebra",
+    "Number"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 9,
+   "codes": [
+    "VC2M9A01",
+    "VC2M9M02",
+    "VC2M9M04",
+    "VC2M9N01"
+   ],
+   "lesson_titles": [
+    "Reviewing basic number operations",
+    "Reviewing order of operations",
+    "Reviewing and extending exponent laws",
+    "Solving problems with exponents",
+    "Introducing scientific notation",
+    "Applying exponent laws to scientific notation",
+    "Calculating errors in measurement",
+    "Problem solving with errors",
+    "Number and exponents – review"
+   ],
+   "vocabulary": [
+    "Absolute error",
+    "Base",
+    "Exponent",
+    "Expression",
+    "Index",
+    "Index/exponent/power",
+    "Integer",
+    "Lower and upper bound",
+    "Margin of error",
+    "Power",
+    "Relative error",
+    "Scientific notation",
+    "Simplify"
+   ],
+   "source_modified": "2026-08-03",
+   "extracted_at": "2026-12-03",
+   "quiz": 9
+  },
+  {
+   "id": "M-L09-S05-geometric-reasoning",
+   "title": "Geometric reasoning",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Space",
+    "Algebra"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M9A04",
+    "VC2M9M03",
+    "VC2M9SP02"
+   ],
+   "lesson_titles": [
+    "Identifying similar shapes",
+    "Using similarity to find missing sides",
+    "Enlargement transformations",
+    "Linking enlargement and scale factor",
+    "Area scale factor in similar shapes",
+    "Volume scale factor in similar shapes",
+    "Applying Pythagoras’ theorem",
+    "Using similar triangles to prove Pythagoras’ theorem",
+    "Finding distance on the Cartesian plane",
+    "Finding the midpoint on the Cartesian plane",
+    "Applying similarity and Pythagoras in combination"
+   ],
+   "vocabulary": [
+    "Angle",
+    "Area",
+    "Cartesian plane",
+    "Coordinate",
+    "Correspondence",
+    "Corresponding angles",
+    "Diagonal",
+    "Enlargement (dilation)",
+    "Hypotenuse",
+    "Line segment",
+    "Midpoint",
+    "Perpendicular",
+    "Proof",
+    "Proportion",
+    "Pythagoras’ theorem",
+    "Right angle",
+    "Scale",
+    "Shape",
+    "Similarity",
+    "Square number",
+    "Square root",
+    "Transformation",
+    "Volume"
+   ],
+   "source_modified": "2026-07-21",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-L10-S06-building-with-geometry",
+   "title": "Building with geometry",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement",
+    "Space"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 14,
+   "codes": [
+    "VC2M10AM01",
+    "VC2M10ASP01",
+    "VC2M10ASP05",
+    "VC2M10M01",
+    "VC2M10M03",
+    "VC2M10SP01"
+   ],
+   "lesson_titles": [
+    "Surface area of prisms and cylinders",
+    "Volume of prisms and cylinders",
+    "Volume and surface area of composite solids",
+    "Solving problems with composite solids",
+    "Volume and surface area of pyramids",
+    "Volume and surface area of cones",
+    "Volume and surface area of spheres",
+    "Applying Pythagoras’ theorem in 3-dimensions",
+    "Applying trigonometry in 3-dimensions",
+    "Problems involving angles of elevation and depression",
+    "Fluency using true and compass bearings",
+    "Solving practical problems with bearings",
+    "Proofs: congruence and similarity",
+    "Properties and proofs of tangents to a circle"
+   ],
+   "vocabulary": [
+    "Alternate angles",
+    "Angle of depression",
+    "Angle of elevation",
+    "Annulus",
+    "Anti-clockwise",
+    "Capacity",
+    "Clockwise",
+    "Compass bearings",
+    "Composite solid",
+    "Congruence",
+    "Cross-section",
+    "Cylinder",
+    "Horizontal",
+    "Lateral area",
+    "Lateral face",
+    "Lateral surface area",
+    "Net",
+    "Prism",
+    "Proof",
+    "Right cone",
+    "Right pyramid",
+    "Similarity",
+    "Slant height",
+    "Surface area",
+    "Tangent",
+    "True bearings",
+    "Vertical",
+    "Volume",
+    "quadrant"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 14
+  },
+  {
+   "id": "M-LF-S08-measuring-mass",
+   "title": "Measuring mass",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [],
+   "lesson_titles": [
+    "Measuring mass using hefting",
+    "Measuring mass using balance scales",
+    "Ordering mass using balance scales",
+    "Comparing mass using indirect comparison",
+    "Using informal units to measure mass",
+    "Measuring mass using a range of tools"
+   ],
+   "vocabulary": [
+    "Balance scales",
+    "Equal",
+    "Heavier",
+    "Heaviest",
+    "Heavy",
+    "Hefting",
+    "Light",
+    "Lighter",
+    "Lightest",
+    "Mass",
+    "Unequal"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-LFA-S07-routines",
+   "title": "Routines",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Responding to routine cues",
+    "Awareness of daily routines",
+    "Reacting to familiar items",
+    "Indicating preference",
+    "First-then"
+   ],
+   "vocabulary": [
+    "First",
+    "N/A",
+    "Next",
+    "Now",
+    "Then"
+   ],
+   "source_modified": "2026-06-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S08-big-or-little",
+   "title": "Big or little",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Engaging with objects of 2 sizes",
+    "Sorting by size",
+    "Grouping items",
+    "Big and little",
+    "Comparing the size of 2 objects"
+   ],
+   "vocabulary": [
+    "Big",
+    "Bigger",
+    "Little",
+    "Longer",
+    "No",
+    "Shorter",
+    "Smaller",
+    "Taller",
+    "Thinner",
+    "Wider",
+    "Yes"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S09-daily-routines",
+   "title": "Daily routines",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Familiar routines",
+    "Transitioning between activities",
+    "Following daily schedules",
+    "Following changing schedules",
+    "Participating in unfamiliar routines"
+   ],
+   "vocabulary": [
+    "Change",
+    "Different",
+    "Finished",
+    "First",
+    "Next",
+    "Then"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S08-compare-objects",
+   "title": "Compare objects",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Exploring measurement",
+    "Longer or shorter",
+    "Heavier or lighter",
+    "Empty or full",
+    "Sorting and matching"
+   ],
+   "vocabulary": [
+    "Capacity",
+    "Compare",
+    "Empty",
+    "Full",
+    "Heavier",
+    "Heavy",
+    "Holds less",
+    "Holds more",
+    "Length",
+    "Light",
+    "Lighter",
+    "Long",
+    "Longer",
+    "Mass",
+    "Match",
+    "Short",
+    "Shorter",
+    "Sort"
+   ],
+   "source_modified": "2026-06-24",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S09-routines-and-times",
+   "title": "Routines and times",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Following a daily routine",
+    "What’s next?",
+    "Morning, afternoon, night-time",
+    "Sorting images for times of the day",
+    "Sequencing daily activities"
+   ],
+   "vocabulary": [
+    "Afternoon",
+    "Finished",
+    "First",
+    "Good afternoon",
+    "Good morning",
+    "Group",
+    "Last",
+    "Morning",
+    "Next",
+    "Night-time",
+    "Routine",
+    "Schedule",
+    "Sort",
+    "Then",
+    "Time"
+   ],
+   "source_modified": "2026-06-16",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S08-compare-and-describe-objects",
+   "title": "Compare and describe objects",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Respond to measurement language",
+    "Differences between objects",
+    "Length, mass, capacity",
+    "Weight and size",
+    "Predictions and outcomes"
+   ],
+   "vocabulary": [
+    "Bigger",
+    "Compare",
+    "Heavier",
+    "Holds less",
+    "Holds more",
+    "Lighter",
+    "Long",
+    "Longer",
+    "Predict",
+    "Quick",
+    "Quicker",
+    "Short",
+    "Shorter",
+    "Smaller"
+   ],
+   "source_modified": "2026-06-24",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S09-placing-in-time-order",
+   "title": "Placing in time order",
+   "strand": "Measurement",
+   "strands": [
+    "Measurement"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Anticipating daily routine",
+    "Now and next",
+    "Categorising times of the day",
+    "Describe daily routines",
+    "Weekly routines"
+   ],
+   "vocabulary": [
+    "After",
+    "Afternoon",
+    "Day",
+    "Finished",
+    "First",
+    "Last",
+    "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday",
+    "Morning",
+    "Next",
+    "Night-time",
+    "Now",
+    "Order",
+    "Time",
+    "Week"
+   ],
+   "source_modified": "2026-06-24",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L01-S05-shapes-and-objects",
+   "title": "Shapes and objects",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Statistics",
+    "Number"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M1SP01",
+    "VC2M1ST01"
+   ],
+   "lesson_titles": [
+    "Identifying and naming shapes in the environment",
+    "Name, sort, compare and classify shapes based on their properties",
+    "Create, name and classify shapes based on their properties",
+    "Name and classify shapes based on their properties",
+    "Creating polygons using tangrams",
+    "Sorting 3D objects based on their features",
+    "Comparing properties of 3D objects",
+    "Exploring 2D faces of 3D objects"
+   ],
+   "vocabulary": [
+    "2D",
+    "3D",
+    "Angles",
+    "Base",
+    "Circle",
+    "Closed",
+    "Cone",
+    "Corners",
+    "Cube",
+    "Curved",
+    "Cylinder",
+    "Differences",
+    "Edge",
+    "Face",
+    "Hexagon",
+    "Irregular",
+    "Octagon",
+    "Open",
+    "Oval",
+    "Pentagon",
+    "Polygon",
+    "Prism",
+    "Properties",
+    "Property",
+    "Pyramid",
+    "Quadrilateral",
+    "Rectangle",
+    "Regular",
+    "Shape",
+    "Sides",
+    "Similarities",
+    "Sphere",
+    "Square",
+    "Straight",
+    "Tally",
+    "Tangram",
+    "Triangle",
+    "Vertex",
+    "Vertices"
+   ],
+   "source_modified": "2026-02-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 2
+  },
+  {
    "id": "M-L02-S07-directions-turns-and-pathways",
    "title": "Directions, turns and pathways",
    "strand": "Space",
@@ -450,6 +6118,7 @@
     2
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2
    ],
@@ -489,6 +6158,1917 @@
    "quiz": 5
   },
   {
+   "id": "M-L03-S06-properties-of-shapes-and-objects",
+   "title": "Properties of shapes and objects",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M3SP01",
+    "VC2M3SP02"
+   ],
+   "lesson_titles": [
+    "Naming 3D objects",
+    "Features of 3D objects",
+    "Describing and classifying prisms",
+    "Describing and classifying pyramids",
+    "Visualising 3D objects",
+    "Create and describe 3D objects using spatial language",
+    "Locating landmarks on maps",
+    "Creating 2D representations of familiar environments"
+   ],
+   "vocabulary": [
+    "Cross-section",
+    "Cube",
+    "Cuboid",
+    "Curved surface",
+    "Cylinder",
+    "Edge",
+    "Face",
+    "Location",
+    "Object",
+    "Polygon",
+    "Prism",
+    "Pyramid",
+    "Shape",
+    "Sphere",
+    "Three-dimensional",
+    "Venn diagram",
+    "Vertex (plural: vertices)"
+   ],
+   "source_modified": "2026-06-30",
+   "extracted_at": "2026-12-03",
+   "quiz": 15
+  },
+  {
+   "id": "M-L04-S08-transformation-and-location",
+   "title": "Transformation and location",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M4SP03",
+    "VC2M4SP04"
+   ],
+   "lesson_titles": [
+    "Describing and identifying symmetry of shapes",
+    "Rotating and translating shapes to make patterns",
+    "Describing rotation using angles",
+    "Pathways and maps",
+    "Positions and pathways using grid references"
+   ],
+   "vocabulary": [
+    "Angle",
+    "Anticlockwise",
+    "Clockwise",
+    "Coordinate",
+    "Degrees",
+    "Direction",
+    "Directions",
+    "Grid reference",
+    "Irregular",
+    "Line of symmetry",
+    "Pathway",
+    "Pattern",
+    "Quarter turn",
+    "Regular",
+    "Rotation",
+    "Rotational symmetry",
+    "Symmetry",
+    "Translation",
+    "Unique"
+   ],
+   "source_modified": "2026-09-10",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L05-S09-transformations-grid-references-and-grid-coordinates",
+   "title": "Transformations, grid references and grid coordinates",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Number"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M5N08",
+    "VC2M5SP02",
+    "VC2M5SP03"
+   ],
+   "lesson_titles": [
+    "Transforming shapes",
+    "Rotations",
+    "Grid references",
+    "Grid references and grid coordinates",
+    "Grid coordinates and directional language",
+    "Grid coordinates and contour lines"
+   ],
+   "vocabulary": [
+    "Cardinal directions (North, South, East, West)",
+    "Cardinal points",
+    "Contour lines",
+    "Coordinates",
+    "Grid",
+    "Grid coordinates",
+    "Grid references",
+    "Horizonal and vertical coordinates",
+    "Reflection (also referred to as flip)",
+    "Rotation",
+    "Translation arrow",
+    "Translations (also referred to as slides)",
+    "Turn centre"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L06-S10-cartesian-plane",
+   "title": "Cartesian plane",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M6SP02"
+   ],
+   "lesson_titles": [
+    "Plot and identify points on a Cartesian plane",
+    "Recognise and navigate the Cartesian plane",
+    "Describe movement on the Cartesian plane",
+    "Describe movement using Cartesian coordinates",
+    "Plotting 2D shapes on a Cartesian plane",
+    "Using scales fractions and decimals for Cartesian planes"
+   ],
+   "vocabulary": [
+    "Axis",
+    "Cartesian plane",
+    "Coordinate",
+    "Decimal",
+    "Direction",
+    "Down",
+    "Fraction",
+    "Grid",
+    "Horizontal",
+    "Interval",
+    "Join",
+    "Left",
+    "Movement",
+    "Negative",
+    "Ordered pair",
+    "Origin",
+    "Plot",
+    "Quadrant",
+    "Right",
+    "Scale",
+    "Shape",
+    "Side",
+    "Up",
+    "Vertex",
+    "Vertical",
+    "X-axis",
+    "Y-axis"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L07-S03-cartesian-plane",
+   "title": "Cartesian plane",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Algebra"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M7A05",
+    "VC2M7SP03"
+   ],
+   "lesson_titles": [
+    "Plotting coordinate points on a Cartesian plane",
+    "Plotting patterns on a Cartesian plane",
+    "Plotting polygons on Cartesian planes",
+    "Translate coordinate points on a Cartesian plane",
+    "Translate shapes on a Cartesian plane",
+    "Reflect polygons on a Cartesian plane",
+    "Rotate polygons on a Cartesian plane"
+   ],
+   "vocabulary": [
+    "$x$ -axis",
+    "$x$ -coordinate",
+    "$y$ -axis",
+    "$y$ -coordinate",
+    "Cartesian plane",
+    "Point",
+    "Polygon",
+    "Quadrant",
+    "Reflect",
+    "Rotate",
+    "Table",
+    "Transformation",
+    "Translate",
+    "Variable",
+    "Vertices",
+    "plot"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L08-S06-geometric-reasoning",
+   "title": "Geometric reasoning",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Measurement"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M8M03",
+    "VC2M8SP01",
+    "VC2M8SP02",
+    "VC2M8SP03",
+    "VC2M8SP04"
+   ],
+   "lesson_titles": [
+    "Geometric notation",
+    "Recognise pairs of congruent triangles",
+    "Transformations on a Cartesian plane",
+    "Similarity and congruence",
+    "Plotting coordinates in 3D",
+    "Using visualisation of 3D solids to solve problems",
+    "Investigate properties of circles"
+   ],
+   "vocabulary": [
+    "$x$ -axis, $y$ -axis, $z$ -axis",
+    "3-D coordinate",
+    "3D coordinates",
+    "Algorithm",
+    "Angle",
+    "Angle-side-angle",
+    "Cartesian plane",
+    "Chord",
+    "Circumference",
+    "Congruence",
+    "Congruent",
+    "Diameter",
+    "Dilation",
+    "Enlargement",
+    "Equilateral",
+    "Isosceles",
+    "Parallelogram",
+    "Pi",
+    "Polygon",
+    "Quadrilateral",
+    "Radius",
+    "Reflection",
+    "Rhombus",
+    "Right angled",
+    "Rotation",
+    "Scale factor",
+    "Scalene",
+    "Sector",
+    "Segment",
+    "Side-angle-side",
+    "Side-side-side",
+    "Similarity",
+    "Transformation",
+    "Translation",
+    "Trapezium",
+    "z-axis"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L09-S06-trigonometry",
+   "title": "Trigonometry",
+   "strand": "Space",
+   "strands": [
+    "Space",
+    "Measurement"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M9M03",
+    "VC2M9SP01"
+   ],
+   "lesson_titles": [
+    "Introduction to trigonometric ratios",
+    "Finding unknown side lengths",
+    "Finding unknown angles",
+    "Finding unknowns in right-angled triangles",
+    "Right-angled triangles: worded problems"
+   ],
+   "vocabulary": [
+    "Cosine (cos)",
+    "Hypotenuse",
+    "Inverse",
+    "Sine (sin)",
+    "Tangent (tan)"
+   ],
+   "source_modified": "2025-11-17",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-L10-S07-discoverable-networks",
+   "title": "Discoverable networks",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M10SP02"
+   ],
+   "lesson_titles": [
+    "Introducing connected networks",
+    "Euler’s rule",
+    "Walks, paths, trails and cycles",
+    "The seven bridges of Königsberg",
+    "Weighted graphs",
+    "Application of networks"
+   ],
+   "vocabulary": [
+    "Abstraction",
+    "Cycle",
+    "Cycle (network)",
+    "Edges",
+    "Eulerian circuit",
+    "Euler’s rule",
+    "Network",
+    "Nodes",
+    "Path",
+    "Planar",
+    "Shortest path problem",
+    "Trail",
+    "Trail (network)",
+    "Walk",
+    "Walk (network)",
+    "Weighted network graph",
+    "Weighting/weighted"
+   ],
+   "source_modified": "2026-08-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 5
+  },
+  {
+   "id": "M-LF-S09-shapes",
+   "title": "Shapes",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation",
+   "shown_at_levels": [
+    "F"
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [],
+   "lesson_titles": [
+    "Sort everyday items into groups based on their features",
+    "Sorting shapes based on their attributes",
+    "Create simple shapes using their bodies",
+    "Naming shapes based on their attributes",
+    "Create and describe familiar shapes based on their attributes",
+    "Recognise and subitise shapes",
+    "Describe shapes based on positional language"
+   ],
+   "vocabulary": [
+    "Across",
+    "Attributes",
+    "Circle",
+    "Closed",
+    "Corners",
+    "Curved",
+    "Different",
+    "Equal",
+    "Far",
+    "Features",
+    "Flat",
+    "Group",
+    "Left",
+    "Match",
+    "Move",
+    "Near",
+    "Next to",
+    "Pentagon",
+    "Rectangle",
+    "Right",
+    "Same",
+    "Set",
+    "Shape",
+    "Sides",
+    "Sort",
+    "Square",
+    "Straight",
+    "Subitise",
+    "Triangle"
+   ],
+   "source_modified": "2026-08-11",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S08-shapes",
+   "title": "Shapes",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Exploring shapes",
+    "Responding to shapes",
+    "Attending to naming shapes",
+    "Sorting",
+    "Objects in familiar settings"
+   ],
+   "vocabulary": [
+    "Circle",
+    "Edge",
+    "Face",
+    "Flat",
+    "Group",
+    "Object",
+    "Rectangle",
+    "Round",
+    "Shape",
+    "Sort",
+    "Square",
+    "Straight",
+    "Surface",
+    "Triangle"
+   ],
+   "source_modified": "2026-06-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFA-S09-moving-spaces",
+   "title": "Moving spaces",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level A",
+   "shown_at_levels": [
+    "A"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Inside and outside",
+    "Familiar directions",
+    "Changes in location",
+    "Respond to body movement",
+    "Spatial concepts"
+   ],
+   "vocabulary": [
+    "Away",
+    "Down",
+    "Gone",
+    "Here",
+    "In",
+    "Inside",
+    "On",
+    "Out",
+    "Outside",
+    "There",
+    "Towards (to)",
+    "Up",
+    "Where"
+   ],
+   "source_modified": "2026-06-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S10-familiar-locations",
+   "title": "Familiar locations",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Location and daily routines",
+    "Location and direction words",
+    "Answering yes/no",
+    "In and out",
+    "One-step instructions"
+   ],
+   "vocabulary": [
+    "In",
+    "Next to",
+    "On",
+    "Out",
+    "Under",
+    "Where"
+   ],
+   "source_modified": "2026-06-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFB-S11-matching-and-sorting-shapes",
+   "title": "Matching and sorting shapes",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level B",
+   "shown_at_levels": [
+    "B"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Engaging and exploring shape",
+    "Exploring and comparing",
+    "Making shapes",
+    "Shape matching",
+    "Size difference"
+   ],
+   "vocabulary": [
+    "Big",
+    "Circle",
+    "Compare",
+    "Edge",
+    "Little",
+    "Object",
+    "Press",
+    "Round",
+    "Shape",
+    "Sort",
+    "Square",
+    "Straight",
+    "Triangle"
+   ],
+   "source_modified": "2026-07-03",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S10-sorting",
+   "title": "Sorting",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Visual and tactile",
+    "Identifying and matching",
+    "Comparing different sizes",
+    "Making like groups",
+    "Observing, comparing and sorting"
+   ],
+   "vocabulary": [
+    "Big",
+    "Circle",
+    "Circle, square, triangle, rectangle, star",
+    "Colour",
+    "Different",
+    "Edge, side",
+    "Face, surface",
+    "Group",
+    "Longer",
+    "Match",
+    "Rectangle",
+    "Round",
+    "Same",
+    "Shape",
+    "Shorter",
+    "Size",
+    "Small",
+    "Sort",
+    "Square",
+    "Star",
+    "Straight",
+    "Straight, round, curved",
+    "Triangle"
+   ],
+   "source_modified": "2026-06-24",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFC-S11-locations",
+   "title": "Locations",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Locating named objects",
+    "Describing position",
+    "Describing location",
+    "Yes/no from a choice of locations",
+    "Following 2-step instructions"
+   ],
+   "vocabulary": [
+    "Behind",
+    "Follow",
+    "In",
+    "In front of",
+    "Instruction",
+    "Next to",
+    "On",
+    "Under",
+    "Where"
+   ],
+   "source_modified": "2026-06-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S10-describe-shapes-and-objects",
+   "title": "Describe shapes and objects",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Describing and sorting by an attribute",
+    "Grouping and labelling",
+    "Identifying and naming",
+    "Shapes within environments",
+    "Sorting by multiple attributes"
+   ],
+   "vocabulary": [
+    "Circle",
+    "Colour",
+    "Group",
+    "Rectangle",
+    "Shape",
+    "Size",
+    "Sort",
+    "Square",
+    "Triangle"
+   ],
+   "source_modified": "2026-06-23",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S11-position-and-location",
+   "title": "Position and location",
+   "strand": "Space",
+   "strands": [
+    "Space"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Describing object location",
+    "Moving spaces",
+    "School locations",
+    "Spatial language",
+    "Following multi-step instructions"
+   ],
+   "vocabulary": [
+    "Behind",
+    "Between",
+    "Follow",
+    "In",
+    "In front of",
+    "Inside",
+    "Instruction",
+    "Next to",
+    "On",
+    "On top of",
+    "Under",
+    "Underneath",
+    "Where"
+   ],
+   "source_modified": "2026-07-03",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L01-S08-investigating-data",
+   "title": "Investigating data",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics"
+   ],
+   "level_span": [
+    1,
+    1
+   ],
+   "pack_level": 1,
+   "level_label": null,
+   "shown_at_levels": [
+    1
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M1ST01",
+    "VC2M1ST02"
+   ],
+   "lesson_titles": [
+    "Sorting and displaying data",
+    "Posing investigative questions",
+    "Creating and interpreting pictographs",
+    "Representing and interpreting data with tally marks",
+    "Creating and interpreting bar graphs",
+    "Data collection process"
+   ],
+   "vocabulary": [
+    "Altogether",
+    "Axis",
+    "Bar graph",
+    "Block graph",
+    "Category",
+    "Compare",
+    "Data",
+    "Data collection",
+    "Fewer",
+    "Investigative question",
+    "Least",
+    "More",
+    "Most",
+    "Pictograph",
+    "Question",
+    "Represent",
+    "Skip-counting",
+    "Sort",
+    "Tally chart",
+    "Title",
+    "Total"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 4
+  },
+  {
+   "id": "M-L04-S05-statistics-and-probability",
+   "title": "Statistics and probability",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics",
+    "Probability"
+   ],
+   "level_span": [
+    4,
+    4
+   ],
+   "pack_level": 4,
+   "level_label": null,
+   "shown_at_levels": [
+    4
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M4P01",
+    "VC2M4P02",
+    "VC2M4ST01",
+    "VC2M4ST02",
+    "VC2M4ST03"
+   ],
+   "lesson_titles": [
+    "Forming questions for data collection",
+    "Collecting data from chance experiments",
+    "Organise and display data from our world",
+    "Analyse data from chance experiments",
+    "Comparing and interpreting data",
+    "Making predictions and evaluating graphs",
+    "Conducting a fair chance experiment"
+   ],
+   "vocabulary": [
+    "Axis",
+    "Categorical",
+    "Chance",
+    "Column graph",
+    "Compare",
+    "Conclusion",
+    "Count",
+    "Data",
+    "Difference",
+    "Discrete",
+    "Evaluate",
+    "Even chance",
+    "Experiment",
+    "Fair",
+    "Impossible",
+    "Interpret",
+    "Key",
+    "Least common",
+    "Most common",
+    "Numerical",
+    "Outcome",
+    "Pictograph",
+    "Possible",
+    "Prediction",
+    "Question",
+    "Scale",
+    "Sort",
+    "Survey",
+    "Table",
+    "Tally",
+    "Trial",
+    "Variation"
+   ],
+   "source_modified": "2025-10-15",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L06-S09-statistics-and-probability",
+   "title": "Statistics and probability",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics",
+    "Probability"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M6P01",
+    "VC2M6P02",
+    "VC2M6ST01",
+    "VC2M6ST02",
+    "VC2M6ST03"
+   ],
+   "lesson_titles": [
+    "Experimental probability",
+    "Event types and probability",
+    "Using data to tell a story",
+    "More about sample size",
+    "Representing and comparing data",
+    "Interpret and compare data representations",
+    "Designing a survey",
+    "Collecting and analysing data"
+   ],
+   "vocabulary": [
+    "Biased",
+    "Categorical data",
+    "Certain/impossible/likely/unlikely/even chance/equally likely",
+    "Chance experiment",
+    "Chart",
+    "Conclusion",
+    "Data",
+    "Estimate",
+    "Experimental probability",
+    "Frequency",
+    "Graph",
+    "Interpret",
+    "Likelihood",
+    "Misleading graph",
+    "Mode",
+    "Numerical data",
+    "Outcome",
+    "Predication",
+    "Probability",
+    "Range",
+    "Sample size",
+    "Stacked bar graph",
+    "Statistical investigation",
+    "Survey",
+    "Table",
+    "Tally",
+    "Theoretical probability",
+    "Trial",
+    "Unbiased",
+    "Validity"
+   ],
+   "source_modified": "2026-05-19",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L07-S11-exploring-and-investigating-data",
+   "title": "Exploring and investigating data",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics",
+    "Probability"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M7P01",
+    "VC2M7ST01",
+    "VC2M7ST02",
+    "VC2M7ST03"
+   ],
+   "lesson_titles": [
+    "Understand and use mean, median and mode",
+    "Construct dot plots and analyse their shapes",
+    "Constructing and interpreting stem and leaf plots",
+    "Statistical investigations",
+    "Representing data effectively",
+    "Sampling techniques",
+    "Constructing sample spaces",
+    "Probability from a sample space"
+   ],
+   "vocabulary": [
+    "Asymmetrical",
+    "Biased",
+    "Bimodal",
+    "Column graph",
+    "Data",
+    "Data set",
+    "Discrete",
+    "Distribution",
+    "Dot plot",
+    "Event",
+    "Experiment",
+    "Frequency",
+    "Line graph",
+    "Maximum",
+    "Mean",
+    "Mean / Median / Mode / Range",
+    "Measures of centre",
+    "Median",
+    "Minimum",
+    "Mode",
+    "Outcome",
+    "Pie graph",
+    "Population",
+    "Primary data",
+    "Probability",
+    "Random",
+    "Representative",
+    "Sample",
+    "Sample space",
+    "Secondary data",
+    "Skewed",
+    "Statistical investigation",
+    "Stem-and-leaf plot",
+    "Symmetrical"
+   ],
+   "source_modified": "2026-11-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L08-S08-conducting-statistical-investigations",
+   "title": "Conducting statistical investigations",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics",
+    "Probability"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M8ST01",
+    "VC2M8ST02",
+    "VC2M8ST03",
+    "VC2M8ST04"
+   ],
+   "lesson_titles": [
+    "Create and analyse experimental data",
+    "Explain and identify bias in data samples",
+    "Understand and calculate stratified samples",
+    "Investigate the impact of the sample size on data",
+    "Conduct simple experiments and analyse the data",
+    "Identify and apply a range of methods of data collection"
+   ],
+   "vocabulary": [
+    "Bias",
+    "Census",
+    "Cluster sampling",
+    "Convenience sampling",
+    "Experimental",
+    "Fair",
+    "Fairness",
+    "Judgment sampling",
+    "Mean",
+    "Median",
+    "Non-random sampling",
+    "Population",
+    "Primary data",
+    "Primary source of data",
+    "Quota sampling",
+    "Random",
+    "Random sampling",
+    "Range",
+    "Representative sample",
+    "Sample",
+    "Sample size",
+    "Secondary source of data",
+    "Strata",
+    "Stratified sample",
+    "Stratified sampling",
+    "Systematic sampling",
+    "Variation"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L09-S01-data-and-statistics",
+   "title": "Data and statistics",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 7,
+   "codes": [
+    "VC2M9ST01",
+    "VC2M9ST02",
+    "VC2M9ST03",
+    "VC2M9ST04",
+    "VC2M9ST05"
+   ],
+   "lesson_titles": [
+    "Back-to-back stem-and-leaf plots",
+    "Mean, median, and range",
+    "Histograms",
+    "Selecting data displays",
+    "Sampling methods and bias",
+    "Critically evaluating data",
+    "Planning and conducting a statistical investigation"
+   ],
+   "vocabulary": [
+    "Area chart",
+    "Back-to-back stem-and-leaf plots",
+    "Bi-modal",
+    "Bias",
+    "Class interval and midpoint",
+    "Column chart",
+    "Continuous data",
+    "Convenience sampling",
+    "Data display",
+    "Discrete data",
+    "Histogram",
+    "Infographics",
+    "Measure of centre",
+    "Nominal data",
+    "Ordinal data",
+    "Outlier",
+    "Outliers",
+    "Population",
+    "Presentation bias",
+    "Random sampling",
+    "Sample",
+    "Sampling",
+    "Segmented bar chart",
+    "Selection bias",
+    "Skew",
+    "Statistical investigation",
+    "Stratified sampling",
+    "Systematic sampling",
+    "Variability",
+    "Voluntary response sampling"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L09-S03-probability-and-statistics-in-game-design",
+   "title": "Probability and statistics in game design",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics",
+    "Probability"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 4,
+   "codes": [
+    "VC2M9P02",
+    "VC2M9ST02",
+    "VC2M9ST03"
+   ],
+   "lesson_titles": [
+    "Dice duel and stem-and-leaf plots",
+    "Sampling methods and game design bias",
+    "Collecting data: computer-based lesson",
+    "Probability and the five dice game"
+   ],
+   "vocabulary": [
+    "Fair sampling",
+    "Independent event",
+    "Peak (graphs)",
+    "Relative frequency",
+    "Sampling bias",
+    "Sampling methods",
+    "Stem-and-leaf plots",
+    "Tree diagram"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 4
+  },
+  {
+   "id": "M-L10-S09-investigating-statistics",
+   "title": "Investigating statistics",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M10AST01",
+    "VC2M10AST03",
+    "VC2M10ST01",
+    "VC2M10ST02",
+    "VC2M10ST03",
+    "VC2M10ST05"
+   ],
+   "lesson_titles": [
+    "Data and the five-figure summary",
+    "Outliers",
+    "Boxplots",
+    "Dot plots and histograms",
+    "Measures of centre and spread",
+    "Two-way tables",
+    "Scatterplots",
+    "Line of best fit",
+    "Equation for the line of best fit",
+    "Predictive power",
+    "Standard deviation"
+   ],
+   "vocabulary": [
+    "Association",
+    "Bimodal distribution",
+    "Boxplot",
+    "Coefficient of determination",
+    "Continuous data",
+    "Correlation coefficient",
+    "Cumulative frequency",
+    "Discrete data",
+    "Dot plot",
+    "Explanatory variable",
+    "Extrapolation",
+    "Five-figure summary",
+    "Interpolation",
+    "Interquartile range",
+    "Least-squares regression line",
+    "Line by eye",
+    "Line of best fit",
+    "Lower fence",
+    "Median",
+    "Median class",
+    "Midpoint",
+    "Modal class",
+    "Negative skew",
+    "Nominal data",
+    "Ordinal data",
+    "Outlier",
+    "Positive skew",
+    "Positive, negative association",
+    "Prediction",
+    "Predictive power",
+    "Quartiles",
+    "Range",
+    "Response variable",
+    "Scatterplot",
+    "Skew",
+    "Standard deviation",
+    "Strong, moderate, weak, no association",
+    "Symmetrical distribution",
+    "Two-way table",
+    "Univariate data",
+    "Upper fence",
+    "Variance",
+    "Variation",
+    "r-value",
+    "r2-value"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
+   "id": "M-LFC-S12-different-outcomes",
+   "title": "Different outcomes",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level C",
+   "shown_at_levels": [
+    "C"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Compare 2 outcomes",
+    "Direct comparison",
+    "Simple displays",
+    "Determine totals",
+    "Discuss results"
+   ],
+   "vocabulary": [
+    "Answer",
+    "Choice",
+    "Column",
+    "Compare",
+    "Count",
+    "Display",
+    "Group",
+    "Less",
+    "More",
+    "No",
+    "Organise",
+    "Question",
+    "Same",
+    "Total",
+    "Yes"
+   ],
+   "source_modified": "2026-06-24",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-LFD-S12-sort-and-compare-yes-and-no-answers",
+   "title": "Sort and compare yes and no answers",
+   "strand": "Statistics",
+   "strands": [
+    "Statistics"
+   ],
+   "level_span": [
+    0,
+    0
+   ],
+   "pack_level": 0,
+   "level_label": "Foundation Level D",
+   "shown_at_levels": [
+    "D"
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [],
+   "lesson_titles": [
+    "Objects and images",
+    "Sorting responses",
+    "Creating visual displays",
+    "Answering data questions",
+    "Reflecting on the results"
+   ],
+   "vocabulary": [
+    "Column",
+    "Count",
+    "Display",
+    "Group",
+    "Least popular",
+    "Less",
+    "More",
+    "Most popular",
+    "No",
+    "Same",
+    "Yes"
+   ],
+   "source_modified": "2026-07-03",
+   "extracted_at": "2026-12-03",
+   "quiz": 0
+  },
+  {
+   "id": "M-L03-S07-data-and-statistics",
+   "title": "Data and statistics",
+   "strand": "Probability",
+   "strands": [
+    "Probability",
+    "Statistics"
+   ],
+   "level_span": [
+    3,
+    3
+   ],
+   "pack_level": 3,
+   "level_label": null,
+   "shown_at_levels": [
+    3
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M3P01",
+    "VC2M3P02",
+    "VC2M3ST01",
+    "VC2M3ST02",
+    "VC2M3ST03"
+   ],
+   "lesson_titles": [
+    "The language of chance",
+    "Analysing probability",
+    "Exploring and trialling possible outcomes",
+    "Experiments using spinners",
+    "Questions to collect data",
+    "Collecting and representing data in a graph",
+    "Interpreting graphical displays",
+    "Statistical investigation"
+   ],
+   "vocabulary": [
+    "Axis",
+    "Category",
+    "Certain",
+    "Chance experiment",
+    "Column graph",
+    "Compare",
+    "Equal Chance",
+    "Event",
+    "Events",
+    "Expected outcome",
+    "Experimental outcomes",
+    "Frequency table",
+    "Horizontal",
+    "Impossible",
+    "Interpret",
+    "Likelihood",
+    "Likely",
+    "Outcome",
+    "Outcomes",
+    "Pictograph",
+    "Questions",
+    "Scale",
+    "Statistical investigation",
+    "Tally",
+    "Trials",
+    "Unlikely",
+    "Vertical"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 12
+  },
+  {
+   "id": "M-L05-S06-probability-analysis",
+   "title": "Probability analysis",
+   "strand": "Probability",
+   "strands": [
+    "Probability"
+   ],
+   "level_span": [
+    5,
+    5
+   ],
+   "pack_level": 5,
+   "level_label": null,
+   "shown_at_levels": [
+    5
+   ],
+   "cross_level": false,
+   "lessons": 5,
+   "codes": [
+    "VC2M5P01",
+    "VC2M5P02"
+   ],
+   "lesson_titles": [
+    "Identifying all outcomes of chance experiments",
+    "Generate and evaluate statements that are equally likely",
+    "Conducting chance events with equally likely events",
+    "Conducting chance events with not equally likely events",
+    "Conducting chance events with equally and not equally likely events"
+   ],
+   "vocabulary": [
+    "Bias",
+    "Chance",
+    "Chance experiment",
+    "Coin",
+    "Dice",
+    "Equally likely",
+    "Event",
+    "Experiment",
+    "Fair",
+    "Not equally likely",
+    "Outcome",
+    "Result",
+    "Spinner",
+    "Tally",
+    "Trial",
+    "Unfair"
+   ],
+   "source_modified": "2026-02-26",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L06-S08-chance-and-game-design",
+   "title": "Chance and game design",
+   "strand": "Probability",
+   "strands": [
+    "Probability",
+    "Number"
+   ],
+   "level_span": [
+    6,
+    6
+   ],
+   "pack_level": 6,
+   "level_label": null,
+   "shown_at_levels": [
+    6
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M6N09",
+    "VC2M6P01",
+    "VC2M6P02"
+   ],
+   "lesson_titles": [
+    "Probability and sample size",
+    "Analysing theoretical and experimental probability",
+    "The sum equals one",
+    "Two-way tables",
+    "Tree diagrams",
+    "Modifying outcomes of chance games"
+   ],
+   "vocabulary": [
+    "2-way table",
+    "Cartesian product",
+    "Event",
+    "Experimental probability",
+    "Favourable outcome",
+    "Frequency/table",
+    "Likelihood",
+    "Outcome",
+    "Product",
+    "Sample size",
+    "Systematic",
+    "Theoretical probability",
+    "Tree diagram",
+    "Trial"
+   ],
+   "source_modified": "2026-02-13",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L07-S12-probability-and-simulations",
+   "title": "Probability and simulations",
+   "strand": "Probability",
+   "strands": [
+    "Probability",
+    "Statistics"
+   ],
+   "level_span": [
+    7,
+    7
+   ],
+   "pack_level": 7,
+   "level_label": null,
+   "shown_at_levels": [
+    7
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M7P01",
+    "VC2M7P02",
+    "VC2M7ST02"
+   ],
+   "lesson_titles": [
+    "Comparing experimental and theoretical probabilities (part 1)",
+    "Comparing experimental and theoretical probabilities (part 2)",
+    "Single event experiments",
+    "Analysing outcomes",
+    "Simulation using random numbers",
+    "Designing a simulation for chance experiments",
+    "Using variability and probability to investigate data",
+    "Reviewing and consolidating probability concepts"
+   ],
+   "vocabulary": [
+    "Column graph",
+    "Distribution",
+    "Dot plot",
+    "Event",
+    "Experiment",
+    "Experiment (chance context)",
+    "Experimental probability",
+    "Frequency",
+    "Independent",
+    "Outcome",
+    "Probability",
+    "Proportion",
+    "Random number",
+    "Relative frequency",
+    "Sample",
+    "Sample space",
+    "Simulation",
+    "Theoretical probability",
+    "Trial"
+   ],
+   "source_modified": "2026-06-02",
+   "extracted_at": "2026-12-03",
+   "quiz": 7
+  },
+  {
+   "id": "M-L08-S09-analysing-statistics-and-probability-in-context",
+   "title": "Analysing statistics and probability in context",
+   "strand": "Probability",
+   "strands": [
+    "Probability",
+    "Statistics"
+   ],
+   "level_span": [
+    8,
+    8
+   ],
+   "pack_level": 8,
+   "level_label": null,
+   "shown_at_levels": [
+    8
+   ],
+   "cross_level": false,
+   "lessons": 8,
+   "codes": [
+    "VC2M8P01",
+    "VC2M8P02",
+    "VC2M8P03"
+   ],
+   "lesson_titles": [
+    "Probability of single events",
+    "Find probabilities from a sample space",
+    "Find probabilities from two-way tables",
+    "Complementary events",
+    "Find probabilities from a Venn diagram",
+    "Tree diagrams of independent events",
+    "Tree diagrams of dependent events",
+    "Expected outcomes and experiments"
+   ],
+   "vocabulary": [
+    "Complementary events",
+    "Dependent",
+    "Dependent events",
+    "Event",
+    "Expected outcome",
+    "Experiment",
+    "Experimental",
+    "Independent events",
+    "Likelihood",
+    "Mutually exclusive",
+    "Mutually exclusive events",
+    "Outcome",
+    "Outcomes",
+    "Population",
+    "Probability",
+    "Product rule",
+    "Randomness",
+    "Sample",
+    "Sample space",
+    "Simulations",
+    "Theoretical",
+    "Tree diagrams",
+    "Two-way table",
+    "Two-way tables",
+    "Venn"
+   ],
+   "source_modified": "2026-02-25",
+   "extracted_at": "2026-12-03",
+   "quiz": 8
+  },
+  {
+   "id": "M-L09-S02-probability",
+   "title": "Probability",
+   "strand": "Probability",
+   "strands": [
+    "Probability"
+   ],
+   "level_span": [
+    9,
+    9
+   ],
+   "pack_level": 9,
+   "level_label": null,
+   "shown_at_levels": [
+    9
+   ],
+   "cross_level": false,
+   "lessons": 6,
+   "codes": [
+    "VC2M9P01",
+    "VC2M9P02",
+    "VC2M9P03"
+   ],
+   "lesson_titles": [
+    "Sample spaces and events",
+    "Probability from two-way tables",
+    "Tree diagrams and independent events",
+    "Compound events: calculating chances in-a-row",
+    "Estimating probabilities through simulations",
+    "Probability review and reflection"
+   ],
+   "vocabulary": [
+    "Compound event",
+    "Dependent event",
+    "Events",
+    "Independent event",
+    "Intersection",
+    "Mutually exclusive",
+    "Replacement",
+    "Sample spaces",
+    "Simulation",
+    "Subset",
+    "Table",
+    "Tree diagram",
+    "Two-way table",
+    "Union",
+    "Venn diagram"
+   ],
+   "source_modified": "2025-10-08",
+   "extracted_at": "2026-12-03",
+   "quiz": 6
+  },
+  {
+   "id": "M-L10-S08-probability-and-decision-making",
+   "title": "Probability and decision making",
+   "strand": "Probability",
+   "strands": [
+    "Probability"
+   ],
+   "level_span": [
+    10,
+    10
+   ],
+   "pack_level": 10,
+   "level_label": null,
+   "shown_at_levels": [
+    10
+   ],
+   "cross_level": false,
+   "lessons": 11,
+   "codes": [
+    "VC2M10AP01",
+    "VC2M10P01",
+    "VC2M10P02"
+   ],
+   "lesson_titles": [
+    "Probability basics",
+    "Venn diagrams",
+    "Two-way tables",
+    "Conditional probability",
+    "Applications of conditional probability",
+    "Two and three-step chance experiments",
+    "Independent events",
+    "Scenarios involving probability calculations",
+    "Counting principles",
+    "Arrangements and factorials",
+    "Selections"
+   ],
+   "vocabulary": [
+    "Arrangement",
+    "Branches",
+    "Combinations",
+    "Complement",
+    "Compound event",
+    "Conditional probability",
+    "Endpoints",
+    "Factorial",
+    "Frequency table",
+    "Given that",
+    "Independent event",
+    "Intersection",
+    "Permutation",
+    "Probability",
+    "Remainder",
+    "Selections",
+    "Tree diagram",
+    "Two-way table",
+    "Union"
+   ],
+   "source_modified": "2025-10-27",
+   "extracted_at": "2026-12-03",
+   "quiz": 11
+  },
+  {
    "id": "M-ASMD-addition",
    "title": "Addition",
    "strand": "Number",
@@ -500,6 +8080,7 @@
     6
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2,
     3,
@@ -568,6 +8149,7 @@
     6
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2,
     3,
@@ -632,6 +8214,7 @@
     6
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2,
     3,
@@ -691,6 +8274,7 @@
     6
    ],
    "pack_level": 2,
+   "level_label": null,
    "shown_at_levels": [
     2,
     3,

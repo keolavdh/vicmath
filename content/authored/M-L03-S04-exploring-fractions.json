@@ -1,0 +1,13 @@
+{
+  "retrieval": {
+    "R05": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "D"
+      ],
+      "note": "The department's teacher note says A and D on purpose, to start a discussion."
+    }
+  }
+}

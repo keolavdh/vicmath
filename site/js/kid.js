@@ -3,6 +3,7 @@ import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
+import { canSpeak, speak, stopSpeaking } from './speak.js';
 
 let H = {}; // helpers from app.js: esc, catalogue, sequence, setTitle, typeset, openGate
 export function initKid(helpers) { H = helpers; }
@@ -10,10 +11,26 @@ export function initKid(helpers) { H = helpers; }
 const $ = (s, r = document) => r.querySelector(s);
 const enc = encodeURIComponent;
 let cleanup = null;
-function reset() { if (cleanup) cleanup(); cleanup = null; closePad(); }
+function reset() { if (cleanup) cleanup(); cleanup = null; closePad(); stopSpeaking(); }
+
+// Read-aloud button (top right of every child screen). Reads body.dataset.say if a screen sets it,
+// otherwise the title and the words on the screen.
+const sayBtn = () => (canSpeak() ? '<button class="ksay" id="ksay" type="button" aria-label="Read this to me"><span aria-hidden="true">🔊</span></button>' : '');
+document.addEventListener('click', (e) => {
+  if (!e.target.closest?.('#ksay')) return;
+  const body = $('#kbody'); if (!body) return;
+  const title = $('.ktitle')?.innerText || '';
+  const words = body.dataset.say || [...body.querySelectorAll('h2,h3,p,li,label,.kprompt,.kt,.kmc button')].map((n) => n.innerText).join('. ');
+  speak(`${title}. ${words}`);
+});
+document.addEventListener('vm-voices', () => {
+  const bar = $('.kbar');
+  if (bar && !$('#ksay', bar) && canSpeak()) bar.insertAdjacentHTML('beforeend', sayBtn());
+});
 
 // Scale an element down (never up) until it fits its box.
 function fit(box, inner) {
+  if (!box.isConnected) return;
   inner.style.transform = '';
   const s = Math.min(1, box.clientWidth / inner.scrollWidth, box.clientHeight / inner.scrollHeight);
   inner.style.transform = s < 1 ? `scale(${s})` : '';
@@ -28,7 +45,7 @@ function watchFit(box, inner) {
 function shell({ back, backLabel = 'Back', title, progress, strand }) {
   return `<div class="kscreen" ${strand ? `data-strand="${H.esc(strand)}"` : ''}>
     <div class="kbar">${back ? `<a class="kback" href="${back}" aria-label="${H.esc(backLabel)}"><span aria-hidden="true">‹</span></a>` : ''}
-      <h1 class="ktitle" tabindex="-1">${H.esc(title)}</h1>${progress || ''}</div>
+      <h1 class="ktitle" tabindex="-1">${H.esc(title)}</h1>${progress || ''}${sayBtn()}</div>
     <div class="kbody" id="kbody"></div>
     <div class="knav" id="knav"></div></div>`;
 }
@@ -37,6 +54,7 @@ function shell({ back, backLabel = 'Back', title, progress, strand }) {
 function tileScreen(body, nav, tiles) {
   let page = 0;
   function draw() {
+    if (!body.isConnected) return;
     const w = body.clientWidth, h = body.clientHeight, gap = 14;
     const minW = w < 520 ? 150 : 210, minH = h < 500 ? 96 : 120;
     const cols = Math.max(1, Math.min(tiles.length, Math.floor((w + gap) / (minW + gap))));
@@ -51,8 +69,8 @@ function tileScreen(body, nav, tiles) {
       : '';
     nav.style.display = pages > 1 ? '' : 'none';
     if (pages > 1) {
-      $('#pg-prev').onclick = () => { page--; draw(); };
-      $('#pg-next').onclick = () => { page++; draw(); };
+      $('#pg-prev', nav).onclick = () => { page--; draw(); };
+      $('#pg-next', nav).onclick = () => { page++; draw(); };
     }
   }
   draw();
@@ -71,7 +89,7 @@ export async function kidHome(level) {
   H.setTitle('');
   const shown = cat.sequences.filter((s) => s.shown_at_levels.map(String).includes(String(level)));
   const own = shown.filter((s) => !s.cross_level), cross = shown.filter((s) => s.cross_level);
-  $('#app').innerHTML = shell({ title: `Level ${level}: pick a topic` });
+  $('#app').innerHTML = shell({ title: `${['A', 'B', 'C', 'D'].includes(String(level)) ? 'Level ' + level : String(level) === 'F' ? 'Foundation' : 'Level ' + level}: pick a topic` });
   const body = $('#kbody'), nav = $('#knav');
   if (!shown.length) {
     body.innerHTML = '<div class="kmsg"><p>This level is coming soon.</p><a class="kbtn primary" href="#/level/2">Go to Level 2</a></div>';
@@ -116,6 +134,7 @@ function player({ seq, title, back, screens, render, onEnd }) {
     bar.style.width = `${((i + 1) / screens.length) * 100}%`;
     prog.setAttribute('aria-valuemax', screens.length); prog.setAttribute('aria-valuenow', i + 1);
     const prev = cleanup; cleanup = null; if (prev) prev();
+    stopSpeaking(); delete body.dataset.say;
     render(screens[i], body, nav, { next: () => go(i + 1), prev: () => go(i - 1), first: i === 0, last: i === screens.length - 1 });
     if (i === screens.length - 1 && onEnd) onEnd();
     H.typeset(body);
@@ -191,31 +210,37 @@ function drawQuestion(s, body, nav, ctl, res, seq, les) {
   const st = (res[p.id] = res[p.id] || { tries: 0, val: '' });
   const vis = p.visual ? renderVisual(p.visual) : null;
   const mc = p.type === 'multiple_choice';
+  const mcDone = mc && !!st.res;
+  const mcAns = mc ? p.options.filter((o) => isRight(o.id, p.answer)).map((o) => `${o.id}${o.text ? ' (' + o.text + ')' : ''}`).join(' and ') : '';
   const fb = st.res === 'right' ? '<p class="kfb ok" role="status">Correct! Well done. ⭐</p>'
+    : mc && st.res === 'wrong' ? `<p class="kfb no" role="status">Not this time. The answer was ${H.esc(mcAns)}.</p>`
+    : mc && st.val ? '<p class="kfb" role="status">Press Check when you are sure.</p>'
     : st.res === 'wrong' ? `<p class="kfb no" role="status">${st.tries >= 2 ? 'Tricky one! Try the working-out pad, or ask a grown-up.' : 'Not quite. ' + H.esc(les.hint || 'Have another go.')}</p>` : '<p class="kfb" role="status"></p>';
   body.innerHTML = `<div class="kq">
     ${s.gen ? '<p class="kfrom">Practice made by VicMath</p>' : ''}
     ${vis ? `<div class="kfitbox"><div class="kfit">${vis.html}</div></div><span class="sr-only">${H.esc(vis.text)}</span>` : ''}
     <p class="kprompt ${p.type === 'equation' ? 'eq' : ''}">${H.esc(p.prompt)}</p>
-    ${mc ? `<div class="kmc" role="group" aria-label="Answers">${p.options.map((o) => `<button data-opt="${o.id}" aria-pressed="${st.val === o.id}" class="${st.res && st.val === o.id ? (st.res === 'right' ? 'ok' : 'no') : ''}"><b>${o.id}</b> ${H.esc(o.text)}</button>`).join('')}</div>`
+    ${mc ? `<div class="kmc" role="group" aria-label="Answers">${p.options.map((o) => `<button data-opt="${o.id}" aria-pressed="${st.val === o.id}" class="${mcDone ? (isRight(o.id, p.answer) ? (st.val === o.id ? 'ok' : 'ok answer') : st.val === o.id ? 'no' : '') : ''}" ${mcDone ? 'aria-disabled="true"' : ''}><b>${o.id}</b> ${H.esc(o.text)}</button>`).join('')}</div>`
       : `<div class="kans"><label class="sr-only" for="kans">Your answer</label><input id="kans" data-autofocus inputmode="${p.answer.kind === 'remainder' || p.answer.kind === 'fraction' ? 'text' : 'decimal'}" autocomplete="off" value="${H.esc(st.val)}" ${st.res === 'right' ? 'readonly' : ''}>
         <button class="kbtn primary" id="kcheck" ${st.res === 'right' ? 'disabled' : ''}>Check</button></div>`}
     ${fb}</div>`;
   const vb = body.querySelector('.kfitbox'); if (vb) watchFit(vb, vb.firstElementChild);
   const check = () => {
-    if (!st.val) return;
+    if (!st.val || mcDone) return;
     st.res = isRight(st.val, p.answer) ? 'right' : 'wrong';
     if (st.res === 'wrong') st.tries++;
     store.set(`ans:${seq.id}/${p.id}`, st.res);
     drawQuestion(s, body, nav, ctl, res, seq, les);
-    if (st.res === 'right') nav.querySelector('[data-nav=next]')?.focus();
+    if (st.res === 'right' || mc) nav.querySelector('[data-nav=next]')?.focus();
   };
   const inp = $('#kans', body);
   if (inp) { inp.oninput = () => { st.val = inp.value; }; inp.onkeydown = (e) => { if (e.key === 'Enter') check(); }; $('#kcheck', body).onclick = check; }
-  body.querySelectorAll('[data-opt]').forEach((b) => (b.onclick = () => { st.val = b.dataset.opt; check(); }));
-  const pad = mc ? '' : '<button class="kbtn" data-pad>✏️ Working out</button>';
-  nav.innerHTML = navHtml(ctl, { nextLabel: st.res === 'right' ? 'Next' : 'Skip', nextPrimary: st.res === 'right', extra: pad });
+  if (!mcDone) body.querySelectorAll('[data-opt]').forEach((b) => (b.onclick = () => { st.val = b.dataset.opt; drawQuestion(s, body, nav, ctl, res, seq, les); }));
+  const pad = mc ? (mcDone ? '' : `<button class="kbtn primary" id="kmccheck" ${st.val ? '' : 'disabled'}>Check</button>`) : '<button class="kbtn" data-pad>✏️ Working out</button>';
+  const fin = st.res === 'right' || mcDone;
+  nav.innerHTML = navHtml(ctl, { nextLabel: fin ? 'Next' : 'Skip', nextPrimary: fin, extra: pad });
   wireNav(nav, ctl);
+  $('#kmccheck', nav)?.addEventListener('click', check);
   nav.querySelector('[data-pad]')?.addEventListener('click', () => openPad({ question: H.esc(p.prompt), background: p.prompt.length > 40 ? 'blank' : 'grid' }));
 }
 
@@ -237,25 +262,49 @@ export async function kidQuiz(id) {
         return;
       }
       const q = s.q, st = (res[q.id] = res[q.id] || { sel: [], tries: 0 });
+      if (q.type === 'reveal') {
+        const drawR = () => {
+          stopSpeaking();
+          body.dataset.say = st.shown ? `The answer. ${q.image_alt}` : q.image_alt;
+          body.innerHTML = `<div class="kquiz">
+            <img src="${H.esc(st.shown ? q.answer_image : q.image)}" alt="${H.esc(st.shown ? 'The answer to: ' + q.image_alt : q.image_alt)}">
+            ${st.shown ? `<div class="kmc" role="group" aria-label="How did you go?"><button data-self="right" aria-pressed="${st.res === 'right'}" class="${st.res === 'right' ? 'ok' : ''}">I got it ✓</button><button data-self="wrong" aria-pressed="${st.res === 'wrong'}">Not yet</button></div>` : '<p class="kfb">Work it out, then check the answer.</p>'}</div>`;
+          body.querySelectorAll('[data-self]').forEach((b) => (b.onclick = () => { st.res = b.dataset.self; store.set(`quiz:${seq.id}:${q.id}`, st.res); drawR(); }));
+          nav.innerHTML = navHtml(ctl, { nextLabel: st.shown ? 'Next' : 'Skip', nextPrimary: !!st.shown,
+            extra: st.shown ? '<button class="kbtn" id="qflip">See the question</button>' : '<button class="kbtn primary" id="qflip">Show the answer</button>' });
+          wireNav(nav, ctl);
+          $('#qflip', nav).onclick = () => { st.shown = !st.shown; drawR(); };
+        };
+        drawR();
+        return;
+      }
       const multi = q.answer.multi, correct = new Set([].concat(q.answer.canonical));
+      const letters = [...correct].sort().join(' and ');
       const draw = () => {
+        const done = !!st.res;
+        body.dataset.say = q.image_alt;
         body.innerHTML = `<div class="kquiz">
           ${multi ? '<p class="kpill">Pick all the right answers</p>' : ''}
           <img src="${H.esc(q.image)}" alt="${H.esc(q.image_alt)}">
           <div class="kmc" role="group" aria-label="Answers">${q.options.map((o) => {
             const on = st.sel.includes(o.id);
-            const mark = st.res ? (correct.has(o.id) && on ? 'ok' : on ? 'no' : '') : '';
-            return `<button data-o="${o.id}" aria-pressed="${on}" class="${mark}"><b>${o.id}</b>${o.text && o.text.length < 30 ? ` ${H.esc(o.text)}` : ''}</button>`;
+            const mark = done ? (correct.has(o.id) ? (on ? 'ok' : 'ok answer') : on ? 'no' : '') : '';
+            return `<button data-o="${o.id}" aria-pressed="${on}" class="${mark}" ${done ? 'aria-disabled="true"' : ''}><b>${o.id}</b>${o.text && o.text.length < 30 ? ` ${H.esc(o.text)}` : ''}</button>`;
           }).join('')}</div>
-          <p class="kfb ${st.res === 'right' ? 'ok' : st.res === 'wrong' ? 'no' : ''}" role="status">${st.res === 'right' ? 'Correct! Well done. ⭐' : st.res === 'wrong' ? (st.tries >= 2 ? 'Tricky one! Ask a grown-up to look with you.' : 'Not quite. Have another look.') : ''}</p></div>`;
-        const check = () => { st.res = st.sel.slice().sort().join() === [...correct].sort().join() ? 'right' : 'wrong'; if (st.res === 'wrong') st.tries++; store.set(`quiz:${seq.id}:${q.id}`, st.res); draw(); };
-        body.querySelectorAll('[data-o]').forEach((b) => (b.onclick = () => {
+          <p class="kfb ${st.res === 'right' ? 'ok' : st.res === 'wrong' ? 'no' : ''}" role="status">${st.res === 'right' ? 'Correct! Well done. ⭐' : st.res === 'wrong' ? `Not this time. The answer was ${letters}.` : (st.sel.length ? 'Press Check when you are sure.' : '')}</p></div>`;
+        const check = () => {
+          if (done || !st.sel.length) return;
+          st.res = st.sel.slice().sort().join() === [...correct].sort().join() ? 'right' : 'wrong';
+          store.set(`quiz:${seq.id}:${q.id}`, st.res); draw();
+          if (st.res) nav.querySelector('[data-nav=next]')?.focus();
+        };
+        if (!done) body.querySelectorAll('[data-o]').forEach((b) => (b.onclick = () => {
           const o = b.dataset.o;
-          if (multi) { st.sel = st.sel.includes(o) ? st.sel.filter((x) => x !== o) : [...st.sel, o]; st.res = null; draw(); }
-          else { st.sel = [o]; check(); }
+          st.sel = multi ? (st.sel.includes(o) ? st.sel.filter((x) => x !== o) : [...st.sel, o]) : [o];
+          draw();
         }));
-        nav.innerHTML = navHtml(ctl, { nextLabel: st.res === 'right' ? 'Next' : 'Skip', nextPrimary: st.res === 'right',
-          extra: multi ? `<button class="kbtn primary" id="qcheck" ${st.sel.length ? '' : 'disabled'}>Check</button>` : '' });
+        nav.innerHTML = navHtml(ctl, { nextLabel: done ? 'Next' : 'Skip', nextPrimary: done,
+          extra: done ? '' : `<button class="kbtn primary" id="qcheck" ${st.sel.length ? '' : 'disabled'}>Check</button>` });
         wireNav(nav, ctl);
         $('#qcheck', nav)?.addEventListener('click', check);
       };

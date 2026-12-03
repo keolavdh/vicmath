@@ -1,0 +1,13 @@
+{
+  "retrieval": {
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "C"
+      ],
+      "note": "0.07 and 0.3 both sit between 0.034 and 0.603."
+    }
+  }
+}

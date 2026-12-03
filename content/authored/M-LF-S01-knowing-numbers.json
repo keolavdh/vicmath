@@ -1,0 +1,54 @@
+{
+  "retrieval": {
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "note": "open question; 5, '3 and 2' and '2 and 3' are all fair answers"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R18": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R22": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R24": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R25": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "The slide doesn't say how many groups, so 3, 4 or 6 could all be right."
+    },
+    "R15": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R16": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R17": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    }
+  }
+}

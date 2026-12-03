@@ -1,0 +1,52 @@
+{
+  "retrieval": {
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "C"
+      ]
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R16": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R17": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "note": "1, 3 and 10 are triangular numbers."
+    }
+  }
+}

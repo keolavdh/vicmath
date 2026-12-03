@@ -1,0 +1,11 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "More than one picture could show 0.8, and the egg box is hard to count on the slide."
+    }
+  }
+}

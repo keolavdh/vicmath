@@ -23,7 +23,8 @@ def tidy(s):
 
 def plain(s):
     """Drop $…$ markers around simple maths in short display strings: '$×$2' -> '×2'."""
-    s = re.sub(r"\$\s*([^$\\]{0,40}?)\s*\$", r"\1", s or "")
+    # a span with ordinary words in it is money ("$1 coins and $10 notes"), not maths
+    s = re.sub(r"\$\s*([^$\\]{0,40}?)\s*\$", lambda m: m.group(0) if re.search(r"[A-Za-z]{3,}", m.group(1)) else m.group(1), s or "")
     return re.sub(r"\s+", " ", s).replace("× ", "×").strip()
 
 
@@ -259,7 +260,7 @@ def parse_lesson(md, docx_name, pack, issues):
     title = plain(re.split(r"\s+[–\-]\s+Levels?\s", raw_title)[0].strip())
     head = secs.get(list(secs.keys())[1], "") if len(secs) > 1 else ""
     top = md[:3000]
-    lo = re.search(r"Lesson\s+(\d+)\s+of\s+(\d+)", top)
+    lo = re.search(r"Lesson\s+(\d+)\s+of\s+(\d+)", top.replace("\xa0", " "))
     lvl_line = re.search(r"^Levels?:\s*(.*)$", top, re.M)
     levels = parse_levels(raw_title) or parse_levels("Level " + (lvl_line.group(1) if lvl_line else "")) or None
     codes = sorted(set(CODE_RE.findall(find_sec(secs, "content description"))))
@@ -400,6 +401,13 @@ def retrieval_items(path, issues):
                 texts.append(tidy(sh.text_frame.text))
             elif alt:
                 alts.append(tidy(alt))
+        note_ans = None
+        if s.has_notes_slide and s.notes_slide.notes_text_frame is not None:
+            nm = re.match(r"^\s*(?:Answers?\s*:?\s*)?([A-D](?:\s*(?:,|and|&|/)\s*[A-D])*)(?![A-Za-z])", s.notes_slide.notes_text_frame.text)
+            if nm:
+                note_ans = sorted(set(re.findall(r"[A-D]", nm.group(1))))
+        if note_ans and not table_opts:
+            table_opts = [{"id": k, "text": ""} for k in "ABCD"]
         if table_opts:
             prompt = title or (texts.pop(0) if texts else "")
             items.append({
@@ -416,6 +424,9 @@ def retrieval_items(path, issues):
                 "needs_answer": True,
                 "checked": False,
             })
+            if note_ans:
+                items[-1].update(answer={"canonical": note_ans[0] if len(note_ans) == 1 else note_ans, "kind": "choice"},
+                                 answer_source="department", needs_answer=False, checked=True)
     return items
 
 
@@ -478,7 +489,7 @@ def classify(rel):
         return "retrieval"
     if name.startswith("KeyResource"):
         return "pack_extra"
-    if re.match(r"Lesson\s?\d+.*\.docx$", name):
+    if re.match(r"(?i)Lesson\s?_?\d+.*\.docx$", name):
         return "lesson_plan"
     if low.startswith("summative") and low.endswith(".docx"):
         return "summative"
@@ -526,6 +537,11 @@ def main():
             md = (mdd / (f.replace("/", "__") + ".md")).read_text()
             les = parse_lesson(md, f, pack.name, issues)
             les["_folder"] = f.split("/")[0]
+            if les["n"] is None:
+                fm = re.match(r"LP(\d+)", les["_folder"]) or re.search(r"(?i)lesson\s?_?(\d+)", pathlib.Path(f).name)
+                if fm:
+                    les["n"] = int(fm.group(1))
+                    issues.append(f"LP{les['n']:02d}: lesson number missing from the plan; taken from the folder name")
             les["_docx"] = f
             lessons.append(les)
         elif roles[f] == "summative":
@@ -539,7 +555,13 @@ def main():
     seq_title = (ov or {}).get("title") or first["_sequence_title"]
     seq_title = re.sub(r"\s*\(.*$", "", seq_title).strip()
     asmd = any("_M_ASMD" in l["_docx"] for l in lessons)
-    pack_level = int(re.match(r"L(\d+)", pack.name).group(1))
+    # Foundation packs: 'LF_Seq05…' (Foundation) and 'LFoundation-Level-B_Seq01…' (Foundation Levels A–D)
+    fm = re.match(r"LFoundation-Level-([A-D])", pack.name)
+    sublevel = fm.group(1) if fm else ("F" if re.match(r"LF_", pack.name) else None)
+    pack_level = 0 if sublevel else int(re.match(r"L(\d+)", pack.name).group(1))
+    if sublevel:
+        for les in lessons:
+            les["levels"] = [0, 0]
     seq_no = int(re.search(r"Seq(\d+)", pack.name).group(1))
     name_code = re.search(r"_M_L(\d+)_S(\d+)", " ".join(files))
     ov_name = ov_files[0] if ov_files else ""
@@ -552,7 +574,9 @@ def main():
         s_num = int(name_code.group(2)) if name_code else seq_no
         if name_code and s_num != seq_no:
             issues.append(f"Zip says Seq{seq_no:02d} but file codes say S{s_num}")
-        seq_id = f"M-L{pack_level:02d}-S{s_num:02d}-{slugify(seq_title)}"
+        if sublevel:
+            s_num = seq_no
+        seq_id = f"M-L{('F' + sublevel) if sublevel and sublevel != 'F' else ('F' if sublevel else f'{pack_level:02d}')}-S{s_num:02d}-{slugify(seq_title)}"
         topic_code = None
 
     # practice, worked-example placeholders, resources
@@ -596,7 +620,7 @@ def main():
     for f in files:
         if f.endswith((".docx", ".pptx")):
             z = zipfile.ZipFile(raw / f)
-            x = z.read("docProps/core.xml").decode()
+            x = z.read("docProps/core.xml").decode() if "docProps/core.xml" in z.namelist() else ""
             m = re.search(r"<dcterms:modified[^>]*>([^<]+)", x)
             if m:
                 mods.append(m.group(1)[:10])
@@ -634,6 +658,14 @@ def main():
         strand_names = [p_] + [x for x in strand_names if x != p_]
     span = [min(l["levels"][0] for l in lessons if l["levels"]), max(l["levels"][1] for l in lessons if l["levels"])]
 
+    from collections import Counter
+    dup = {n for n, k in Counter(l["n"] for l in lessons).items() if k > 1}
+    for l in lessons:
+        fm = re.match(r"LP(\d+)", l["_folder"])
+        if l["n"] in dup and fm and int(fm.group(1)) != l["n"]:
+            issues.append(f"LP{int(fm.group(1)):02d}: the plan says 'Lesson {l['n']}', which another plan also uses; took {int(fm.group(1))} from the folder name")
+            l["n"] = int(fm.group(1))
+    lessons.sort(key=lambda l: l["n"] or 0)
     # ---------------- checks (§4)
     n_lessons = len(lessons)
     ofs = {l["of"] for l in lessons}
@@ -703,6 +735,7 @@ def main():
         "strands": strand_names,
         "title": seq_title,
         "pack_level": pack_level,
+        "level_tab": sublevel or str(pack_level),
         "level_span": span,
         "cross_level": asmd,
         "curriculum": curriculum,

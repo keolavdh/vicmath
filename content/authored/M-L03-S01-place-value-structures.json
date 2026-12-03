@@ -1,0 +1,13 @@
+{
+  "retrieval": {
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "C",
+        "D"
+      ],
+      "note": "Both 9102 and 9200 are greater than 9101."
+    }
+  }
+}

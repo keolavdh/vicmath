@@ -1,0 +1,16 @@
+{
+  "retrieval": {
+    "R27": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R30": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "Sorting activity, not multiple choice."
+    }
+  }
+}

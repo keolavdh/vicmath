@@ -1,0 +1,27 @@
+{
+  "retrieval": {
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "C"
+      ]
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "D"
+      ]
+    },
+    "R19": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "Open question (find the numbers), not multiple choice."
+    }
+  }
+}

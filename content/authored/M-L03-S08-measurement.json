@@ -1,0 +1,29 @@
+{
+  "retrieval": {
+    "R04": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "Sorting activity, not multiple choice."
+    },
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "C",
+        "D"
+      ],
+      "note": "600 grams and 1 kilogram are both heavier than 500 g."
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "A",
+        "B"
+      ],
+      "note": "8 cm 5 mm and 85 mm are the same length."
+    }
+  }
+}

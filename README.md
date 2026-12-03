@@ -4,7 +4,11 @@
 
 A lesson app for children, built from the Victorian Department of Education mathematics sequence packs. It is a static site (no server, no accounts, no tracking) published with GitHub Pages.
 
-First release: **Level 2** (8 Level 2 sequences, plus the Levels 2–6 Addition, Subtraction, Multiplication and Division sequences).
+Foundation (Levels A, B, C, D and Foundation) to Level 10: 149 sequences and 1093 lessons. Level 2 has the most hand-checking (child wording, worked examples, extra practice). Foundation and Levels 1 and 3 have child wording, and Levels 1 and 3 have some extra practice. Levels 4–10 use the department's own student wording. The Level 10A sequences sit under Level 10, marked (10A). The Levels 2–6 Addition, Subtraction, Multiplication and Division sequences appear at each of those levels.
+
+## Read aloud
+
+Child mode has a 🔊 button that reads the screen in Australian English (`utterance.lang = 'en-AU'`, preferring an en-AU voice). It only uses voices that run on the device (`voice.localService`), so no text is sent to an online speech service; if the device has no on-device English voice, the button is hidden.
 
 ## Putting it on GitHub
 
@@ -44,7 +48,9 @@ The department's zips are never committed (see `.gitignore`). On a computer with
 3. `python3 tools/extract.py work/<pack> out --extracted-at YYYY-MM-DD` – writes one JSON per sequence and lists anything that failed a check.
 4. Write quiz answers in `content/authored/<sequence id>.json`, and child wording and worked examples in `content/child_wording.py` and `content/lesson_extras.py`.
 5. `python3 tools/build_content.py out .` – builds `site/data/` and `review.json`.
-   Then `python3 tools/render_slides.py work/<pack> <sequence id> site` for the quiz slide pictures.
+   Then `python3 tools/render_slides.py work/<pack> <sequence id> site --out out` for the quiz slide pictures.
+   For Level 7–10 'Lesson Loop' decks, run `python3 tools/lesson_loop.py work/<pack> out/<sequence id>.json` before rendering; it pairs each question slide with the department's answer slide.
+   Quiz answers in a deck's slide notes are used as the department's answers. Others go in `content/authored/`.
 6. `python3 tools/validate.py .` – the same check GitHub runs.
 
 ## Licence and attribution

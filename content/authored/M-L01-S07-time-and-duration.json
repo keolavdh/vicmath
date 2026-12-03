@@ -1,0 +1,19 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    }
+  }
+}

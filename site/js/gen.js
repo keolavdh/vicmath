@@ -122,7 +122,7 @@ const G = {
     if (g.grouping) return { type: 'worded', prompt: `How many groups of ${d} can you make from ${q * d}?`, answer: { canonical: String(q), kind: 'integer' } };
     return { prompt: `${q * d} ÷ ${d}`, answer: { canonical: String(q), kind: 'integer' } };
   },
-  fraction_of(r, g) { const d = pick(r, g.denoms); const k = int(r, 1, Math.floor(g.max / d)); const name = { 2: 'one-half', 4: 'one-quarter', 8: 'one-eighth' }[d]; return { type: 'worded', prompt: `What is ${name} (1/${d}) of ${k * d}?`, answer: { canonical: String(k), kind: 'integer' }, visual: { renderer: 'fraction_counters', total: k * d, parts: d, grouped: false } }; },
+  fraction_of(r, g) { const d = pick(r, g.denoms); const k = int(r, 1, Math.floor(g.max / d)); const name = { 2: 'one-half', 3: 'one-third', 4: 'one-quarter', 5: 'one-fifth', 8: 'one-eighth', 10: 'one-tenth' }[d]; return { type: 'worded', prompt: `What is ${name} (1/${d}) of ${k * d}?`, answer: { canonical: String(k), kind: 'integer' }, visual: { renderer: 'fraction_counters', total: k * d, parts: d, grouped: false } }; },
   fraction_whole(r, g) { const d = pick(r, g.denoms); const k = int(r, 1, g.max); const name = { 2: 'one-half', 4: 'one-quarter' }[d]; return { type: 'worded', prompt: `${k} is ${name} of a number. What is the whole number?`, answer: { canonical: String(k * d), kind: 'integer' } }; },
   clock_read(r, g) {
     const h = int(r, 1, 12), m = pick(r, g.minutes);

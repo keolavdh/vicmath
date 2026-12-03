@@ -7,7 +7,7 @@ import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz } from './
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const LEVELS = ['F', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
+const LEVELS = ['A', 'B', 'C', 'D', 'F', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'];
 const STRANDS = ['Number', 'Algebra', 'Measurement', 'Space', 'Statistics', 'Probability'];
 const KIND_NAME = { warm_up: 'Warm up', introduce: 'Introduce', guided: 'Guided practice', independent: 'Independent practice', consolidate: 'Consolidate', exit_ticket: 'Exit ticket' };
 const ST = { catalogue: null, seqs: {}, adult: false, level: '2', pads: {} };
@@ -21,12 +21,13 @@ async function catalogue() { return ST.catalogue || (ST.catalogue = await json('
 async function sequence(id) { return ST.seqs[id] || (ST.seqs[id] = await json(`data/sequences/${encodeURIComponent(id)}.json`)); }
 
 // ---------- small helpers ----------
-const lvl = (span) => (span[0] === span[1] ? `Level ${span[0]}` : `Levels ${span[0]}–${span[1]}`);
+const lvl = (span, label) => label || (span[0] === span[1] ? (Number(span[0]) === 0 ? 'Foundation' : `Level ${span[0]}`) : `Levels ${span[0]}–${span[1]}`);
+const levelName = (l) => (['A', 'B', 'C', 'D'].includes(String(l)) ? `Foundation Level ${l}` : String(l) === 'F' ? 'Foundation' : `Level ${l}`);
 const badge = (strand) => `<span class="badge" data-strand="${esc(strand)}">${esc(strand)}</span>`;
 function mdToHtml(md, { links = true } = {}) {
   if (!md) return '';
   let s = esc(md);
-  s = s.replace(/\$([^$]{1,200})\$/g, (_, m) => `<span class="km" data-tex="${m}">${m}</span>`);
+  s = s.replace(/\$([^$]{1,200})\$/g, (all, m) => (/[A-Za-z]{3,}/.test(m) ? all : `<span class="km" data-tex="${m}">${m}</span>`));
   s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
   s = s.replace(/\[image: ([^\]]*)\]/g, '<i class="muted">[Picture: $1]</i>');
   s = s.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (_, t, u) => (links ? `<a class="ext" href="${u}" target="_blank" rel="noopener" data-leave>${t}</a>` : t));
@@ -94,19 +95,19 @@ function header() {
 async function home(level) {
   ST.level = level;
   const cat = await catalogue();
-  setTitle(level ? `Level ${level}` : '');
+  setTitle(level ? levelName(level) : '');
   const shown = cat.sequences.filter((s) => s.shown_at_levels.map(String).includes(String(level)));
   const own = shown.filter((s) => !s.cross_level), cross = shown.filter((s) => s.cross_level);
   const have = new Set(cat.sequences.flatMap((s) => s.shown_at_levels.map(String)));
   const card = (s) => `<a class="card seq-card" data-strand="${esc(s.strand)}" href="#/s/${encodeURIComponent(s.id)}">
       ${badge(s.strand)}${s.strands.length > 1 ? ` <span class="note">+ ${s.strands.slice(1).map(esc).join(', ')}</span>` : ''}
       <h3>${esc(s.title)}</h3>
-      <div class="meta"><span class="pill">${lvl(s.level_span)}</span><span class="pill">${s.lessons} lessons</span>${s.quiz ? `<span class="pill">${s.quiz} quiz questions</span>` : ''}</div>
+      <div class="meta"><span class="pill">${lvl(s.level_span, s.level_label)}</span><span class="pill">${s.lessons} lessons</span>${s.quiz ? `<span class="pill">${s.quiz} quiz questions</span>` : ''}</div>
       ${ST.adult ? `<div class="meta">${s.codes.slice(0, 4).map((c) => `<span class="code">${c}</span>`).join('')}${s.codes.length > 4 ? '<span class="note">…</span>' : ''}</div>` : ''}
     </a>`;
-  let html = `<nav class="levels" aria-label="Levels">${LEVELS.map((l) => `<a href="#/level/${l}" ${String(l) === String(level) ? 'aria-current="page"' : ''} class="${have.has(l) ? '' : 'empty'}">${l === 'F' ? 'F' : 'Level ' + l}</a>`).join('')}</nav>`;
+  let html = `<nav class="levels" aria-label="Levels">${LEVELS.map((l) => `<a href="#/level/${l}" ${String(l) === String(level) ? 'aria-current="page"' : ''} class="${have.has(l) ? '' : 'empty'}">${['A', 'B', 'C', 'D'].includes(l) ? 'Level ' + l : l === 'F' ? 'Foundation' : 'Level ' + l}</a>`).join('')}</nav>`;
   if (!shown.length) {
-    html += `<div class="card"><h2>Level ${esc(level)} is coming soon</h2><p class="muted">Level 2 is the first level in VicMath. More levels are added one at a time.</p><a class="btn primary" href="#/level/2">Go to Level 2</a></div>`;
+    html += `<div class="card"><h2>${esc(levelName(level))} is coming soon</h2><p class="muted">No sequences have been added for this level yet.</p><a class="btn primary" href="#/level/2">Go to Level 2</a></div>`;
   } else {
     for (const strand of STRANDS) {
       const list = own.filter((s) => s.strand === strand);
@@ -121,9 +122,9 @@ async function home(level) {
 function lessonList(seq, cur) {
   const done = (l) => (l.success_criteria.length && l.success_criteria.every((_, i) => store.get(`crit:${l.id}:${i}`)));
   return `<nav class="card side" aria-label="Lessons in this sequence" data-strand="${esc(seq.strand)}">
-    <div class="title">${badge(seq.strand)}<h2 style="margin-top:8px">${esc(seq.title)}</h2><div class="note">${lvl(seq.level_span)} · ${seq.lessons.length} lessons</div></div>
+    <div class="title">${badge(seq.strand)}<h2 style="margin-top:8px">${esc(seq.title)}</h2><div class="note">${lvl(seq.level_span, seq.level_label)} · ${seq.lessons.length} lessons</div></div>
     ${seq.lessons.map((l) => `<a class="les" href="#/s/${encodeURIComponent(seq.id)}/${l.n}" ${cur === l.n ? 'aria-current="page"' : ''}>
-      <span class="num">${l.n}</span><span><span class="t">${esc(l.title)}</span><br><span class="l">${lvl(l.levels)}${l.later_level && ST.level === '2' ? ' · Later level' : ''}</span></span>${done(l) ? '<span class="done" aria-label="all ticked">✓</span>' : ''}</a>`).join('')}
+      <span class="num">${l.n}</span><span><span class="t">${esc(l.title)}</span><br><span class="l">${lvl(l.levels, seq.cross_level ? null : seq.level_label)}${l.later_level && ST.level === '2' ? ' · Later level' : ''}</span></span>${done(l) ? '<span class="done" aria-label="all ticked">✓</span>' : ''}</a>`).join('')}
     ${seq.retrieval.length ? `<a class="les" href="#/s/${encodeURIComponent(seq.id)}/quiz" ${cur === 'quiz' ? 'aria-current="page"' : ''}><span class="num">?</span><span><span class="t">Quick quiz</span><br><span class="l">${seq.retrieval.length} questions from the whole sequence</span></span></a>` : ''}
   </nav>`;
 }
@@ -150,7 +151,7 @@ function lessonView(seq, les) {
   if (!ST.adult && young) h += `<div class="banner" role="note">Do this with a grown-up.</div>`;
   if (les.later_level && !ST.adult) h += `<div class="banner warm" role="note">This lesson is for ${lvl(les.levels)}. It's here so you can see what comes later.</div>`;
   h += `<section class="card lhead"><div class="row">
-      <span class="pill">Lesson ${les.n} of ${les.of || all.length}</span><span class="pill">${lvl(les.levels)}</span>
+      <span class="pill">Lesson ${les.n} of ${les.of || all.length}</span><span class="pill">${lvl(les.levels, seq.cross_level ? null : seq.level_label)}</span>
       ${les.later_level ? '<span class="pill later">Later level</span>' : ''}
       ${ST.adult && mins ? `<span class="pill">${mins} min at school</span>` : ''}
       ${ST.adult ? les.codes.map((c) => `<span class="code">${c}</span>`).join('') : ''}
@@ -299,10 +300,18 @@ async function quizView(seq) {
   const state = {};
   function draw() {
     const right = seq.retrieval.filter((q) => (state[q.id] || {}).res === 'right').length;
-    box.innerHTML = `<section class="card"><div class="scorebar"><h1 style="font-size:26px">Quick quiz: ${esc(seq.title)}</h1><span class="pill">${right} / ${seq.retrieval.length} correct</span></div>
-      <p class="muted">Questions from the department's retrieval slides. Pick the answer you think is right${seq.retrieval.some((q) => q.answer.multi) ? '. Some questions have more than one right answer' : ''}.</p>
-      ${ST.adult ? '<p class="note">The department\'s slides don\'t include answers. These answers were worked out for VicMath and are waiting to be checked.</p>' : ''}</section>
+    const mcCount = seq.retrieval.filter((q) => q.type !== 'reveal').length;
+    box.innerHTML = `<section class="card"><div class="scorebar"><h1 style="font-size:26px">Quick quiz: ${esc(seq.title)}</h1>${mcCount ? `<span class="pill">${right} / ${mcCount} correct</span>` : ''}</div>
+      <p class="muted">${mcCount ? `Questions from the department's retrieval slides. Pick the answer you think is right${seq.retrieval.some((q) => q.answer.multi) ? '. Some questions have more than one right answer' : ''}.` : 'Questions from the department\'s Lesson Loop slides. Work each one out, then show the department\'s answer.'}</p>
+      ${ST.adult && seq.retrieval.some((q) => q.answer_source === 'authored') ? '<p class="note">Answers marked "worked out for VicMath" aren\'t from the department and are waiting to be checked. The rest come from the department\'s slide notes.</p>' : ''}</section>
       ${seq.retrieval.map((q, i) => {
+        if (q.type === 'reveal') {
+          const s = state[q.id] || {};
+          return `<section class="card" data-r="${q.id}"><h2 style="margin-bottom:10px">Question ${i + 1}</h2>
+            <img class="quizimg" src="${esc(s.shown ? q.answer_image : q.image)}" alt="${esc(q.image_alt)}" loading="lazy" width="1280" height="670">
+            <div class="row" style="margin-top:10px"><button class="btn ${s.shown ? '' : 'primary'}" data-flip>${s.shown ? 'See the question' : 'Show the answer'}</button></div>
+            ${ST.adult ? `<p class="note">The answer slide is the department's own · slides ${q.slide} and ${q.answer_slide}</p>` : ''}</section>`;
+        }
         const s = state[q.id] || { sel: [] };
         const multi = q.answer.multi;
         const correct = new Set([].concat(q.answer.canonical));
@@ -315,8 +324,12 @@ async function quizView(seq) {
           }).join('')}</div>
           ${multi ? `<div class="row" style="margin-top:10px"><button class="btn primary" data-check ${s.sel.length ? '' : 'disabled'}>Check</button></div>` : ''}
           ${s.res === 'right' ? '<p class="fb" role="status" style="color:var(--ok)">Correct! Well done.</p>' : s.res === 'wrong' ? `<p class="fb" role="status" style="color:var(--retry)">${s.tries >= 2 ? 'Tricky one! Ask a grown-up to look at it with you.' : 'Not quite. Have another look and try again.'}</p>` : ''}
-          ${ST.adult ? `<p class="note">Answer: ${[].concat(q.answer.canonical).join(', ')}${q.note ? ' · ' + esc(q.note) : ''} · slide ${q.slide}</p>` : ''}</section>`;
+          ${ST.adult ? `<p class="note">Answer: ${[].concat(q.answer.canonical).join(', ')} (${q.answer_source === 'department' ? 'from the department' : 'worked out for VicMath, not yet checked'})${q.note ? ' · ' + esc(q.note) : ''} · slide ${q.slide}</p>` : ''}</section>`;
       }).join('')}${footer(seq)}`;
+    box.querySelectorAll('[data-r]').forEach((sec) => {
+      const st = (state[sec.dataset.r] = state[sec.dataset.r] || {});
+      sec.querySelector('[data-flip]').onclick = () => { st.shown = !st.shown; draw(); };
+    });
     box.querySelectorAll('[data-q]').forEach((sec) => {
       const q = seq.retrieval.find((x) => x.id === sec.dataset.q);
       const s = (state[q.id] = state[q.id] || { sel: [], tries: 0 });
@@ -346,7 +359,7 @@ async function searchView(q) {
     if (s.codes.some((c) => c.toLowerCase() === t)) hits.push({ s, what: 'Curriculum code', label: `${q.toUpperCase()} is taught in ${s.title}`, n: '' });
   }
   app().innerHTML = `<section class="card"><h1 style="font-size:26px">Search</h1><p class="muted">${t ? `${hits.length} result${hits.length === 1 ? '' : 's'} for "${esc(q)}"` : 'Type a sequence, lesson, maths word or curriculum code.'}</p>
-    <div class="stack">${hits.map((h) => `<a class="les" href="#/s/${encodeURIComponent(h.s.id)}${h.n ? '/' + h.n : ''}" data-strand="${esc(h.s.strand)}"><span class="pill">${h.what}</span><span><span class="t">${esc(h.label)}</span><br><span class="l">${esc(h.s.title)} · ${lvl(h.s.level_span)}</span></span></a>`).join('')}</div></section>`;
+    <div class="stack">${hits.map((h) => `<a class="les" href="#/s/${encodeURIComponent(h.s.id)}${h.n ? '/' + h.n : ''}" data-strand="${esc(h.s.strand)}"><span class="pill">${h.what}</span><span><span class="t">${esc(h.label)}</span><br><span class="l">${esc(h.s.title)} · ${lvl(h.s.level_span, h.s.level_label)}</span></span></a>`).join('')}</div></section>`;
 }
 
 // ---------- curriculum ----------
@@ -400,7 +413,7 @@ async function aboutView() {
     <h2>Where the content comes from</h2>
     <p>The lessons are adapted from the Victorian Department of Education mathematics sequences (Victorian Teaching and Learning Model lesson plans). © State of Victoria (Department of Education). They are used under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International licence</a>, as the department's terms allow. VicMath has changed them: the content is reformatted, simpler child-friendly wording is added, worked examples are redrawn step by step, and interactive practice is added. Questions labelled "Extra practice" are made by VicMath, not by the department. VicMath is not made or endorsed by the department.</p>
     <table class="cur"><thead><tr><th>Sequence</th><th>Department content dated</th><th>Added to VicMath</th></tr></thead><tbody>
-    ${cat.sequences.map((s) => `<tr><td>${esc(s.title)} (${lvl(s.level_span)})</td><td>${s.source_modified ? d(s.source_modified) : ''}</td><td>${d(s.extracted_at)}</td></tr>`).join('')}</tbody></table>
+    ${cat.sequences.map((s) => `<tr><td>${esc(s.title)} (${lvl(s.level_span, s.level_label)})</td><td>${s.source_modified ? d(s.source_modified) : ''}</td><td>${d(s.extracted_at)}</td></tr>`).join('')}</tbody></table>
     <h2 id="privacy">Privacy</h2>
     <ul>
       <li>VicMath collects no personal information. There are no accounts, sign-ins, ads, analytics, tracking or cookies.</li>

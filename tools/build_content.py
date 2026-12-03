@@ -11,7 +11,13 @@ root = pathlib.Path(sys.argv[2]).resolve()
 sys.path.insert(0, str(root / "tools")); sys.path.insert(0, str(root / "content"))
 from worked import column_add, column_sub, column_mul  # noqa: E402
 from child_wording import CW  # noqa: E402
+from child_wording_l1 import CW as CW1  # noqa: E402
+from child_wording_l3 import CW as CW3  # noqa: E402
+from child_wording_lf import CW as CWF  # noqa: E402
+CW = {**CW, **CW1, **CW3, **CWF}
 from lesson_extras import EXTRAS, COL  # noqa: E402
+from lesson_extras_more import E as _E2  # noqa: E402
+EXTRAS = {**EXTRAS, **_E2}
 
 ext = pathlib.Path(sys.argv[1])
 site = root / "site"
@@ -21,7 +27,24 @@ mock = json.loads((root / "content" / "mockup_division.json").read_text())
 # Fixes signed off by hand, each recorded in the sequence's issues list
 LEVEL_FIX = {("M-ASMD-subtraction", 2): [2, 3]}  # docx says 'Level: 1-6'; overview says Levels 2–3
 
-catalogue, review = [], {"retrieval": [], "child_wording": 0, "worked_examples": [], "rejected_practice": [], "issues": {}}
+catalogue, review = [], {"retrieval": [], "child_wording": 0, "worked_examples": [], "rejected_practice": [], "issues": {}, "dept_vs_mine": []}
+def qkey(seq, r):
+    return (seq["pack_level"], r.get("prompt"), tuple(o["text"] for o in r.get("options", [])), tuple(r.get("image_alt", []))[:1])
+# A question that appears in more than one sequence's deck stays only where it sits earliest in the deck
+# (some decks repeat other sequences' questions at the end).
+home_q = {}
+for f in sorted(ext.glob("*.json")):
+    _s = json.loads(f.read_text())
+    for r in _s.get("retrieval", []):
+        if r.get("type") != "reveal" and r.get("prompt"):
+            k = qkey(_s, r)
+            if k not in home_q or r["slide"] < home_q[k][0]:
+                home_q[k] = (r["slide"], _s["id"])
+
+def is_template(r):
+    opts = [o["text"] for o in r.get("options", [])]
+    p = r.get("prompt") or ""
+    return "Add text" in p or (opts and all("Add text" in o for o in opts)) or opts[:4] == ["Th", "H", "T", "O"] or (not p and r.get("answer_source") != "department" and not r.get("image_alt"))
 
 for f in sorted(ext.glob("*.json")):
     seq = json.loads(f.read_text())
@@ -33,6 +56,17 @@ for f in sorted(ext.glob("*.json")):
             les = next(l for l in seq["lessons"] if l["n"] == fn)
             seq["issues"].append(f"LP{fn:02d}: level changed from {les['levels']} to {fl} to match the overview (fixed by hand)")
             les["levels"] = fl
+    src = seq["source"]
+    if not src.get("copyright"):
+        src["source_year"] = int((src.get("source_modified") or src["extracted_at"])[:4])
+        src["copyright"] = "© State of Victoria (Department of Education)"
+        seq["issues"].append("No copyright line found in the files; used '© State of Victoria (Department of Education)'")
+    for les in seq["lessons"]:
+        if not les.get("of"):
+            les["of"] = len(seq["lessons"])
+        if not les.get("levels"):
+            les["levels"] = [seq["pack_level"], seq["pack_level"]]
+            seq["issues"].append(f"LP{les['n']:02d}: no level in the lesson plan; used the sequence's level ({seq['pack_level']})")
     seq["level_span"] = [min(l["levels"][0] for l in seq["lessons"]), max(l["levels"][1] for l in seq["lessons"])]
     for les in seq["lessons"]:
         n = les["n"]
@@ -77,36 +111,68 @@ for f in sorted(ext.glob("*.json")):
     items = []
     for r in seq.get("retrieval", []):
         a = ra.get(r["id"])
-        entry = {"seq": sid, "id": r["id"], "slide": r["slide"], "prompt": r["prompt"], "answer": a and a.get("answer"), "note": a and a.get("note")}
+        if r.get("type") != "reveal":
+            if is_template(r) and not a:
+                continue  # blank template slide at the end of the deck
+            if r.get("prompt") and home_q.get(qkey(seq, r), (0, sid))[1] != sid:
+                continue  # repeated from another sequence's deck
+        r = dict(r)
+        r["image"] = f"assets/{sid}/retrieval/{r['id']}.webp"
+        if r.get("type") == "reveal":
+            r["answer_image"] = f"assets/{sid}/retrieval/{r['id']}-answer.webp"
+            r["image_alt"] = " ".join(r.get("image_alt", []))
+            items.append(r)
+            continue
+        dept = r.get("answer", {}).get("canonical") if r.get("answer_source") == "department" else None
+        entry = {"seq": sid, "id": r["id"], "slide": r["slide"], "prompt": r["prompt"], "answer": dept or (a and a.get("answer")), "note": a and a.get("note"), "by": "department" if dept else "VicMath"}
         review["retrieval"].append(entry)
-        if not a or a.get("exclude"):
+        if dept:
+            if a and a.get("answer") and a.get("answer") != dept:
+                review["dept_vs_mine"].append({"seq": sid, "id": r["id"], "department": dept, "mine": a.get("answer")})
+            ans, src, checked = dept, "department", True
+        elif not a or a.get("exclude"):
             seq["issues"].append(f"Retrieval {r['id']} (slide {r['slide']}) left out: {a.get('note') if a else 'no answer written'}")
             continue
-        r = dict(r)
-        if a.get("options"):  # options missing from the slide's alt text, read off the slide image by hand
+        else:
+            ans, src, checked = a["answer"], "authored", False
+        if a and a.get("options"):  # options missing from the slide's alt text, read off the slide image by hand
             have = {o["id"] for o in r["options"]}
             r["options"] = sorted(r["options"] + [o for o in a["options"] if o["id"] not in have], key=lambda o: o["id"])
             seq["issues"].append(f"Retrieval {r['id']}: option(s) {', '.join(o['id'] for o in a['options'] if o['id'] not in have)} missing from the slide's alt text, added from the slide image")
-        ans = a["answer"]
+        have = {o["id"] for o in r["options"]}
+        need = set(ans if isinstance(ans, list) else [ans]) - have
+        if need:  # option letters the slide shows as pictures, so the text couldn't be read
+            r["options"] = sorted(r["options"] + [{"id": k, "text": ""} for k in "ABCD" if k not in have and (k <= max(need) or k in "ABCD")], key=lambda o: o["id"])
         r["answer"] = {"canonical": ans, "kind": "choice", "multi": isinstance(ans, list)}
         r["source"] = "slide-text"
-        r["answer_source"] = "authored"
-        r["checked"] = False
-        r["image"] = f"assets/{sid}/retrieval/{r['id']}.webp"
+        r["answer_source"] = src
+        r["checked"] = checked
         r["image_alt"] = " ".join(filter(None, [r.get("prompt"), r.get("detail")] + r.get("image_alt", []) + [f"Option {o['id']}: {o['text']}" for o in r["options"] if o["text"]]))
-        if a.get("note"):
+        if a and a.get("note") and src == "authored":
             r["note"] = a["note"]
         r.pop("needs_answer", None)
         items.append(r)
     seq["retrieval"] = items
     seq["issues"] = [i for i in seq["issues"] if not i.startswith("Retrieval deck:")]
     review["issues"][sid] = seq["issues"]
-    shown = list(range(seq["level_span"][0], seq["level_span"][1] + 1)) if seq.get("cross_level") else [seq["pack_level"]]
+    tab = seq.get("level_tab") or str(seq["pack_level"])
+    label = None
+    if tab in ("A", "B", "C", "D"):
+        label = f"Foundation Level {tab}"
+    elif tab == "F" or seq["pack_level"] == 0:
+        label = "Foundation"
+    elif re.match(r"L10A_", seq["source"].get("zip") or ""):
+        label = "Level 10A"
+        if not seq["title"].endswith("(10A)"):
+            seq["title"] += " (10A)"
+    if label:
+        seq["level_label"] = label
+    shown = list(range(seq["level_span"][0], seq["level_span"][1] + 1)) if seq.get("cross_level") else [tab if tab in ("A", "B", "C", "D", "F") else seq["pack_level"]]
     seq["shown_at_levels"] = shown
     (site / "data" / "sequences" / f"{sid}.json").write_text(json.dumps(seq, ensure_ascii=False, separators=(",", ":")))
     catalogue.append({
         "id": sid, "title": seq["title"], "strand": seq["strand"], "strands": seq["strands"],
-        "level_span": seq["level_span"], "pack_level": seq["pack_level"], "shown_at_levels": shown, "cross_level": seq.get("cross_level", False),
+        "level_span": seq["level_span"], "pack_level": seq["pack_level"], "level_label": seq.get("level_label"), "shown_at_levels": shown, "cross_level": seq.get("cross_level", False),
         "lessons": len(seq["lessons"]), "codes": sorted({c for l in seq["lessons"] for c in l["codes"]}),
         "lesson_titles": [l["title"] for l in seq["lessons"]],
         "vocabulary": sorted({v for l in seq["lessons"] for v in l["vocabulary"]}),

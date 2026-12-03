@@ -1,0 +1,21 @@
+{
+  "retrieval": {
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": null,
+      "exclude": true,
+      "note": "the pattern is red, blue, green and no option matches"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "retrieval": {
+    "R06": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R10": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D",
+      "note": "the orange (8 cubes) is heavier than both; the 'but' in the question suggests the slide may have meant different numbers"
+    },
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    }
+  }
+}

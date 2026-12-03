@@ -1,0 +1,78 @@
+{
+  "retrieval": {
+    "R07": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R08": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R09": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R11": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R12": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R13": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R14": {
+      "source": "authored",
+      "checked": false,
+      "answer": "A"
+    },
+    "R15": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R16": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R17": {
+      "source": "authored",
+      "checked": false,
+      "answer": "C"
+    },
+    "R18": {
+      "source": "authored",
+      "checked": false,
+      "answer": [
+        "B",
+        "D"
+      ],
+      "note": "Both 180 and 85 are greater than 83."
+    },
+    "R19": {
+      "source": "authored",
+      "checked": false,
+      "answer": "B"
+    },
+    "R20": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    },
+    "R21": {
+      "source": "authored",
+      "checked": false,
+      "answer": "D"
+    }
+  }
+}

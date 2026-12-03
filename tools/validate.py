@@ -35,6 +35,10 @@ for e in entries:
         w = f"{seq['id']} {r.get('id')}"
         img = r.get('image')
         if img and not (site / img).exists(): bad(w, f'missing image {img}')
+        if r.get('type') == 'reveal':
+            ai = r.get('answer_image')
+            if not ai or not (site / ai).exists(): bad(w, f'missing answer image {ai}')
+            continue
         a = (r.get('answer') or {}).get('canonical')
         letters = [o.get('id') for o in r.get('options', [])]
         for x in (a if isinstance(a, list) else [a]):
