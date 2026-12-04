@@ -3,7 +3,7 @@ import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
-import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz, kidLevels } from './kid.js';
+import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz, kidLevels, kidWelcome } from './kid.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -403,7 +403,7 @@ function settingsView() {
   $('#add-prof')?.addEventListener('click', () => { store.addProfile($('#new-prof').value); settingsView(); });
   $('#dl')?.addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(store.exportFile()); a.download = 'vicmath-progress.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
   $('#ul')?.addEventListener('change', async (e) => { try { store.importText(await e.target.files[0].text()); toast('Progress loaded.'); settingsView(); } catch (err) { toast(err.message); } });
-  $('#forget')?.addEventListener('click', () => { store.forgetAll(); ST.pads = {}; toast('Everything VicMath saved has been cleared.'); settingsView(); });
+  $('#forget')?.addEventListener('click', () => { store.forgetAll(); ST.pads = {}; ST.level = '2'; levelChosen = false; toast('Everything VicMath saved has been cleared.'); if (location.hash === '#/' || !location.hash) route(); else location.hash = '#/'; });
 }
 
 // ---------- about & privacy ----------
@@ -435,13 +435,15 @@ async function route() {
   const [path, query] = h.split('?');
   const parts = path.split('/').filter(Boolean);
   document.body.classList.remove('young');
-  const kidPage = !ST.adult && (!parts.length || ['level', 'levels', 's', 'w'].includes(parts[0]));
+  const welcome = !parts.length && !levelChosen; // first load, or after "Forget everything"
+  const kidPage = welcome || (!ST.adult && (!parts.length || ['level', 'levels', 's', 'w'].includes(parts[0])));
   document.body.classList.toggle('kid', kidPage);
   try {
     if (kidPage) {
       if (parts[0] === 'level' && parts[1]) { ST.level = parts[1]; store.set('level', ST.level); levelChosen = true; }
-      if (parts[0] === 'levels' || (!parts.length && !levelChosen)) await kidLevels(levelChosen ? ST.level : null);
-      else       if (parts[0] === 's' && parts[2] === 'quiz') await kidQuiz(parts[1]);
+      if (welcome) await kidWelcome();
+      else if (parts[0] === 'levels') await kidLevels(levelChosen ? ST.level : null);
+      else if (parts[0] === 's' && parts[2] === 'quiz') await kidQuiz(parts[1]);
       else if (parts[0] === 's' && parts[2]) await kidLesson(parts[1], parts[2]);
       else if (parts[0] === 's') await kidLessons(parts[1], ST.level);
       else if (parts[0] === 'w') await kidWritten(ST.level);

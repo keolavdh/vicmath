@@ -53,12 +53,12 @@ function shell({ back, backLabel = 'Back', title, progress, strand, extra = '' }
 }
 
 // ---------- tile screens (home, written methods, lesson list) ----------
-function tileScreen(body, nav, tiles) {
+function tileScreen(body, nav, tiles, size = {}) {
   let page = 0;
   function draw() {
     if (!body.isConnected) return;
     const w = body.clientWidth, h = body.clientHeight, gap = 14;
-    const minW = w < 520 ? 150 : 210, minH = h < 500 ? 96 : 120;
+    const minW = size.minW || (w < 520 ? 150 : 210), minH = size.minH || (h < 500 ? 96 : 120);
     const cols = Math.max(1, Math.min(tiles.length, Math.floor((w + gap) / (minW + gap))));
     const rows = Math.max(1, Math.floor((h + gap) / (minH + gap)));
     const per = cols * rows, pages = Math.ceil(tiles.length / per);
@@ -117,6 +117,26 @@ export async function kidLevels(current) {
     strand: 'Number', muted: false,
   }));
   tileScreen($('#kbody'), $('#knav'), tiles);
+}
+
+// First screen: shown on first load and after "Forget everything", until a level is picked.
+export async function kidWelcome() {
+  reset();
+  const cat = await H.catalogue();
+  H.setTitle('Welcome');
+  const have = new Set(cat.sequences.flatMap((s) => s.shown_at_levels.map(String)));
+  $('#app').innerHTML = `<div class="kscreen kwelcome">
+    <div class="kwhead"><img class="kwlogo" src="assets/logo.svg" alt="">
+      <div class="kwtext"><h1 class="ktitle" tabindex="-1">Welcome to VicMath</h1>
+      <p class="kwsub">Maths lessons to do together at home. Which level are you working on?</p></div>${sayBtn()}</div>
+    <div class="kbody" id="kbody"></div>
+    <p class="kwnote">You can change the level any time.</p>
+    <div class="knav" id="knav"></div></div>`;
+  const tiles = LEVEL_ORDER.filter((l) => have.has(l)).map((l) => tile(`#/level/${l}`, levelWord(l), {
+    tag: ['A', 'B', 'C', 'D'].includes(l) ? 'Foundation' : '', strand: 'Number', muted: false,
+  }));
+  // smaller tiles so every level fits on one page, even on a small phone
+  tileScreen($('#kbody'), $('#knav'), tiles, { minW: innerWidth < 520 ? 100 : 170, minH: 64 });
 }
 
 export async function kidWritten(level) {

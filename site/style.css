@@ -351,3 +351,12 @@ body.kid #app{flex:1 1 auto;min-height:0;max-width:none;width:100%;padding:12px 
 .kplate b{font:700 20px var(--display);color:var(--s-ink)}
 .kshare.kfold-stage{min-height:0}
 .kplate b{font-size:clamp(14px,3vw,20px)}
+
+/* welcome screen */
+.kwhead{flex:0 0 auto;display:flex;align-items:center;gap:16px}
+.kwlogo{width:clamp(48px,9vw,72px);height:auto;flex:0 0 auto}
+.kwtext{flex:1 1 auto;min-width:0}
+.kwelcome .ktitle{font-size:clamp(24px,4.4vw,36px);white-space:normal}
+.kwsub{margin:4px 0 0;font-size:clamp(16px,2.4vw,20px);color:var(--muted)}
+.kwnote{flex:0 0 auto;margin:0;text-align:center;color:var(--muted);font-size:15px}
+@media (max-width:519px){.kwlogo{display:none}.kwelcome .ktile{padding:8px 8px 8px 12px;border-left-width:8px;gap:2px}.kwelcome .ktile .kt{font-size:clamp(13px,3.7vw,16px);white-space:nowrap;overflow:visible}.kwelcome .ktile .ktag{font-size:12px}}
