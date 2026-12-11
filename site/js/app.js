@@ -468,4 +468,5 @@ header();
 $('#search').addEventListener('keydown', (e) => { if (e.key === 'Enter') location.hash = `#/search?q=${encodeURIComponent(e.target.value)}`; });
 window.addEventListener('hashchange', route);
 route();
+window.vicmathStarted = true;
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
