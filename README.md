@@ -8,7 +8,11 @@ Foundation (Levels A, B, C, D and Foundation) to Level 10: 149 sequences and 109
 
 ## Read aloud
 
-Child mode has a 🔊 button that reads the screen in Australian English (`utterance.lang = 'en-AU'`, preferring an en-AU voice). It only uses voices that run on the device (`voice.localService`), so no text is sent to an online speech service; if the device has no on-device English voice, the button is hidden.
+Child mode has a 🔊 button that reads the screen in Australian English (`utterance.lang = 'en-AU'`, preferring an en-AU voice). It only uses voices that run on the device (`voice.localService`), so no text is sent to an online speech service; if the device has no on-device English voice, the button is hidden. On "Words to know" screens each word can be tapped to hear it. Foundation lessons (Foundation and Foundation Levels A–D) read each screen aloud automatically; other levels wait for 🔊 (a grown-up can turn the automatic reading off in Settings). Settings → Read aloud shows which voice the device is using, has a Test button, and explains how to install an English (Australia) voice when there isn't one.
+
+## Working alone, then checking with a grown-up
+
+Child-mode lessons include on-screen materials wherever the lesson plan uses them: counters and ten-frames, paper shapes, a fraction wall, number lines, dice, base-10 blocks, arrays, bar models, spinners, money and a whiteboard. At the end of each lesson and quiz the child sees "Show your grown-up", which opens the **Progress** page (behind the grown-up question). It lists each lesson and quiz worked on, every answer given next to the right answer, the child's "I can" ticks and any whiteboard drawing, and lets the grown-up mark it as reviewed. Progress is saved on the device by default (a grown-up can turn saving off in Settings, which also deletes what was saved); whiteboard drawings are never saved.
 
 ## Putting it on GitHub
 

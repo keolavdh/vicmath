@@ -18,22 +18,37 @@ function choose() {
 if (synth) { choose(); synth.addEventListener?.('voiceschanged', choose); }
 
 export const canSpeak = () => !!(synth && voice);
+export const voiceName = () => (voice ? `${voice.name} (${voice.lang})` : '');
+export const speechSupported = () => !!synth;
+// After a short wait (voices load late on some browsers), resolve with whether a voice was found.
+export function whenVoicesReady(ms = 1500) {
+  return new Promise((res) => {
+    if (canSpeak() || !synth) return res(canSpeak());
+    const done = () => { document.removeEventListener('vm-voices', on); res(canSpeak()); };
+    const on = () => { if (canSpeak()) done(); };
+    document.addEventListener('vm-voices', on); setTimeout(done, ms);
+  });
+}
 
-export function speak(text) {
+export function speak(text, rate = 0.9) {
   if (!canSpeak() || !text) return;
   synth.cancel();
   const u = new SpeechSynthesisUtterance(tidy(text));
   u.lang = 'en-AU';
   u.voice = voice;
-  u.rate = 0.9;
+  u.rate = rate;
   synth.speak(u);
 }
 
 export function stopSpeaking() { if (synth) synth.cancel(); }
+export const isSpeaking = () => !!(synth && (synth.speaking || synth.pending));
 
 // Make maths and symbols read naturally.
+const DEN = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'],
+  7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'] };
 function tidy(t) {
   return String(t)
+    .replace(/(^|[^\d/])(\d{1,2})\s*\/\s*(\d{1,2})(?![\d/])/g, (all, pre, k, n) => (DEN[n] ? `${pre}${k} ${Number(k) === 1 ? DEN[n][0] : DEN[n][1]}` : `${pre}${k} over ${n}`))
     .replace(/[‹›✓]|\p{Extended_Pictographic}|\uFE0F/gu, ' ')
     .replace(/\$(\d+(?:\.\d+)?)/g, '$1 dollars').replace(/\$/g, ' ')
     .replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/−/g, ' minus ')

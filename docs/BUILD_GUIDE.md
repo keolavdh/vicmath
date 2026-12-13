@@ -494,7 +494,7 @@ Load `catalogue.json` when the app starts, and each sequence file only when it's
 
 ### 6.3 Saving progress on this device only
 
-- **Off by default.** A grown-up turns it on from a settings page that explains, in plain words, what's stored and that it never leaves the device.
+- **On by default, device only** (changed at the owner's request, 2026-12-11). A grown-up can turn it off from a settings page that explains, in plain words, what's stored and that it never leaves the device; turning it off deletes what was saved, and the choice is remembered.
 - **What's stored:** ticked success criteria, practice answers and results, the last lesson opened. **Nothing that identifies a child.** No name, age, school or class.
 - **Where:** the browser's own storage (IndexedDB, or localStorage for small amounts), keyed by item ID. The app copes if storage is unavailable or cleared.
 - **Several children on one device:** optional local profiles named by a **colour or animal picked from a list**, never a typed name.

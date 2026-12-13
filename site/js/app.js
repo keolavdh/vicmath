@@ -3,6 +3,9 @@ import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
 import * as store from './store.js';
+import * as log from './log.js';
+import { board as boardOf } from './log.js';
+import { speechSupported, voiceName, whenVoicesReady, speak } from './speak.js';
 import { initKid, kidHome, kidWritten, kidLessons, kidLesson, kidQuiz, kidLevels, kidWelcome } from './kid.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -59,7 +62,8 @@ function gateQuestion() {
   const a = r(12, 19), b = r(6, 9);
   return { text: `What is ${WORDS[a]} multiplied by ${WORDS[b]}?`, answer: a * b };
 }
-function openGate() {
+function openGate(target = null) {
+  if (ST.adult) { if (target) go(target); return; }
   let dlg = $('#gate');
   if (!dlg) { dlg = document.createElement('dialog'); dlg.id = 'gate'; dlg.className = 'gate'; dlg.setAttribute('aria-labelledby', 'gate-title'); document.body.appendChild(dlg); }
   let q = gateQuestion();
@@ -78,7 +82,7 @@ function openGate() {
     $('form', dlg).onsubmit = (e) => {
       e.preventDefault();
       if (inp.value.replace(/\D/g, '') === String(q.answer)) {
-        dlg.close(); ST.adult = true; header(); route(); toast('Grown-up mode is on.');
+        dlg.close(); ST.adult = true; header(); if (target) go(target); else route(); toast('Grown-up mode is on.');
       } else { q = gateQuestion(); draw('That wasn’t right. Here is a new question.'); }
     };
     setTimeout(() => inp.focus(), 30);
@@ -93,6 +97,68 @@ function header() {
   const ab = $('#adult-btn'); if (ab) ab.onclick = openGate;
   const cb = $('#child-btn'); if (cb) cb.onclick = () => { ST.adult = false; header(); route(); };
 }
+
+const go = (hash) => { if (location.hash === hash) route(); else location.hash = hash; };
+
+// ---------- progress review (grown-ups) ----------
+const when = (t) => new Date(t).toLocaleString('en-AU', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+function drawBoard(cv, strokes) { // shrink the child's whiteboard drawing to fit a thumbnail
+  const W = cv.width, H = cv.height, ctx = cv.getContext('2d');
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  strokes.filter((s) => !s.eraser).forEach((s) => s.pts.forEach(([x, y]) => { x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y); }));
+  if (!isFinite(x0)) return false;
+  const k = Math.min((W - 20) / Math.max(1, x1 - x0), (H - 20) / Math.max(1, y1 - y0), 1);
+  ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H); ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  strokes.forEach((s) => {
+    ctx.strokeStyle = s.eraser ? '#fff' : s.ink; ctx.lineWidth = Math.max(1.5, s.w * k);
+    ctx.beginPath(); s.pts.forEach(([x, y], i) => { const X = 10 + (x - x0) * k, Y = 10 + (y - y0) * k; i ? ctx.lineTo(X, Y) : ctx.moveTo(X, Y); }); ctx.stroke();
+  });
+  return true;
+}
+function entryCard(e, open) {
+  const lv = e.levelLabel || (e.level ? levelName(e.level) : '');
+  const marked = e.items.filter((x) => !/^self/.test(x.res));
+  const right = e.items.filter((x) => x.res === 'right' || x.res === 'self-right').length;
+  const wrong = e.items.filter((x) => /wrong/.test(x.res));
+  const tries = e.items.filter((x) => x.res === 'right' && x.tries > 1);
+  const status = e.finished ? 'Finished' : `Stopped at screen ${e.reached} of ${e.total}`;
+  const row = (x) => `<li class="rv-${/wrong/.test(x.res) ? 'no' : 'ok'}"><span class="rv-mark" aria-hidden="true">${/wrong/.test(x.res) ? '✗' : '✓'}</span>
+    <div><p class="rv-q">${esc(x.q)}${x.gen ? ' <span class="note">(VicMath practice)</span>' : ''}</p>
+    <p class="note">Answer given: <b>${esc(x.given || '—')}</b>${/wrong/.test(x.res) || x.tries > 1 ? ` · Right answer: <b>${esc(x.answer)}</b>` : ''}${x.tries > 1 ? ` · ${x.tries} tries` : ''}${/^self/.test(x.res) ? ' · marked by the child' : ''}</p></div></li>`;
+  return `<article class="card rv ${e.reviewed ? 'done' : ''}" id="rv-${e.id}">
+    <header class="rv-h"><div><p class="note">${esc(lv)} · ${esc(e.seqTitle)} · ${when(e.last || e.at)}</p>
+      <h2>${e.kind === 'quiz' ? 'Quick quiz' : `Lesson ${e.n}: ${esc(e.title)}`}</h2>
+      <p>${status}${e.items.length ? ` · <b>${right} of ${e.items.length}</b> right${tries.length ? `, ${tries.length} after another try` : ''}` : ' · no questions answered'}${e.board ? ' · used the whiteboard' : ''}</p></div>
+      <button class="btn ${e.reviewed ? '' : 'primary'}" data-rev="${e.id}">${e.reviewed ? 'Reviewed ✓' : 'Mark as reviewed'}</button></header>
+    ${wrong.length ? `<h3>Look at these together</h3><ul class="rv-list">${wrong.map(row).join('')}</ul>` : e.items.length ? '<p class="banner ok">Every answer was right.</p>' : ''}
+    ${e.items.length > wrong.length ? `<details ${open ? 'open' : ''}><summary>All answers (${e.items.length})</summary><ul class="rv-list">${e.items.map(row).join('')}</ul></details>` : ''}
+    ${e.crit.length ? `<h3>"I can" ticks</h3><ul class="rv-crit">${e.crit.map((c) => `<li>${c.ticked ? '✓' : '○'} ${esc(c.text)}</li>`).join('')}</ul><p class="note">Ticks are the child's own view. A quick chat about the ones left blank helps.</p>` : ''}
+    ${e.board ? `<h3>Whiteboard</h3><canvas class="rv-board" width="640" height="260" data-board="${e.id}" aria-label="The child's whiteboard drawing"></canvas>` : ''}
+    <p class="row"><a class="btn small" href="#/s/${encodeURIComponent(e.seq)}${e.kind === 'quiz' ? '' : '/' + e.n}">Open the lesson</a></p>
+  </article>`;
+}
+function reviewView(focus) {
+  setTitle('Progress');
+  if (!ST.adult) {
+    app().innerHTML = `<section class="card stack"><h1 style="font-size:26px">Progress</h1><p>This page is for grown-ups.</p><div class="row"><button class="btn primary" id="rv-gate">I'm a grown-up</button><a class="btn" href="#/">Back</a></div></section>`;
+    $('#rv-gate').onclick = () => openGate(location.hash);
+    return;
+  }
+  const all = log.all(), hide = store.get('rv-hide', false);
+  const shown = all.filter((e) => !hide || !e.reviewed || e.id === focus);
+  const todo = all.filter((e) => !e.reviewed).length;
+  app().innerHTML = `<section class="stack rv-page"><div class="card stack"><h1 style="font-size:26px">Progress to review</h1>
+    <p>${all.length ? `${plural(all.length, 'lesson or quiz', 'lessons and quizzes')} worked on, <b>${todo}</b> not reviewed yet.` : 'Nothing yet. When your child works through a lesson or quiz, it shows up here for you to check.'}</p>
+    ${!store.saving() ? `<p class="banner warm">Saving is turned off, so this list is only kept until VicMath is closed. To keep it between visits, turn saving back on in <a href="#/settings">Settings</a>.</p>` : ''}
+    ${all.length ? `<div class="row"><button class="btn small" id="rv-hide" aria-pressed="${hide}">${hide ? 'Show reviewed ones' : 'Hide reviewed ones'}</button><button class="btn small" id="rv-clear">Clear the list</button></div>` : ''}</div>
+    ${shown.map((e) => entryCard(e, e.id === focus)).join('')}</section>`;
+  document.querySelectorAll('[data-board]').forEach((cv) => { const s = boardOf(cv.dataset.board); if (!s || !drawBoard(cv, s)) cv.replaceWith(Object.assign(document.createElement('p'), { className: 'note', textContent: 'The drawing is only kept until VicMath is closed.' })); });
+  document.querySelectorAll('[data-rev]').forEach((b) => b.addEventListener('click', () => { const e = log.get(b.dataset.rev); log.markReviewed(b.dataset.rev, !e.reviewed); reviewView(focus); }));
+  $('#rv-hide')?.addEventListener('click', () => { store.set('rv-hide', !hide); reviewView(focus); });
+  $('#rv-clear')?.addEventListener('click', () => { log.clear(); toast('The progress list was cleared.'); reviewView(); });
+  if (focus) document.getElementById(`rv-${focus}`)?.scrollIntoView({ block: 'start' });
+}
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 // ---------- views ----------
 async function home(level) {
@@ -162,7 +228,7 @@ function lessonView(seq, les) {
     ${!ST.adult && !young ? '<div class="row" style="margin-top:14px"><button class="btn" id="ask-adult">Ask a grown-up</button></div>' : ''}</section>`;
   if (les.worked_examples.length) h += `<section class="card"><h2>Worked example</h2><div id="we"></div></section>`;
   h += `<section class="card criteria"><h2>${ST.adult ? 'Success criteria' : 'I can…'}</h2>${crit.map((c, i) => `<label><input type="checkbox" data-crit="${i}" ${store.get(`crit:${les.id}:${i}`) ? 'checked' : ''}> <span>${esc(c)}</span></label>`).join('')}
-    ${!store.saving() ? '<p class="note">Ticks are not kept after you close the app. A grown-up can turn on saving in Settings.</p>' : ''}</section>`;
+    ${!store.saving() ? '<p class="note">Saving is off, so ticks are not kept after you close the app. A grown-up can turn saving on in Settings.</p>' : ''}</section>`;
   if (les.vocabulary.length) h += `<section class="card"><h2>Maths words</h2><div class="chips">${les.vocabulary.map((v) => `<span class="chip">${esc(v)}</span>`).join('')}</div></section>`;
   h += `<section class="card" id="yourturn"></section>`;
   const prev = all[idx - 1], next = all[idx + 1];
@@ -383,19 +449,38 @@ async function curriculumView() {
 }
 
 // ---------- settings ----------
+async function voiceStatus() {
+  const ok = await whenVoicesReady();
+  const box = $('#voice-status'); if (!box) return;
+  if (ok) {
+    const auto = store.get('autoread', true) !== false;
+    box.innerHTML = `<p>In child mode, the 🔊 button reads each lesson screen aloud (tap it again to stop), and words on the "Words to know" screens can be tapped to hear them. Foundation lessons, including Foundation Levels A to D, read each screen aloud by themselves. Other levels wait for 🔊. This device's voice: <b>${esc(voiceName())}</b>.</p>
+      <div class="row"><button class="btn" id="voice-test">Test the voice</button><button class="btn" id="autoread" aria-pressed="${auto}" ${ST.adult ? '' : 'disabled'}>Foundation reads aloud by itself: ${auto ? 'On' : 'Off'}</button></div>`;
+    $('#voice-test').addEventListener('click', () => speak('Hello! Let’s do some maths together.'));
+    $('#autoread').addEventListener('click', () => { store.set('autoread', !auto); voiceStatus(); });
+  } else {
+    box.innerHTML = `<p class="banner warm">${speechSupported() ? 'This browser has no English voice that runs on the device, so read aloud is turned off.' : 'This browser can’t read aloud.'} VicMath only uses on-device voices, so nothing you read is sent to an online speech service.</p>
+      <p>To add a voice, install English (Australia) speech on the device, then reload VicMath:</p>
+      <ul><li><b>Windows:</b> Settings → Time &amp; language → Speech → Add voices → English (Australia).</li>
+      <li><b>iPad or iPhone:</b> Settings → Accessibility → Spoken Content → Voices → English → Australian (download one).</li>
+      <li><b>Android:</b> Settings → Accessibility → Text-to-speech → Preferred engine settings → Install voice data → English (Australia).</li>
+      <li><b>Mac:</b> System Settings → Accessibility → Spoken Content → System voice → Manage Voices → English (Australia).</li></ul>`;
+  }
+}
 function settingsView() {
   setTitle('Settings');
   const on = store.saving();
   app().innerHTML = `<section class="card stack"><h1 style="font-size:26px">Settings</h1>
     ${!ST.adult ? '<div class="banner warm">Ask a grown-up to change these settings.</div>' : ''}
     <h2>Save progress on this device</h2>
-    <p>When saving is on, VicMath keeps the boxes you've ticked, your answers to Your turn questions, and the last lesson you opened. It saves them in this browser on this device only. They are never sent anywhere. VicMath never asks for a name, age, school or class.</p>
+    <p>Saving is on unless a grown-up turns it off. VicMath keeps the level you picked, the boxes you've ticked, your answers, the Progress list for grown-ups, and the last lesson you opened. Whiteboard drawings are not kept. It saves them in this browser on this device only. They are never sent anywhere. VicMath never asks for a name, age, school or class.</p>
     ${!store.storageAvailable ? '<p class="banner warm">This browser is not letting VicMath save anything, so progress cannot be kept.</p>' : `<div class="row"><button class="btn ${on ? '' : 'primary'}" id="save-toggle" ${ST.adult ? '' : 'disabled'}>${on ? 'Turn saving off' : 'Turn saving on'}</button><span class="note">Saving is ${on ? 'on' : 'off'}.</span></div>`}
     ${on ? `<h2>Who is using VicMath?</h2><p class="note">For more than one child on this device. Each one is a colour and an animal, never a name.</p>
       <div class="profiles">${store.profiles().map((p) => `<button data-prof="${p.id}" aria-pressed="${p.current}">${esc(p.name)}</button>`).join('')}</div>
       ${ST.adult ? `<div class="row"><select class="btn" id="new-prof" aria-label="New profile">${store.profileNames().slice(0, 30).map((n) => `<option>${n}</option>`).join('')}</select><button class="btn" id="add-prof">Add</button></div>` : ''}
       <h2>Moving to another device</h2><div class="row"><button class="btn" id="dl" ${ST.adult ? '' : 'disabled'}>Download my progress</button>
       <label class="btn" ${ST.adult ? '' : 'aria-disabled="true"'}>Load progress<input type="file" accept="application/json" id="ul" class="sr-only" ${ST.adult ? '' : 'disabled'}></label></div>` : ''}
+    <h2>Read aloud</h2><div id="voice-status"><p class="note">Checking this device's voices…</p></div>
     <h2>Forget everything</h2><p>Clears everything VicMath has saved on this device.</p><div class="row"><button class="btn" id="forget" ${ST.adult ? '' : 'disabled'}>Forget everything</button></div>
   </section>`;
   $('#save-toggle')?.addEventListener('click', () => { store.setSaving(!store.saving()); settingsView(); toast(store.saving() ? 'Saving is on.' : 'Saving is off, and saved progress was cleared.'); });
@@ -403,7 +488,8 @@ function settingsView() {
   $('#add-prof')?.addEventListener('click', () => { store.addProfile($('#new-prof').value); settingsView(); });
   $('#dl')?.addEventListener('click', () => { const a = document.createElement('a'); a.href = URL.createObjectURL(store.exportFile()); a.download = 'vicmath-progress.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
   $('#ul')?.addEventListener('change', async (e) => { try { store.importText(await e.target.files[0].text()); toast('Progress loaded.'); settingsView(); } catch (err) { toast(err.message); } });
-  $('#forget')?.addEventListener('click', () => { store.forgetAll(); ST.pads = {}; ST.level = '2'; levelChosen = false; toast('Everything VicMath saved has been cleared.'); if (location.hash === '#/' || !location.hash) route(); else location.hash = '#/'; });
+  voiceStatus();
+  $('#forget')?.addEventListener('click', () => { store.forgetAll(); log.clear(); ST.pads = {}; ST.level = '2'; levelChosen = false; toast('Everything VicMath saved has been cleared.'); if (location.hash === '#/' || !location.hash) route(); else location.hash = '#/'; });
 }
 
 // ---------- about & privacy ----------
@@ -420,7 +506,8 @@ async function aboutView() {
     <h2 id="privacy">Privacy</h2>
     <ul>
       <li>VicMath collects no personal information. There are no accounts, sign-ins, ads, analytics, tracking or cookies.</li>
-      <li>Progress saving is off unless a grown-up turns it on. When it's on, ticks and answers are kept in this browser on this device only, and are never sent anywhere. "Forget everything" in Settings clears them.</li>
+      <li>Progress saving is on unless a grown-up turns it off in Settings. While it's on, ticks and answers are kept in this browser on this device only, and are never sent anywhere. "Forget everything" in Settings clears them.</li>
+      <li>The Progress page lists the lessons and quizzes worked on, with the answers given, so a grown-up can go through them. It is kept with the rest of the progress, on this device only (or only until the app is closed if saving is turned off). Whiteboard drawings are never saved.</li>
       <li>The working-out pad is never read, marked, saved to a server or sent anywhere.</li>
       <li>Fonts and maths display files are hosted with VicMath, so no other company sees a visit while the app runs. Links to the department's website only appear in grown-up mode, and are marked as leaving VicMath.</li>
       <li>VicMath is hosted on GitHub Pages. GitHub may record visitors' IP addresses for security and to run its service. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</li>
@@ -453,6 +540,7 @@ async function route() {
     else if (parts[0] === 'search') await searchView(new URLSearchParams(query).get('q') || '');
     else if (parts[0] === 'curriculum') await curriculumView();
     else if (parts[0] === 'settings') settingsView();
+    else if (parts[0] === 'review') reviewView(parts[1]);
     else if (parts[0] === 'about') await aboutView();
     else await home(ST.level);
   } catch (e) {
@@ -463,7 +551,7 @@ async function route() {
   window.scrollTo(0, 0);
 }
 
-initKid({ esc, catalogue, sequence, setTitle, typeset });
+initKid({ esc, catalogue, sequence, setTitle, typeset, grownUp: (hash) => openGate(hash) });
 header();
 $('#search').addEventListener('keydown', (e) => { if (e.key === 'Enter') location.hash = `#/search?q=${encodeURIComponent(e.target.value)}`; });
 window.addEventListener('hashchange', route);

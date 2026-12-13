@@ -2,8 +2,12 @@
 import { renderStep, renderVisual } from './render.js';
 import { generate, canGenerate, isRight } from './gen.js';
 import { openPad, closePad } from './pad.js';
+import { mountWall } from './wall.js';
+import { KIT } from './kit.js';
+import * as log from './log.js';
+let logId = null; // the work-record entry for the lesson or quiz on screen
 import * as store from './store.js';
-import { canSpeak, speak, stopSpeaking } from './speak.js';
+import { canSpeak, speak, stopSpeaking, isSpeaking } from './speak.js';
 import { mountFold } from './fold.js';
 import { mountCounters } from './counters.js';
 
@@ -13,18 +17,42 @@ export function initKid(helpers) { H = helpers; }
 const $ = (s, r = document) => r.querySelector(s);
 const enc = encodeURIComponent;
 let cleanup = null;
-function reset() { if (cleanup) cleanup(); cleanup = null; closePad(); stopSpeaking(); }
+function reset() { if (cleanup) cleanup(); cleanup = null; closePad(); stopSpeaking(); logId = null; }
 
 // Read-aloud button (top right of every child screen). Reads body.dataset.say if a screen sets it,
 // otherwise the title and the words on the screen.
 const sayBtn = () => (canSpeak() ? '<button class="ksay" id="ksay" type="button" aria-label="Read this to me"><span aria-hidden="true">🔊</span></button>' : '');
-document.addEventListener('click', (e) => {
-  if (!e.target.closest?.('#ksay')) return;
+// Department text writes maths as $2/3$. Show it as maths (KaTeX), never as raw dollar signs.
+function mt(text) {
+  const tex = (m) => m.replace(/(\d+)\s*\/\s*(\d+)/g, '\\frac{$1}{$2}').replace(/\b([A-Za-z]{2})\b/g, '\\,\\text{$1}');
+  return H.esc(text).replace(/\$([^$]{1,80})\$/g, (all, m) => (/[A-Za-z]{3,}/.test(m) || /^\d/.test(m) && /\s(and|or)\s/.test(m) ? all : `<span class="km" data-tex="${tex(m)}" data-plain="${m}">${m}</span>`));
+}
+// End-of-lesson panel: the child hands over to a grown-up, who checks the work behind the grown-up question.
+function showGrownUp(id) {
+  const e = log.get(id); if (!e) return '';
+  const wrong = e.items.filter((x) => /wrong/.test(x.res)).length, tricky = e.items.filter((x) => x.res === 'right' && x.tries > 1).length;
+  return `<div class="kshow"><p class="kshow-h">🧑‍🏫 Show your grown-up</p>
+    <p>${e.items.length ? `${wrong ? `${wrong} to look at together` : 'All answers checked'}${tricky ? `, ${tricky} needed another go` : ''}.` : 'Tell them what you did today.'}</p>
+    <button class="kbtn" data-review>Grown-up: check my work</button></div>`;
+}
+function wireGrownUp(body, id) { body.querySelector('[data-review]')?.addEventListener('click', () => H.grownUp(`#/review/${id}`)); }
+function readScreen() {
   const body = $('#kbody'); if (!body) return;
   const title = $('.ktitle')?.innerText || '';
-  const words = body.dataset.say || [...body.querySelectorAll('h2,h3,p,li,label,.kprompt,.kt,.kmc button')].map((n) => n.innerText).join('. ');
+  const plain = (n) => { // maths and fractions read from their plain text, not KaTeX's layout
+    if (!n.querySelector('.km,.kfr')) return n.innerText;
+    const c = n.cloneNode(true); c.querySelectorAll('.km,.kfr').forEach((m) => m.replaceWith(` ${m.dataset.plain || m.textContent} `)); return c.textContent;
+  };
+  const words = body.dataset.say || [...body.querySelectorAll('h2,h3,p,li,label,.kprompt,.kt,.kmc button')].map(plain).join('. ');
   speak(`${title}. ${words}`);
+}
+document.addEventListener('click', (e) => {
+  if (!e.target.closest?.('#ksay')) return;
+  if (isSpeaking()) stopSpeaking(); else readScreen(); // tap again to stop
 });
+// Foundation (Levels A to D and Foundation) lessons read each screen aloud by itself; other levels wait for 🔊.
+const FOUNDATION = ['A', 'B', 'C', 'D', 'F'];
+const autoRead = (seq) => FOUNDATION.includes(String(seq.level_tab)) && store.get('autoread', true) !== false;
 document.addEventListener('vm-voices', () => {
   const bar = $('.kbar');
   if (bar && !$('#ksay', bar) && canSpeak()) bar.insertAdjacentHTML('beforeend', sayBtn());
@@ -161,10 +189,16 @@ export async function kidLessons(id, level) {
 }
 
 // ---------- step-by-step players ----------
-function player({ seq, title, back, screens, render, onEnd }) {
+function player({ seq, title, back, screens, render, onEnd, whiteboard = false }) {
+  const myLog = logId;
   let i = 0;
   $('#app').innerHTML = shell({ back, backLabel: 'Stop and go back to the lessons', title, strand: seq.strand,
-    progress: '<div class="kprog" role="progressbar" aria-label="Progress" aria-valuemin="1"><span></span></div>' });
+    progress: '<div class="kprog" role="progressbar" aria-label="Progress" aria-valuemin="1"><span></span></div>',
+    extra: whiteboard ? '<button class="kwb" id="kwb" type="button" aria-label="Open the whiteboard"><span aria-hidden="true">✏️</span><span class="kwbt">Whiteboard</span></button>' : '' });
+  if (whiteboard) { // stands in for the mini whiteboard the lesson plan asks for; the drawing stays while the lesson is open
+    const keep = { strokes: [], background: 'blank' };
+    $('#kwb').addEventListener('click', () => openPad({ background: keep.background, keep, onClose: (k) => { keep.background = k.background; if (myLog && keep.strokes.length) log.usedBoard(myLog, keep.strokes); } }));
+  }
   const body = $('#kbody'), nav = $('#knav'), prog = $('.kprog'), bar = $('.kprog span');
   function go(n) {
     closePad();
@@ -175,8 +209,10 @@ function player({ seq, title, back, screens, render, onEnd }) {
     stopSpeaking(); delete body.dataset.say;
     render(screens[i], body, nav, { next: () => go(i + 1), prev: () => go(i - 1), first: i === 0, last: i === screens.length - 1 });
     if (i === screens.length - 1 && onEnd) onEnd();
+    if (myLog) log.reached(myLog, i + 1, i === screens.length - 1);
     H.typeset(body);
     const f = body.querySelector('[data-autofocus]') || $('.ktitle'); f?.focus({ preventScroll: true });
+    if (canSpeak() && autoRead(seq)) { const at = i; setTimeout(() => { if (at === i && body.isConnected) readScreen(); }, 350); }
   }
   go(0);
 }
@@ -227,40 +263,56 @@ export async function kidLesson(id, n) {
   screens.push({ kind: 'end' });
   const res = {};
   const back = `#/s/${enc(seq.id)}`;
+  logId = log.begin({ kind: 'lesson', seq, n: les.n, title: les.title, total: screens.length });
+  const endLog = logId;
   player({
-    seq, title: `Lesson ${les.n}`, back, screens,
+    seq, title: `Lesson ${les.n}`, back, screens, whiteboard: /whiteboard/i.test(JSON.stringify([les.materials, les.stages])),
     onEnd: () => store.set(`done:${les.id}`, true),
     render: (s, body, nav, ctl) => {
       if (s.kind === 'intro') {
         const obj = les.objective_child || les.objective;
         body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter"><h2 class="kbig">${H.esc(les.title)}</h2>
-          <p class="klead">${H.esc(obj)}</p>
-          ${(les.success_criteria_child || les.success_criteria || []).length ? `<div class="kgoals"><p class="kguide-h">By the end:</p><ul>${(les.success_criteria_child || les.success_criteria).map((c) => `<li>${H.esc(c)}</li>`).join('')}</ul></div>` : ''}
+          <p class="klead">${mt(obj)}</p>
+          ${(les.success_criteria_child || les.success_criteria || []).length ? `<div class="kgoals"><p class="kguide-h">By the end:</p><ul>${(les.success_criteria_child || les.success_criteria).map((c) => `<li>${mt(c)}</li>`).join('')}</ul></div>` : ''}
           ${young ? '<p class="kpill">Do this with a grown-up 👋</p>' : ''}
           ${les.later_level ? `<p class="kpill warm">This one is for Level ${les.levels[0]} and up. Have a go if you like!</p>` : ''}</div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl, { nextLabel: "Let's start" }); wireNav(nav, ctl);
       } else if (s.kind === 'words') {
-        body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">Words to know</h2>
-          <ul class="kwords">${s.words.map((w) => `<li>${H.esc(w)}</li>`).join('')}</ul>
-          <p class="kfb">Say each word with your grown-up.</p></div></div>`;
-        watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
+        const drawWords = () => {
+          const talk = canSpeak();
+          body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">Words to know</h2>
+            <ul class="kwords">${s.words.map((w) => (talk
+              ? `<li><button type="button" class="kword" data-word="${H.esc(w)}" aria-label="Hear ${H.esc(w)}"><span aria-hidden="true">🔊</span> ${H.esc(w)}</button></li>`
+              : `<li>${H.esc(w)}</li>`)).join('')}</ul>
+            <p class="kfb">${talk ? 'Tap a word to hear it. Then say it with your grown-up.' : 'Say each word with your grown-up.'}</p></div></div>`;
+          body.dataset.say = s.words.join('. ');
+          body.querySelectorAll('.kword').forEach((b) => b.addEventListener('click', () => {
+            b.classList.add('on'); speak(b.dataset.word, 0.8); setTimeout(() => b.classList.remove('on'), 900);
+          }));
+          watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
+        };
+        drawWords();
+        if (!canSpeak()) { // voices can arrive a moment after the screen is drawn
+          const late = () => { if (canSpeak() && body.isConnected && body.querySelector('.kwords li:not(:has(button))')) drawWords(); };
+          document.addEventListener('vm-voices', late, { once: true });
+        }
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'kit') {
         body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">You'll need</h2>
-          <ul class="kkit">${s.kit.map((w) => `<li>${H.esc(w)}</li>`).join('')}</ul>
-          <p class="kfb">${(les.tools || []).length ? 'No materials at home? Use the ones on the next screen.' : 'Ask your grown-up to get these ready.'}</p></div></div>`;
+          <ul class="kkit">${s.kit.map((w) => `<li>${mt(w)}</li>`).join('')}</ul>
+          <p class="kfb">${(les.tools || []).length ? 'No materials at home? Use the ones on the next screen.' : 'Ask your grown-up to get these ready.'}${s.kit.some((k) => /whiteboard/i.test(k)) ? ' No whiteboard? Tap ✏️ at the top.' : ''}</p></div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'tool') {
-        (s.tool.tool === 'fold' ? mountFold : mountCounters)(body, s.tool, H.esc);
+        ({ fold: mountFold, wall: mountWall, ...KIT }[s.tool.tool] || mountCounters)(body, s.tool, H.esc);
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'stage') {
         const guide = stageGuide(s.st.body_md);
         body.innerHTML = `<div class="kfitbox"><div class="kfit kstage">
           <p class="kstepno">Part ${s.k + 1} of ${s.of}${s.st.mins ? ` · about ${s.st.mins} minutes` : ''}</p>
           <h2 class="kbig">${H.esc(stageName(s.st.name))}</h2>
-          ${guide ? `<div class="kguide"><p class="kguide-h">For the grown-up (from the lesson plan)</p><p>${H.esc(guide)}</p></div>` : ''}
+          ${guide ? `<div class="kguide"><p class="kguide-h">For the grown-up (from the lesson plan)</p><p>${mt(guide)}</p></div>` : ''}
           <p class="kfb">Do this part together, then tap Next.</p></div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
@@ -280,7 +332,11 @@ export async function kidLesson(id, n) {
         body.innerHTML = `<div class="kcenter"><h2 class="kbig">Well done! 🎉</h2>
           ${asked ? `<p class="klead">You got <b>${right}</b> of ${asked} right.</p>` : ''}
           <div class="kcrit"><p class="kcrit-h">Tick what you can do now:</p>${crit.map((c, k) => `<label><input type="checkbox" data-crit="${k}" ${store.get(`crit:${les.id}:${k}`) ? 'checked' : ''}> <span>${H.esc(c)}</span></label>`).join('')}</div></div>`;
-        body.querySelectorAll('[data-crit]').forEach((cb) => cb.addEventListener('change', () => store.set(`crit:${les.id}:${cb.dataset.crit}`, cb.checked)));
+        const saveCrit = () => log.criteria(endLog, crit.map((c, k) => ({ text: c, ticked: !!store.get(`crit:${les.id}:${k}`) })));
+        saveCrit();
+        body.querySelectorAll('[data-crit]').forEach((cb) => cb.addEventListener('change', () => { store.set(`crit:${les.id}:${cb.dataset.crit}`, cb.checked); saveCrit(); }));
+        body.querySelector('.kcenter').insertAdjacentHTML('beforeend', showGrownUp(endLog));
+        wireGrownUp(body, endLog);
         watchFit(body, body.querySelector('.kcenter'));
         nav.innerHTML = `<button class="kbtn" data-nav="prev">‹ Back</button>
           <a class="kbtn" href="${back}">All lessons</a>
@@ -316,6 +372,11 @@ function drawQuestion(s, body, nav, ctl, res, seq, les) {
     st.res = isRight(st.val, p.answer) ? 'right' : 'wrong';
     if (st.res === 'wrong') st.tries++;
     store.set(`ans:${seq.id}/${p.id}`, st.res);
+    if (logId) {
+      const optText = (id) => { const o = p.options.find((x) => x.id === id); return o ? `${o.id}${o.text ? ' (' + o.text + ')' : ''}` : id; };
+      log.answer(logId, { qid: p.id, q: p.prompt, given: mc ? optText(st.val) : st.val, answer: mc ? mcAns : String(p.answer.canonical),
+        res: st.res, tries: st.tries + (st.res === 'right' ? 1 : 0), gen: !!s.gen });
+    }
     drawQuestion(s, body, nav, ctl, res, seq, les);
     if (st.res === 'right' || mc) nav.querySelector('[data-nav=next]')?.focus();
   };
@@ -336,13 +397,17 @@ export async function kidQuiz(id) {
   H.setTitle(`${seq.title} quiz`);
   const screens = seq.retrieval.map((q, k) => ({ kind: 'q', q, k })).concat([{ kind: 'end' }]);
   const res = {};
+  logId = log.begin({ kind: 'quiz', seq, title: 'Quick quiz', total: screens.length });
+  const endLog = logId;
+  const qtext = (q) => q.image_alt || `Question ${q.n || ''}`;
   player({
     seq, title: 'Quick quiz', back: `#/s/${enc(seq.id)}`, screens,
     onEnd: () => store.set(`done:${seq.id}/quiz`, true),
     render: (s, body, nav, ctl) => {
       if (s.kind === 'end') {
         const right = Object.values(res).filter((x) => x.res === 'right').length;
-        body.innerHTML = `<div class="kcenter"><h2 class="kbig">Quiz done! 🎉</h2><p class="klead">You got <b>${right}</b> of ${seq.retrieval.length} right.</p></div>`;
+        body.innerHTML = `<div class="kcenter"><h2 class="kbig">Quiz done! 🎉</h2><p class="klead">You got <b>${right}</b> of ${seq.retrieval.length} right.</p>${showGrownUp(endLog)}</div>`;
+        wireGrownUp(body, endLog);
         nav.innerHTML = `<button class="kbtn" data-nav="prev">‹ Back</button><a class="kbtn primary" href="#/s/${enc(seq.id)}">All lessons</a>`;
         nav.querySelector('[data-nav=prev]').onclick = ctl.prev;
         return;
@@ -355,7 +420,8 @@ export async function kidQuiz(id) {
           body.innerHTML = `<div class="kquiz">
             <img src="${H.esc(st.shown ? q.answer_image : q.image)}" alt="${H.esc(st.shown ? 'The answer to: ' + q.image_alt : q.image_alt)}">
             ${st.shown ? `<div class="kmc" role="group" aria-label="How did you go?"><button data-self="right" aria-pressed="${st.res === 'right'}" class="${st.res === 'right' ? 'ok' : ''}">I got it ✓</button><button data-self="wrong" aria-pressed="${st.res === 'wrong'}">Not yet</button></div>` : '<p class="kfb">Work it out, then check the answer.</p>'}</div>`;
-          body.querySelectorAll('[data-self]').forEach((b) => (b.onclick = () => { st.res = b.dataset.self; store.set(`quiz:${seq.id}:${q.id}`, st.res); drawR(); }));
+          body.querySelectorAll('[data-self]').forEach((b) => (b.onclick = () => { st.res = b.dataset.self; store.set(`quiz:${seq.id}:${q.id}`, st.res);
+            log.answer(endLog, { qid: q.id, q: qtext(q), given: st.res === 'right' ? 'Said: I got it' : 'Said: not yet', answer: 'Answer slide shown', res: st.res === 'right' ? 'self-right' : 'self-wrong', img: q.answer_image }); drawR(); }));
           nav.innerHTML = navHtml(ctl, { nextLabel: st.shown ? 'Next' : 'Skip', nextPrimary: !!st.shown,
             extra: st.shown ? '<button class="kbtn" id="qflip">See the question</button>' : '<button class="kbtn primary" id="qflip">Show the answer</button>' });
           wireNav(nav, ctl);
@@ -381,7 +447,9 @@ export async function kidQuiz(id) {
         const check = () => {
           if (done || !st.sel.length) return;
           st.res = st.sel.slice().sort().join() === [...correct].sort().join() ? 'right' : 'wrong';
-          store.set(`quiz:${seq.id}:${q.id}`, st.res); draw();
+          store.set(`quiz:${seq.id}:${q.id}`, st.res);
+          log.answer(endLog, { qid: q.id, q: qtext(q), given: st.sel.slice().sort().join(' and '), answer: letters, res: st.res, img: q.image });
+          draw();
           if (st.res) nav.querySelector('[data-nav=next]')?.focus();
         };
         if (!done) body.querySelectorAll('[data-o]').forEach((b) => (b.onclick = () => {

@@ -1,14 +1,19 @@
-// Progress saving: OFF by default, on this device only, nothing that identifies a child (§6.3).
+// Progress saving: ON by default (Keola, 2026-12-11), on this device only, nothing that identifies a child (§6.3).
+// A grown-up can turn it off; that choice is remembered with a one-word flag and nothing else.
 const KEY = 'vicmath:v1';
+const OFF = 'vicmath:saving-off';
 const ANIMALS = ['Koala', 'Wombat', 'Echidna', 'Platypus', 'Kookaburra', 'Possum', 'Wallaby', 'Emu'];
 const COLOURS = ['Blue', 'Orange', 'Green', 'Purple', 'Red', 'Teal'];
-let mem = { saving: false, profiles: { p1: { name: 'Koala', data: {} } }, current: 'p1' };
+const fresh = (saving) => ({ saving, profiles: { p1: { name: 'Koala', data: {} } }, current: 'p1' });
+let mem = fresh(false);
 
 function canStore() { try { localStorage.setItem('vicmath:test', '1'); localStorage.removeItem('vicmath:test'); return true; } catch { return false; } }
 export const storageAvailable = canStore();
 
 export function load() {
   if (!storageAvailable) return;
+  if (localStorage.getItem(OFF)) { mem = fresh(false); return; }   // a grown-up turned saving off
+  mem = fresh(true);
   try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.saving) mem = s; } catch { /* cleared or corrupt: start fresh */ }
 }
 function persist() { if (mem.saving && storageAvailable) { try { localStorage.setItem(KEY, JSON.stringify(mem)); } catch { /* full or blocked */ } } }
@@ -16,7 +21,8 @@ function persist() { if (mem.saving && storageAvailable) { try { localStorage.se
 export const saving = () => mem.saving;
 export function setSaving(on) {
   mem.saving = !!on;
-  if (on) persist(); else if (storageAvailable) localStorage.removeItem(KEY);
+  if (!storageAvailable) return;
+  if (on) { localStorage.removeItem(OFF); persist(); } else { localStorage.removeItem(KEY); localStorage.setItem(OFF, '1'); }
 }
 const P = () => mem.profiles[mem.current];
 export const get = (k, d) => (P().data[k] ?? d);
@@ -33,4 +39,4 @@ export function importText(text) {
   for (const [id, p] of Object.entries(d.profiles)) if (p && typeof p.name === 'string' && typeof p.data === 'object') mem.profiles[id] = { name: p.name.slice(0, 40), data: p.data };
   mem.current = Object.keys(mem.profiles)[0]; persist();
 }
-export function forgetAll() { mem = { saving: false, profiles: { p1: { name: 'Koala', data: {} } }, current: 'p1' }; if (storageAvailable) localStorage.removeItem(KEY); }
+export function forgetAll() { mem = fresh(storageAvailable); if (storageAvailable) { localStorage.removeItem(KEY); localStorage.removeItem(OFF); } } // back to the default: saving on, nothing saved
