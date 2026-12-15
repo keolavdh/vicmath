@@ -156,7 +156,7 @@ export async function kidWelcome() {
   $('#app').innerHTML = `<div class="kscreen kwelcome">
     <div class="kwhead"><img class="kwlogo" src="assets/logo.svg" alt="">
       <div class="kwtext"><h1 class="ktitle" tabindex="-1">Welcome to VicMath</h1>
-      <p class="kwsub">Maths lessons to do together at home. Which level are you working on?</p></div>${sayBtn()}</div>
+      <p class="kwsub">Maths lessons you can do on your own. Which level are you working on?</p></div>${sayBtn()}</div>
     <div class="kbody" id="kbody"></div>
     <p class="kwnote">You can change the level any time.</p>
     <div class="knav" id="knav"></div></div>`;
@@ -207,7 +207,7 @@ function player({ seq, title, back, screens, render, onEnd, whiteboard = false }
     prog.setAttribute('aria-valuemax', screens.length); prog.setAttribute('aria-valuenow', i + 1);
     const prev = cleanup; cleanup = null; if (prev) prev();
     stopSpeaking(); delete body.dataset.say;
-    render(screens[i], body, nav, { next: () => go(i + 1), prev: () => go(i - 1), first: i === 0, last: i === screens.length - 1 });
+    render(screens[i], body, nav, { next: () => go(i + 1), prev: () => go(i - 1), first: i === 0, last: i === screens.length - 1, index: i });
     if (i === screens.length - 1 && onEnd) onEnd();
     if (myLog) log.reached(myLog, i + 1, i === screens.length - 1);
     H.typeset(body);
@@ -223,29 +223,16 @@ function wireNav(nav, ctl) {
   nav.querySelector('[data-nav=next]')?.addEventListener('click', ctl.next);
 }
 
-// Helpers for the 'do it together' screens. The department's words are kept; only links, bold marks and lists are flattened.
+// Helpers for lesson screens.
 function cleanItem(t) {
   return String(t || '').replace(/\*/g, '').replace(/\((Supporting|Key) resource[^)]*\)/gi, '').replace(/\s+-\s+\d.*$/, '').replace(/[‘’]/g, '').replace(/\s+/g, ' ').trim().replace(/[.,;]$/, '');
 }
-function stageName(n) {
-  const parts = String(n || '').split(/\s[–-]\s/);
-  return (parts.length > 1 ? parts.slice(1).join(' – ') : parts[0]).trim();
-}
-function stageGuide(md) {
-  const t = String(md || '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\[image:[^\]]*\]/g, '')
-    .replace(/\*\*/g, '').replace(/^\s*[*-]\s+/gm, '').replace(/([.?!:])?\s\*\s+/g, (m, p) => (p ? `${p} ` : '; ')).replace(/\|/g, ' ').replace(/\s+/g, ' ').trim();
-  if (t.length <= 320) return t;
-  const cut = t.slice(0, 320), end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
-  return (end > 120 ? cut.slice(0, end + 1) : cut.replace(/\s\S*$/, '') + '…');
-}
-
 export async function kidLesson(id, n) {
   reset();
   const seq = await H.sequence(id);
   const les = seq.lessons.find((l) => l.n === Number(n)) || seq.lessons[0];
   const idx = seq.lessons.indexOf(les), next = seq.lessons[idx + 1];
   H.setTitle(les.title);
-  const young = les.levels[0] <= 2;
   // questions: the department's first, topped up with VicMath practice
   let qs = les.practice.filter((p) => !p.extend).slice(0, 6).map((p) => ({ p, gen: false }));
   if (qs.length < 5 && les.generator && canGenerate(les.generator)) {
@@ -256,8 +243,16 @@ export async function kidLesson(id, n) {
   if (words.length) screens.push({ kind: 'words', words: words.slice(0, 8) });
   const kit = ((les.materials && les.materials.student) || []).map((m) => cleanItem(typeof m === 'string' ? m : m.label)).filter(Boolean);
   if (kit.length) screens.push({ kind: 'kit', kit: kit.slice(0, 6) });
-  (les.tools || []).forEach((tool) => screens.push({ kind: 'tool', tool }));
-  (les.stages || []).forEach((st, k, all) => screens.push({ kind: 'stage', st, k, of: all.length }));
+  // Steps the child can do alone (the lesson plan's teacher steps, rewritten). Each on-screen tool comes straight after
+  // the first step that uses it; tools no step mentions come before the steps.
+  const steps = (les.stages || []).filter((st) => st.child && st.child.lines.length);
+  const tools = les.tools || [], placed = new Set();
+  steps.forEach((st) => (st.child.uses || []).forEach((u) => { const t = tools.find((x) => x.tool === u); if (t && !placed.has(t)) { placed.add(t); (st.after = st.after || []).push(t); } }));
+  tools.filter((t) => !placed.has(t)).forEach((tool) => screens.push({ kind: 'tool', tool }));
+  steps.forEach((st, k) => { screens.push({ kind: 'stage', st, k, of: steps.length }); (st.after || []).forEach((tool) => screens.push({ kind: 'tool', tool })); delete st.after; });
+  if (!steps.length && !tools.length && !les.worked_examples.length && !qs.length) {
+    screens.push({ kind: 'stage', st: { child: { label: 'On your own', name: '', lines: [les.child_fallback?.independent || 'Have a go on your own.', 'Use the whiteboard ✏️ at the top to show your thinking.'], board: true } }, k: 0, of: 1 });
+  }
   les.worked_examples.forEach((we) => we.steps.forEach((st, k) => screens.push({ kind: 'step', we, st, k })));
   qs.forEach((q, k) => screens.push({ kind: 'q', ...q, k }));
   screens.push({ kind: 'end' });
@@ -266,7 +261,7 @@ export async function kidLesson(id, n) {
   logId = log.begin({ kind: 'lesson', seq, n: les.n, title: les.title, total: screens.length });
   const endLog = logId;
   player({
-    seq, title: `Lesson ${les.n}`, back, screens, whiteboard: /whiteboard/i.test(JSON.stringify([les.materials, les.stages])),
+    seq, title: `Lesson ${les.n}`, back, screens, whiteboard: true,
     onEnd: () => store.set(`done:${les.id}`, true),
     render: (s, body, nav, ctl) => {
       if (s.kind === 'intro') {
@@ -274,7 +269,6 @@ export async function kidLesson(id, n) {
         body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter"><h2 class="kbig">${H.esc(les.title)}</h2>
           <p class="klead">${mt(obj)}</p>
           ${(les.success_criteria_child || les.success_criteria || []).length ? `<div class="kgoals"><p class="kguide-h">By the end:</p><ul>${(les.success_criteria_child || les.success_criteria).map((c) => `<li>${mt(c)}</li>`).join('')}</ul></div>` : ''}
-          ${young ? '<p class="kpill">Do this with a grown-up 👋</p>' : ''}
           ${les.later_level ? `<p class="kpill warm">This one is for Level ${les.levels[0]} and up. Have a go if you like!</p>` : ''}</div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl, { nextLabel: "Let's start" }); wireNav(nav, ctl);
@@ -285,7 +279,7 @@ export async function kidLesson(id, n) {
             <ul class="kwords">${s.words.map((w) => (talk
               ? `<li><button type="button" class="kword" data-word="${H.esc(w)}" aria-label="Hear ${H.esc(w)}"><span aria-hidden="true">🔊</span> ${H.esc(w)}</button></li>`
               : `<li>${H.esc(w)}</li>`)).join('')}</ul>
-            <p class="kfb">${talk ? 'Tap a word to hear it. Then say it with your grown-up.' : 'Say each word with your grown-up.'}</p></div></div>`;
+            <p class="kfb">${talk ? 'Tap a word to hear it. Then say it out loud.' : 'Say each word out loud.'}</p></div></div>`;
           body.dataset.say = s.words.join('. ');
           body.querySelectorAll('.kword').forEach((b) => b.addEventListener('click', () => {
             b.classList.add('on'); speak(b.dataset.word, 0.8); setTimeout(() => b.classList.remove('on'), 900);
@@ -301,19 +295,20 @@ export async function kidLesson(id, n) {
       } else if (s.kind === 'kit') {
         body.innerHTML = `<div class="kfitbox"><div class="kfit kcenter kfull"><h2 class="kbig">You'll need</h2>
           <ul class="kkit">${s.kit.map((w) => `<li>${mt(w)}</li>`).join('')}</ul>
-          <p class="kfb">${(les.tools || []).length ? 'No materials at home? Use the ones on the next screen.' : 'Ask your grown-up to get these ready.'}${s.kit.some((k) => /whiteboard/i.test(k)) ? ' No whiteboard? Tap ✏️ at the top.' : ''}</p></div></div>`;
+          <p class="kfb">${(les.tools || []).length ? 'Use these if you have them. If not, use the ones on screen.' : 'Use these if you have them. If not, the whiteboard ✏️ at the top can help.'}${(les.tools || []).length && s.kit.some((k) => /whiteboard/i.test(k)) ? ' No whiteboard? Tap ✏️ at the top.' : ''}</p></div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'tool') {
         ({ fold: mountFold, wall: mountWall, ...KIT }[s.tool.tool] || mountCounters)(body, s.tool, H.esc);
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'stage') {
-        const guide = stageGuide(s.st.body_md);
+        const c = s.st.child, nextTool = screens[ctl.index + 1]?.kind === 'tool';
         body.innerHTML = `<div class="kfitbox"><div class="kfit kstage">
-          <p class="kstepno">Part ${s.k + 1} of ${s.of}${s.st.mins ? ` · about ${s.st.mins} minutes` : ''}</p>
-          <h2 class="kbig">${H.esc(stageName(s.st.name))}</h2>
-          ${guide ? `<div class="kguide"><p class="kguide-h">For the grown-up (from the lesson plan)</p><p>${mt(guide)}</p></div>` : ''}
-          <p class="kfb">Do this part together, then tap Next.</p></div></div>`;
+          <p class="kstepno">${H.esc(c.label)} · part ${s.k + 1} of ${s.of}</p>
+          ${c.name && c.name.length <= 42 ? `<h2 class="kbig">${mt(c.name[0].toUpperCase() + c.name.slice(1))}</h2>` : `<h2 class="kbig">${H.esc(c.label)}</h2>`}
+          <ul class="kdo">${c.lines.map((l) => `<li>${mt(l)}</li>`).join('')}</ul>
+          ${nextTool ? '<p class="khint">👉 The next screen has what you need.</p>' : c.board && !c.lines.some((l) => /whiteboard/i.test(l)) ? '<p class="khint">✏️ Use the whiteboard at the top to write or draw.</p>' : ''}
+          <p class="kfb">When you've done this, tap Next.</p></div></div>`;
         watchFit(body.querySelector('.kfitbox'), body.querySelector('.kfit'));
         nav.innerHTML = navHtml(ctl); wireNav(nav, ctl);
       } else if (s.kind === 'step') {
@@ -357,7 +352,7 @@ function drawQuestion(s, body, nav, ctl, res, seq, les) {
   const fb = st.res === 'right' ? '<p class="kfb ok" role="status">Correct! Well done. ⭐</p>'
     : mc && st.res === 'wrong' ? `<p class="kfb no" role="status">Not this time. The answer was ${H.esc(mcAns)}.</p>`
     : mc && st.val ? '<p class="kfb" role="status">Press Check when you are sure.</p>'
-    : st.res === 'wrong' ? `<p class="kfb no" role="status">${st.tries >= 2 ? 'Tricky one! Try the working-out pad, or ask a grown-up.' : 'Not quite. ' + H.esc(les.hint || 'Have another go.')}</p>` : '<p class="kfb" role="status"></p>';
+    : st.res === 'wrong' ? `<p class="kfb no" role="status">${st.tries >= 2 ? 'Tricky one! Try the working-out pad, then move on. Your grown-up will look at it with you later.' : 'Not quite. ' + H.esc(les.hint || 'Have another go.')}</p>` : '<p class="kfb" role="status"></p>';
   body.innerHTML = `<div class="kq">
     ${s.gen ? '<p class="kfrom">Practice made by VicMath</p>' : ''}
     ${vis ? `<div class="kfitbox"><div class="kfit">${vis.html}</div></div><span class="sr-only">${H.esc(vis.text)}</span>` : ''}

@@ -115,7 +115,7 @@ function drawBoard(cv, strokes) { // shrink the child's whiteboard drawing to fi
   });
   return true;
 }
-function entryCard(e, open) {
+function entryCard(e, open, les) {
   const lv = e.levelLabel || (e.level ? levelName(e.level) : '');
   const marked = e.items.filter((x) => !/^self/.test(x.res));
   const right = e.items.filter((x) => x.res === 'right' || x.res === 'self-right').length;
@@ -133,11 +133,22 @@ function entryCard(e, open) {
     ${wrong.length ? `<h3>Look at these together</h3><ul class="rv-list">${wrong.map(row).join('')}</ul>` : e.items.length ? '<p class="banner ok">Every answer was right.</p>' : ''}
     ${e.items.length > wrong.length ? `<details ${open ? 'open' : ''}><summary>All answers (${e.items.length})</summary><ul class="rv-list">${e.items.map(row).join('')}</ul></details>` : ''}
     ${e.crit.length ? `<h3>"I can" ticks</h3><ul class="rv-crit">${e.crit.map((c) => `<li>${c.ticked ? '✓' : '○'} ${esc(c.text)}</li>`).join('')}</ul><p class="note">Ticks are the child's own view. A quick chat about the ones left blank helps.</p>` : ''}
+    ${les ? lessonChecks(les) : ''}
     ${e.board ? `<h3>Whiteboard</h3><canvas class="rv-board" width="640" height="260" data-board="${e.id}" aria-label="The child's whiteboard drawing"></canvas>` : ''}
-    <p class="row"><a class="btn small" href="#/s/${encodeURIComponent(e.seq)}${e.kind === 'quiz' ? '' : '/' + e.n}">Open the lesson</a></p>
+    <p class="row"><a class="btn small" href="#/s/${encodeURIComponent(e.seq)}${e.kind === 'quiz' ? '' : '/' + e.n}">Open the full lesson plan</a></p>
   </article>`;
 }
-function reviewView(focus) {
+// What the grown-up can check afterwards, from the lesson plan: the teacher's "observe if students…" points,
+// and the steps the child was asked to do on their own.
+function lessonChecks(les) {
+  const steps = (les.stages || []).filter((st) => st.child && st.child.lines.length);
+  const left = (les.stages || []).length - steps.length;
+  const checks = les.grownup_checks || [];
+  return `${checks.length ? `<h3>Things to check</h3><p class="note">From the lesson plan. Ask your child to show you, or look at their answers above.</p><ul>${checks.map((c) => `<li>${mdToHtml(c, { links: false }).replace(/^<p>|<\/p>$/g, '')}</li>`).join('')}</ul>` : ''}
+    ${steps.length ? `<details><summary>What your child was asked to do (${steps.length} ${steps.length === 1 ? 'step' : 'steps'})</summary><ol>${steps.map((st) => `<li><b>${esc(st.child.label)}:</b> ${st.child.lines.map((l) => mdToHtml(l, { links: false }).replace(/^<p>|<\/p>$/g, '')).join(' ')}</li>`).join('')}</ol>
+      ${left ? `<p class="note">${left} ${left === 1 ? 'part' : 'parts'} of the lesson plan need a class, a partner or printed sheets, so they were left out. You can see them in the full lesson plan.</p>` : ''}</details>` : ''}`;
+}
+async function reviewView(focus) {
   setTitle('Progress');
   if (!ST.adult) {
     app().innerHTML = `<section class="card stack"><h1 style="font-size:26px">Progress</h1><p>This page is for grown-ups.</p><div class="row"><button class="btn primary" id="rv-gate">I'm a grown-up</button><a class="btn" href="#/">Back</a></div></section>`;
@@ -145,13 +156,16 @@ function reviewView(focus) {
     return;
   }
   const all = log.all(), hide = store.get('rv-hide', false);
+  const lessons = {};
+  await Promise.all([...new Set(all.filter((e) => e.kind === 'lesson').map((e) => e.seq))].map(async (id) => { try { lessons[id] = await sequence(id); } catch { /* offline: show without */ } }));
+  const lesOf = (e) => (e.kind === 'lesson' && lessons[e.seq] ? lessons[e.seq].lessons.find((l) => l.n === e.n) : null);
   const shown = all.filter((e) => !hide || !e.reviewed || e.id === focus);
   const todo = all.filter((e) => !e.reviewed).length;
   app().innerHTML = `<section class="stack rv-page"><div class="card stack"><h1 style="font-size:26px">Progress to review</h1>
     <p>${all.length ? `${plural(all.length, 'lesson or quiz', 'lessons and quizzes')} worked on, <b>${todo}</b> not reviewed yet.` : 'Nothing yet. When your child works through a lesson or quiz, it shows up here for you to check.'}</p>
     ${!store.saving() ? `<p class="banner warm">Saving is turned off, so this list is only kept until VicMath is closed. To keep it between visits, turn saving back on in <a href="#/settings">Settings</a>.</p>` : ''}
     ${all.length ? `<div class="row"><button class="btn small" id="rv-hide" aria-pressed="${hide}">${hide ? 'Show reviewed ones' : 'Hide reviewed ones'}</button><button class="btn small" id="rv-clear">Clear the list</button></div>` : ''}</div>
-    ${shown.map((e) => entryCard(e, e.id === focus)).join('')}</section>`;
+    ${shown.map((e) => entryCard(e, e.id === focus, lesOf(e))).join('')}</section>`;
   document.querySelectorAll('[data-board]').forEach((cv) => { const s = boardOf(cv.dataset.board); if (!s || !drawBoard(cv, s)) cv.replaceWith(Object.assign(document.createElement('p'), { className: 'note', textContent: 'The drawing is only kept until VicMath is closed.' })); });
   document.querySelectorAll('[data-rev]').forEach((b) => b.addEventListener('click', () => { const e = log.get(b.dataset.rev); log.markReviewed(b.dataset.rev, !e.reviewed); reviewView(focus); }));
   $('#rv-hide')?.addEventListener('click', () => { store.set('rv-hide', !hide); reviewView(focus); });
@@ -540,7 +554,7 @@ async function route() {
     else if (parts[0] === 'search') await searchView(new URLSearchParams(query).get('q') || '');
     else if (parts[0] === 'curriculum') await curriculumView();
     else if (parts[0] === 'settings') settingsView();
-    else if (parts[0] === 'review') reviewView(parts[1]);
+    else if (parts[0] === 'review') await reviewView(parts[1]);
     else if (parts[0] === 'about') await aboutView();
     else await home(ST.level);
   } catch (e) {

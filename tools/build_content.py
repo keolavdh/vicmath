@@ -15,6 +15,7 @@ from child_wording_l1 import CW as CW1  # noqa: E402
 from child_wording_l3 import CW as CW3  # noqa: E402
 from child_wording_lf import CW as CWF  # noqa: E402
 from lesson_tools import tools_for  # noqa: E402
+from child_stages import add_child_stages  # noqa: E402
 CW = {**CW, **CW1, **CW3, **CWF}
 from lesson_extras import EXTRAS, COL  # noqa: E402
 from lesson_extras_more import E as _E2  # noqa: E402
@@ -83,6 +84,7 @@ for f in sorted(ext.glob("*.json")):
         tl = tools_for(seq, les)
         if tl:
             les["tools"] = tl
+        add_child_stages(les)  # child-facing steps + what a grown-up should check afterwards
         ex = EXTRAS.get(sid, {}).get(n, {})
         wes = []
         we = ex.get("we")

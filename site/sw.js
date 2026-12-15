@@ -1,5 +1,5 @@
 // VicMath service worker: keeps the app shell and anything already opened available offline.
-const VERSION = 'vicmath-v20';
+const VERSION = 'vicmath-v21';
 const SHELL = ['./', 'index.html', 'style.css', 'manifest.webmanifest', 'js/app.js', 'js/gen.js', 'js/render.js', 'js/pad.js', 'js/store.js', 'js/kid.js', 'js/speak.js', 'js/fold.js', 'js/counters.js', 'js/boot.js', 'js/wall.js', 'js/kit.js', 'js/log.js',
   'vendor/katex/katex.min.js', 'vendor/katex/katex.min.css', 'assets/logo.svg', 'data/catalogue.json'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

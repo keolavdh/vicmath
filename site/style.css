@@ -478,3 +478,7 @@ div.kdie.ten{border-radius:50% 50% 20px 20px}
 .banner.ok{background:#ECFDF5;color:#065F46;padding:8px 12px;border-radius:10px}
 .kfold-stage path.nl-jump{fill:none;stroke:var(--s-main);stroke-width:4}
 .kfold-stage path.sp-seg{stroke:#fff;stroke-width:2}.kfold-stage path.sp-seg.hit{stroke:var(--ink);stroke-width:4}
+/* child steps */
+.kdo{margin:10px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:10px;font:500 clamp(18px,2.6vw,24px)/1.35 var(--display);color:var(--ink)}
+.kdo li::marker{color:var(--s-main)}
+.khint{margin:12px 0 0;padding:8px 12px;border-radius:12px;background:var(--s-tint);color:var(--s-ink);font:600 16px var(--display)}
